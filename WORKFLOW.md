@@ -34,3 +34,4 @@ als responsive HTML-Seite, online über GitHub Pages abrufbar und lokal archivie
 | Datum | Thema | Sprache | Datei |
 |---|---|---|---|
 | 23.11.2026 | hierin, hierher, hierhin | Ü-Franz | `hierin-hierher-hierhin.html` |
+| 02.12.2026 | jemand / irgendwer | Ü-Engl + Ü-Span (PDF, ohne Übungen) | `jemand-irgendwer.pdf`, `jemand-irgendwer.html` |

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>jemand oder irgendwer?</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0f1720);--soft:light-dark(#f3f5f8,#18222e);--ink:light-dark(#141a22,#e9eef4);--mute:light-dark(#566170,#9fb0c2);
+ --line:light-dark(#dde3ea,#2a3746);--card:light-dark(#ffffff,#0f1720);--mark:light-dark(#fff1c2,#4a3d10);
+ --je:light-dark(#0b7f7f,#3fd0c9);--ir:light-dark(#c95300,#ff9a4d);--nie:light-dark(#2549d6,#7d9bff);--err:light-dark(#c0213a,#ff6b81)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Fira Sans",system-ui,sans-serif;padding:clamp(24px,4vw,56px) max(5vw,16px);overflow-x:clip}
+main{max-width:1000px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.15;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(32px,5.5vw,50px);margin-bottom:.15em}
+h2{font-size:clamp(22px,3vw,28px);margin-top:1.4em;padding-bottom:4px;border-bottom:2px solid var(--line)}
+h3{font-size:19px;font-weight:700;margin-top:1em}
+p{margin:.3em 0 .7em;max-width:75ch}
+.lead{color:var(--mute);font-size:18px}
+.je{color:var(--je);font-weight:700}.ir{color:var(--ir);font-weight:700}.nie{color:var(--nie);font-weight:700}
+.end{background:var(--mark);border-radius:3px;padding:0 2px}
+.tr{display:block;color:var(--mute);font-style:italic;font-size:15px;line-height:1.45}
+.tr b{font-style:normal;display:inline-block;width:26px;font-size:11px;color:#fff;background:#8a96a6;border-radius:4px;text-align:center;margin-right:6px}
+.tr.es b{background:#b5651d}.tr.en b{background:#2d5aa8}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:12px 0}
+.card{background:var(--soft);border-radius:16px;padding:18px 20px;border-top:6px solid var(--c)}
+.card h3{color:var(--c);margin-top:0;font-size:26px}
+.card .q{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:2px 12px;font-weight:700;font-size:14px;margin-bottom:8px}
+.card ul{list-style:none;padding:0;margin:10px 0 0}
+.card li{padding:9px 0;border-top:1px solid var(--line)}
+.box{background:var(--soft);border-radius:14px;padding:14px 18px;margin:12px 0}
+.box.key{border-left:6px solid var(--je)}
+.tw{overflow-x:auto;margin:8px 0 14px}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-weight:700}
+.wrong{color:var(--err);text-decoration:line-through}
+.ok{color:var(--je);font-weight:700}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sum div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.scale{display:flex;margin:10px 0 6px;text-align:center;border-radius:10px;overflow:hidden}
+.scale div{flex:1;padding:9px 6px;color:#fff;font-weight:700}
+.scale div:nth-child(1){background:#0b7f7f}.scale div:nth-child(3){background:#c95300}
+.pdf{display:inline-block;margin-top:6px;font-weight:700;color:var(--nie)}
+@media(max-width:760px){.cols,.sum{grid-template-columns:minmax(0,1fr)}.scale{flex-direction:column}table{font-size:14.5px}th,td{padding:7px 6px}}
+</style>
+</head>
+<body>
+<main>
+
+<h1><span class="je">jemand</span> oder <span class="ir">irgendwer</span>?</h1>
+<p class="lead">Beide Wörter bedeuten „eine Person – wir wissen nicht oder sagen nicht, wer“. Aber sie klingen unterschiedlich.</p>
+<a class="pdf" href="jemand-irgendwer.pdf">📄 Als PDF herunterladen</a>
+
+<h2>1. Ganz einfach erklärt</h2>
+<div class="cols">
+ <div class="card" style="--c:var(--je)">
+  <h3>jemand</h3>
+  <span class="q">neutral · Standard · überall möglich</span>
+  <p>Eine Person existiert, aber sie ist nicht bekannt oder nicht wichtig zu nennen.</p>
+  <ul>
+   <li><span class="je">Jemand</span> hat für dich angerufen.
+    <span class="tr en"><b>EN</b>Someone called for you.</span>
+    <span class="tr es"><b>ES</b>Alguien te ha llamado.</span></li>
+   <li>Ist <span class="je">jemand</span> im Büro?
+    <span class="tr en"><b>EN</b>Is anyone in the office?</span>
+    <span class="tr es"><b>ES</b>¿Hay alguien en la oficina?</span></li>
+  </ul>
+ </div>
+ <div class="card" style="--c:var(--ir)">
+  <h3>irgendwer</h3>
+  <span class="q">umgangssprachlich · betont „egal wer“</span>
+  <p>Es ist <b>egal</b> oder <b>völlig unklar</b>, wer – irgendeine beliebige Person.</p>
+  <ul>
+   <li><span class="ir">Irgendwer</span> hat meinen Kaffee getrunken!
+    <span class="tr en"><b>EN</b>Somebody (or other) drank my coffee!</span>
+    <span class="tr es"><b>ES</b>¡Alguien se ha tomado mi café! (no sé quién)</span></li>
+   <li>Frag einfach <span class="ir">irgendwen</span> in der Mensa.
+    <span class="tr en"><b>EN</b>Just ask anybody in the cafeteria.</span>
+    <span class="tr es"><b>ES</b>Pregúntale a cualquiera en el comedor.</span></li>
+  </ul>
+ </div>
+</div>
+
+<div class="box key"><b>Merksatz:</b> <span class="je">jemand</span> = <i>eine Person</i> &nbsp;·&nbsp; <span class="ir">irgendwer</span> = <i>irgendeine Person, ganz egal welche</i>.<br>
+Im Zweifel ist <span class="je">jemand</span> immer richtig.</div>
+
+<h3>Wie unbestimmt ist die Person?</h3>
+<div class="scale">
+ <div >jemand<br><span style="font-weight:400">neutral</span></div>
+ <div style="background:#6e8a4a">irgendjemand<br><span style="font-weight:400">betont, standardsprachlich</span></div>
+ <div >irgendwer<br><span style="font-weight:400">betont, umgangssprachlich</span></div>
+</div>
+<p style="font-size:9.8pt;color:var(--mute)"><b>irgendjemand</b> bedeutet fast dasselbe wie <b>irgendwer</b>, passt aber besser in E-Mails, Berichte und Hausarbeiten.</p>
+
+<h2>2. Genauer: Grammatik und Gebrauch</h2>
+<p>Fachlich sind beide <b>Indefinitpronomen</b> (unbestimmte Pronomen) für Personen. Sie stehen nur im <b>Singular</b>. <span class="je">jemand</span> ist stilistisch neutral; <span class="ir">irgendwer</span> ist eine Verbindung aus der Partikel <i>irgend-</i> + dem Fragepronomen <i>wer</i>. Das Präfix <i>irgend-</i> verstärkt die Unbestimmtheit: Die Identität ist beliebig oder dem Sprecher gleichgültig.</p>
+
+<h3>Deklination</h3>
+<div class="tw"><table>
+<tr><th>Kasus</th><th>jemand</th><th>irgendwer</th><th>Gegenteil: niemand</th></tr>
+<tr><td>Nominativ</td><td>jemand</td><td>irgendwer</td><td>niemand</td></tr>
+<tr><td>Akkusativ</td><td>jemand<span class="end">en</span> <span style="color:var(--mute)">(oder: jemand)</span></td><td>irgendwe<span class="end">n</span></td><td>niemand<span class="end">en</span> <span style="color:var(--mute)">(oder: niemand)</span></td></tr>
+<tr><td>Dativ</td><td>jemand<span class="end">em</span> <span style="color:var(--mute)">(oder: jemand)</span></td><td>irgendwe<span class="end">m</span></td><td>niemand<span class="end">em</span> <span style="color:var(--mute)">(oder: niemand)</span></td></tr>
+<tr><td>Genitiv</td><td>jemand<span class="end">es</span> <span style="color:var(--mute)">(selten)</span></td><td><span style="color:var(--mute)">(irgendwessen – sehr selten)</span></td><td>niemand<span class="end">es</span> <span style="color:var(--mute)">(selten)</span></td></tr>
+</table></div>
+<p style="font-size:9.8pt"><b>Tipp:</b> <span class="ir">irgendwer</span> dekliniert man wie das Fragewort <b>wer – wen – wem</b>. Bei <span class="je">jemand</span> ist die Form ohne Endung im Alltag üblich und korrekt; mit Endung klingt es etwas sorgfältiger.</p>
+
+<div class="tw"><table>
+<tr><th>Beispiel</th><th>Englisch</th><th>Spanisch</th></tr>
+<tr><td>Ich habe <span class="je">jemanden</span> nach dem Weg gefragt.</td><td>I asked someone for directions.</td><td>Le pregunté a alguien por el camino.</td></tr>
+<tr><td>Kannst du <span class="je">jemandem</span> aus dem Team Bescheid sagen?</td><td>Can you let someone from the team know?</td><td>¿Puedes avisar a alguien del equipo?</td></tr>
+<tr><td>Ich hab’s <span class="ir">irgendwem</span> geliehen – keine Ahnung mehr, wem.</td><td>I lent it to somebody – no idea who anymore.</td><td>Se lo presté a alguien, ya no sé a quién.</td></tr>
+<tr><td>Er redet mit <span class="ir">irgendwem</span> am Telefon.</td><td>He’s talking to someone or other on the phone.</td><td>Está hablando por teléfono con no sé quién.</td></tr>
+</table></div>
+
+<h3>Besondere Verbindungen</h3>
+<div class="tw"><table>
+<tr><th>Ausdruck</th><th>Bedeutung</th><th>Englisch</th><th>Spanisch</th></tr>
+<tr><td><span class="je">jemand anders</span><br><span style="color:var(--mute);font-size:9pt">(südd./österr. auch: jemand anderer, jemand anderes)</span></td><td>eine andere Person</td><td>someone else</td><td>otra persona / alguien más</td></tr>
+<tr><td><span class="je">jemand Neues</span>, <span class="je">jemand Nettes</span></td><td>Adjektiv groß + Endung <b>-es</b></td><td>someone new, someone nice</td><td>alguien nuevo, alguien simpático</td></tr>
+<tr><td>Er ist <b>nicht</b> <span class="ir">irgendwer</span>.</td><td>Er ist eine wichtige, bekannte Person.</td><td>He’s not just anybody.</td><td>No es un cualquiera.</td></tr>
+<tr><td>Sie ist <b>wer</b> / <b>jemand</b> in der Firma.</td><td>Sie hat Einfluss, ist wichtig (ugs.).</td><td>She’s somebody in the company.</td><td>Es alguien en la empresa.</td></tr>
+<tr><td><span class="ir">irgendwelche</span> Leute</td><td>Plural – <i>irgendwer</i> hat keinen Plural!</td><td>some people / any people</td><td>algunas personas (no sé quiénes)</td></tr>
+</table></div>
+
+<h3>Wann passt was?</h3>
+<div class="tw"><table>
+<tr><th>Situation</th><th>Wahl</th><th>Beispiel</th></tr>
+<tr><td>neutrale Information, formelle Texte</td><td class="je">jemand</td><td>Bitte wenden Sie sich an <span class="je">jemanden</span> vom Empfang.
+ <span class="tr en"><b>EN</b>Please contact someone at reception.</span>
+ <span class="tr es"><b>ES</b>Diríjase a alguien de la recepción, por favor.</span></td></tr>
+<tr><td>Frage: Gibt es eine Person?</td><td class="je">jemand</td><td>Hat <span class="je">jemand</span> eine Frage?
+ <span class="tr en"><b>EN</b>Does anyone have a question?</span>
+ <span class="tr es"><b>ES</b>¿Alguien tiene una pregunta?</span></td></tr>
+<tr><td>„egal wer – Hauptsache, eine Person“</td><td class="ir">irgendwer</td><td><span class="ir">Irgendwer</span> muss den Müll rausbringen.
+ <span class="tr en"><b>EN</b>Somebody’s got to take out the trash.</span>
+ <span class="tr es"><b>ES</b>Alguien tiene que sacar la basura.</span></td></tr>
+<tr><td>Ärger, Ungeduld, Unwissen</td><td class="ir">irgendwer</td><td>Da hat schon wieder <span class="ir">irgendwer</span> falsch geparkt.
+ <span class="tr en"><b>EN</b>Somebody’s parked badly again.</span>
+ <span class="tr es"><b>ES</b>Otra vez alguien ha aparcado mal.</span></td></tr>
+<tr><td>Verzweifelte Frage</td><td class="ir">irgendwer</td><td>Kann mir <span class="ir">irgendwer</span> helfen?!
+ <span class="tr en"><b>EN</b>Can anybody (at all) help me?!</span>
+ <span class="tr es"><b>ES</b>¡¿Alguien me puede ayudar?!</span></td></tr>
+</table></div>
+
+<h2>3. Vergleich der drei Sprachen</h2>
+<div class="tw"><table>
+<tr><th>Deutsch</th><th>Englisch</th><th>Spanisch</th></tr>
+<tr><td class="je">jemand (Aussage)</td><td>someone / somebody</td><td>alguien</td></tr>
+<tr><td class="je">jemand (Frage)</td><td>anyone / anybody</td><td>alguien</td></tr>
+<tr><td class="nie">niemand / nicht … jemand</td><td>no one, nobody / not … anyone</td><td>nadie / no … nadie</td></tr>
+<tr><td class="ir">irgendwer / irgendjemand</td><td>someone or other; anybody (at all)</td><td>alguien (no sé quién); cualquiera</td></tr>
+<tr><td class="ir">nicht irgendwer</td><td>not just anybody</td><td>no un cualquiera</td></tr>
+<tr><td>jeder (alle können es)</td><td>anyone, everyone</td><td>cualquiera, todo el mundo</td></tr>
+</table></div>
+<div class="box"><b>Achtung, Falle:</b> Englisch <i>anyone</i> und Spanisch <i>cualquiera</i> haben im Deutschen <b>zwei</b> Entsprechungen:
+<ul style="margin:4px 0 0;padding-left:18px">
+<li><b>eine beliebige Person</b> → <span class="ir">irgendwer</span>: <i>Frag irgendwen.</i> – Ask anyone. – Pregúntale a cualquiera.</li>
+<li><b>alle Personen</b> → <b>jeder</b>: <i>Das kann jeder.</i> – Anyone can do that. – Eso lo puede hacer cualquiera.</li>
+</ul></div>
+
+<h2>4. Typische Fehler</h2>
+<div class="tw"><table>
+<tr><th>Falsch</th><th>Richtig</th><th>Warum?</th></tr>
+<tr><td class="wrong">Ich habe nicht jemanden gesehen.</td><td class="ok">Ich habe niemanden gesehen.</td><td>Verneinung = <b>niemand</b>. (EN: <i>I didn’t see anyone</i> → verleitet zu „nicht jemand“; ES: <i>no vi a nadie</i> → doppelte Verneinung gibt es im Deutschen nicht.)</td></tr>
+<tr><td class="wrong">Ich habe nicht niemanden gesehen.</td><td class="ok">Ich habe niemanden gesehen.</td><td>Spanisch <i>no … nadie</i>: Im Deutschen nur <b>eine</b> Verneinung.</td></tr>
+<tr><td class="wrong">Ich habe irgendwer gefragt.</td><td class="ok">Ich habe irgendwen gefragt.</td><td>Akkusativ: wie <i>wen</i>.</td></tr>
+<tr><td class="wrong">Ich gebe es irgendwen.</td><td class="ok">Ich gebe es irgendwem.</td><td>Dativ: wie <i>wem</i>.</td></tr>
+<tr><td class="wrong">Irgendwer Leute haben angerufen.</td><td class="ok">Irgendwelche Leute haben angerufen.</td><td><i>irgendwer</i> hat keinen Plural.</td></tr>
+<tr><td class="wrong">Wir suchen jemand neu.</td><td class="ok">Wir suchen jemand Neues.</td><td>Adjektiv nach <i>jemand</i>: groß + <b>-es</b>.</td></tr>
+<tr><td class="wrong">Das kann irgendwer.</td><td class="ok">Das kann jeder.</td><td>Gemeint ist „alle können es“ (EN <i>anyone</i>, ES <i>cualquiera</i>) → <b>jeder</b>.</td></tr>
+<tr><td class="wrong">Sehr geehrte Damen und Herren, irgendwer aus Ihrem Team …</td><td class="ok">… jemand aus Ihrem Team …</td><td><i>irgendwer</i> ist umgangssprachlich und kann abwertend wirken.</td></tr>
+</table></div>
+
+<h2>5. Zusammenfassung</h2>
+<div class="sum">
+ <div><span class="je">jemand</span><br>neutral, Standard, für Aussagen und Fragen. Fast immer richtig.<br><i>EN</i> someone / anyone · <i>ES</i> alguien</div>
+ <div><span class="ir">irgendwer</span><br>ugs., betont „egal wer / keine Ahnung, wer“. Dekliniert wie <i>wer – wen – wem</i>.<br><i>EN</i> someone or other, anybody · <i>ES</i> alguien (cualquiera)</div>
+ <div><span class="nie">niemand</span><br>Verneinung – nie „nicht jemand“, nie doppelt verneinen. Plural: <i>irgendwelche</i>.<br><i>EN</i> nobody / not anyone · <i>ES</i> nadie</div>
+</div>
+
+</main>
+</body>
+</html>
