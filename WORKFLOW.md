@@ -19,9 +19,13 @@ als responsive HTML-Seite, online über GitHub Pages abrufbar und lokal archivie
    - Datei `<thema>.html` ins Repository (Branch `main`, Ordner root)
    - Eintrag in der Startseite `index.html` ergänzen
    - GitHub Pages ist auf `main` / root eingestellt
-5. **Link** an die TN weitergeben:
-   `https://signifikator.github.io/tn-fragen/<thema>.html`
-6. **Lokal ablegen** in
+5. **Kurzlink erstellen** auf https://t1p.de/ (für jede neue Seite)
+   - Zieladresse: `https://signifikator.github.io/tn-fragen/<thema>.html`
+   - „Konfigurieren“ → Wunschlink `tn-<thema>` (z. B. `tn-jemand-irgendwer`), Gültigkeitsende „für immer“
+   - „Link kürzen“ → t1p.de zeigt eine kurze Menschen-Prüfung (Rechenaufgabe): **die löst die Lehrkraft selbst** im Browser-Fenster, Claude darf das nicht
+   - Kurzlink in die Tabelle „Bisherige Seiten“ eintragen
+6. **Kurzlink** an die TN weitergeben: `https://t1p.de/tn-<thema>`
+7. **Lokal ablegen** in
    `D:\Seafile\Seafile\Public\Hobbys\basteln\digital\KI\Unterrichtsmaterialien\TN-Fragen_individuell_beantworten`
    - `WORKFLOW.md`, `index.html`, alle `<thema>.html`
 
@@ -31,7 +35,7 @@ als responsive HTML-Seite, online über GitHub Pages abrufbar und lokal archivie
 - Lokaler Ordner: in der Claude-Desktop-App über „+“ → „Ordner hinzufügen“ freigeben
 
 ## Bisherige Seiten
-| Datum | Thema | Sprache | Datei |
-|---|---|---|---|
-| 23.11.2026 | hierin, hierher, hierhin | Ü-Franz | `hierin-hierher-hierhin.html` |
-| 02.12.2026 | jemand / irgendwer | Ü-Engl + Ü-Span (PDF, ohne Übungen) | `jemand-irgendwer.pdf`, `jemand-irgendwer.html` |
+| Datum | Thema | Sprache | Datei | Kurzlink |
+|---|---|---|---|---|
+| 23.11.2026 | hierin, hierher, hierhin | Ü-Franz | `hierin-hierher-hierhin.html` | – |
+| 02.12.2026 | jemand / irgendwer | Ü-Engl + Ü-Span (PDF, ohne Übungen) | `jemand-irgendwer.pdf`, `jemand-irgendwer.html` | https://t1p.de/tn-jemand-irgendwer |
