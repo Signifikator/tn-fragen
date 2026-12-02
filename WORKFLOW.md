@@ -4,6 +4,11 @@
 Fragen von Teilnehmenden (TN) zu Eigenheiten der deutschen Sprache werden individuell beantwortet:
 als responsive HTML-Seite, online über GitHub Pages abrufbar und lokal archiviert.
 
+## Grundregel
+- **Immer mit Übungen**, außer die Lehrkraft weist ausdrücklich etwas anderes an (z. B. „ohne Übungen“).
+  - HTML-Seite: interaktive Übung mit sofortigem Feedback
+  - PDF: Übungen als Arbeitsblatt (leicht kopierbar) mit Lösungen am Ende
+
 ## Ablauf
 1. **Anfrage** der Lehrkraft im Claude-Projekt „TN-Fragen individuell beantworten“
    - Frage der TN + Kürzel für die Übersetzung, z. B. `Ü-Franz`, `Ü-Engl`
@@ -12,7 +17,7 @@ als responsive HTML-Seite, online über GitHub Pages abrufbar und lokal archivie
    - Beispiele aus Alltag, Arbeit, Studium, jeweils mit Übersetzung in die Muttersprache der TN
    - farbliche Hervorhebung wichtiger Wörter, Buchstaben, Endungen
    - Tabelle „Typische Fehler“ (falsch → richtig → warum)
-   - interaktive Übung mit sofortigem Feedback (Begründung + Übersetzung bei richtig, Hinweis bei falsch)
+   - interaktive Übung mit sofortigem Feedback (Standard, siehe Grundregel) (Begründung + Übersetzung bei richtig, Hinweis bei falsch)
    - Zusammenfassung am Ende
 3. **Vorschau** als Claude-Artefakt, Korrekturen der Lehrkraft einarbeiten
 4. **Veröffentlichen** im öffentlichen GitHub-Repository `Signifikator/tn-fragen`
