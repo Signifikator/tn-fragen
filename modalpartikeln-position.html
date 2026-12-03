@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Wo stehen Modalpartikeln?</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0f1720);--soft:light-dark(#f3f5f8,#18222e);--ink:light-dark(#141a22,#e9eef4);--mute:light-dark(#566170,#9fb0c2);
+ --line:light-dark(#dde3ea,#2a3746);--card:light-dark(#ffffff,#0f1720);
+ --mp:light-dark(#c95300,#ff9a4d);--mpbg:light-dark(#fff1c2,#4a3d10);
+ --old:light-dark(#0b7f7f,#3fd0c9);--new:light-dark(#2549d6,#7d9bff);--neg:light-dark(#c0213a,#ff6b81);--verb:light-dark(#6b3fb5,#c4a4ff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Fira Sans",system-ui,sans-serif;padding:clamp(24px,4vw,56px) max(5vw,16px);overflow-x:clip}
+main{max-width:1000px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.15;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(32px,5.5vw,50px);margin-bottom:.15em}
+h2{font-size:clamp(22px,3vw,28px);margin-top:1.5em;padding-bottom:4px;border-bottom:2px solid var(--line)}
+h3{font-size:19px;font-weight:700;margin-top:1.1em}
+p{margin:.3em 0 .7em;max-width:75ch}
+.lead{color:var(--mute);font-size:18px}
+.mp{color:var(--mp);font-weight:800;background:var(--mpbg);border-radius:4px;padding:0 3px}
+.old{color:var(--old);font-weight:700}.new{color:var(--new);font-weight:700}.neg{color:var(--neg);font-weight:700}.v{color:var(--verb);font-weight:700}
+.tr{display:block;color:var(--mute);font-style:italic;font-size:15px;line-height:1.45}
+.tr b{font-style:normal;display:inline-block;width:26px;font-size:11px;color:#fff;border-radius:4px;text-align:center;margin-right:6px}
+.tr.en b{background:#2d5aa8}.tr.es b{background:#b5651d}.tr.fr b{background:#7a3fa0}
+.box{background:var(--soft);border-radius:14px;padding:14px 18px;margin:12px 0}
+.box.key{border-left:6px solid var(--mp)}
+.rule{background:var(--soft);border-radius:16px;padding:16px 20px;margin:14px 0;border-top:6px solid var(--c,var(--mp))}
+.rule h3{margin-top:0;color:var(--c,var(--mp))}
+.rule .num{display:inline-block;background:var(--c,var(--mp));color:#fff;border-radius:99px;width:28px;height:28px;text-align:center;line-height:28px;margin-right:8px;font-size:15px}
+.rule ul{list-style:none;padding:0;margin:8px 0 0}
+.rule li{padding:9px 0;border-top:1px solid var(--line)}
+.tw{overflow-x:auto;margin:8px 0 14px}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-weight:700}
+.field td{text-align:center}
+.field .f{font-size:12px;color:var(--mute);display:block;font-weight:400}
+.wrong{color:var(--neg);text-decoration:line-through}
+.ok{color:var(--old);font-weight:700}
+.legend span{display:inline-block;margin:0 12px 4px 0;font-size:14.5px}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sum div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+/* Übungen */
+.ex{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.ex .q{font-weight:700;margin-bottom:8px}
+.opts{display:flex;flex-direction:column;gap:6px}
+button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 12px;text-align:left}
+button:hover:not(:disabled){border-color:var(--mp)}
+button:disabled{cursor:default}
+button.right{border-color:var(--old);background:light-dark(#e3f6f4,#123433)}
+button.false{border-color:var(--neg);background:light-dark(#fde8ec,#3a1820)}
+.fb{margin-top:8px;font-size:15.5px;display:none}
+.fb.show{display:block}
+.fb .good{color:var(--old);font-weight:700}.fb .bad{color:var(--neg);font-weight:700}
+.tiles{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.tile{padding:6px 12px;border-radius:99px;font-weight:600}
+.answer{min-height:44px;border:2px dashed var(--line);border-radius:12px;padding:6px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.answer .ph{color:var(--mute);font-size:14px;padding-left:6px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.row button{padding:6px 14px}
+.rf{display:flex;gap:8px;flex-wrap:wrap}
+.score{font-weight:700;color:var(--mute);margin:6px 0 0}
+details{background:var(--soft);border-radius:14px;padding:12px 16px;margin:14px 0}
+summary{font-weight:700;cursor:pointer}
+pre{white-space:pre-wrap;font:14.5px/1.55 ui-monospace,Consolas,monospace;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0}
+@media(max-width:760px){.sum{grid-template-columns:minmax(0,1fr)}table{font-size:14.5px}th,td{padding:7px 6px}}
+</style>
+</head>
+<body>
+<main>
+
+<h1>Wo stehen <span class="mp">Modalpartikeln</span>?</h1>
+<p class="lead">Kleine Wörter wie <span class="mp">ja</span>, <span class="mp">doch</span>, <span class="mp">mal</span>, <span class="mp">denn</span>, <span class="mp">halt</span>, <span class="mp">eben</span>, <span class="mp">eigentlich</span>, <span class="mp">schon</span> machen Sätze freundlich, natürlich und lebendig. Aber sie haben feste Plätze im Satz.</p>
+
+<div class="box legend"><b>Farben auf dieser Seite:</b><br>
+<span><span class="mp">doch</span> Modalpartikel</span>
+<span><span class="v">hat … gesagt</span> Verb(en)</span>
+<span><span class="old">es, dir</span> Bekanntes / Pronomen</span>
+<span><span class="new">das Salz</span> neue, wichtige Information</span>
+<span><span class="neg">nicht</span> Negation</span></div>
+
+<h2>1. Ganz einfach erklärt</h2>
+<div class="box key"><b>Die Grundregel in einem Satz:</b><br>
+Die Modalpartikel steht <b>in der Mitte des Satzes</b> – <b>nach</b> dem Verb und den kleinen Wörtern (Pronomen), aber <b>vor</b> der neuen Information und vor <span class="neg">nicht</span>.</div>
+
+<p>Stell dir den Satz wie einen Zug vor: Die Lokomotive ist das Verb. Die Partikel sitzt im <b>Mittelwagen</b> – nie ganz vorn, nie ganz hinten.</p>
+<ul>
+ <li>Ich <span class="v">habe</span> <span class="old">es dir</span> <span class="mp">doch</span> <span class="v">gesagt</span>!
+  <span class="tr en"><b>EN</b>I told you so!</span>
+  <span class="tr es"><b>ES</b>¡Ya te lo dije!</span>
+  <span class="tr fr"><b>FR</b>Je te l’avais bien dit !</span></li>
+ <li><span class="v">Kannst</span> du <span class="old">mir</span> <span class="mp">mal</span> <span class="new">das Salz</span> <span class="v">geben</span>?
+  <span class="tr en"><b>EN</b>Could you pass me the salt?</span>
+  <span class="tr es"><b>ES</b>¿Me pasas la sal?</span>
+  <span class="tr fr"><b>FR</b>Tu peux me passer le sel ?</span></li>
+</ul>
+
+<h2>2. Genauer: das Satzmodell</h2>
+<p>Fachlich: Modalpartikeln (auch <i>Abtönungspartikeln</i>) stehen im <b>Mittelfeld</b> – zwischen der linken Satzklammer (konjugiertes Verb bzw. Konjunktion) und der rechten Satzklammer (Infinitiv, Partizip, trennbare Vorsilbe, Verb im Nebensatz). Sie sind <b>unbetont</b>, nicht <b>vorfeldfähig</b> und nicht erfragbar.</p>
+<div class="tw"><table class="field">
+<tr><th>Vorfeld<span class="f">Position 1</span></th><th>linke Klammer<span class="f">Verb / Konjunktion</span></th><th>Mittelfeld<span class="f">hier steht die Partikel</span></th><th>rechte Klammer<span class="f">Verbteil</span></th></tr>
+<tr><td>Ich</td><td class="v">habe</td><td><span class="old">es dir</span> <span class="mp">doch</span></td><td class="v">gesagt.</td></tr>
+<tr><td>Wo</td><td class="v">wohnst</td><td><span class="old">du</span> <span class="mp">denn</span>?</td><td></td></tr>
+<tr><td>–</td><td class="v">Ruf</td><td><span class="old">ihn</span> <span class="mp">doch mal</span></td><td class="v">an!</td></tr>
+<tr><td>…, </td><td class="v">weil</td><td><span class="old">ich</span> <span class="mp">ja</span> <span class="new">morgen früh</span></td><td class="v">arbeiten muss.</td></tr>
+<tr><td>Das</td><td class="v">ist</td><td><span class="mp">doch</span> <span class="neg">nicht</span> <span class="new">so schlimm</span>.</td><td></td></tr>
+</table></div>
+
+<h2>3. Die Regeln</h2>
+
+<div class="rule">
+<h3><span class="num">1</span>Nie auf Position 1, nie am Satzende</h3>
+<p>Die Partikel steht immer im Mittelfeld. Ganz vorne (vor dem Verb) oder ganz hinten (nach dem Infinitiv/Partizip) ist sie falsch.</p>
+<ul>
+ <li><span class="wrong">Mal komm her!</span> → <span class="ok">Komm <span class="mp">mal</span> her!</span>
+  <span class="tr en"><b>EN</b>Come here for a sec!</span>
+  <span class="tr es"><b>ES</b>¡Ven un momento!</span>
+  <span class="tr fr"><b>FR</b>Viens voir !</span></li>
+ <li><span class="wrong">Kannst du mir helfen mal?</span> → <span class="ok">Kannst du mir <span class="mp">mal</span> helfen?</span>
+  <span class="tr en"><b>EN</b>Could you give me a hand?</span>
+  <span class="tr es"><b>ES</b>¿Me echas una mano?</span>
+  <span class="tr fr"><b>FR</b>Tu peux m’aider deux secondes ?</span></li>
+</ul>
+</div>
+
+<div class="rule" style="--c:var(--old)">
+<h3><span class="num">2</span>Pronomen und Bekanntes zuerst – dann die Partikel</h3>
+<p>Unbetonte Pronomen (<i>ich, du, es, ihn, mir, dir …</i>) stehen <b>vor</b> der Partikel. Wichtige, neue Informationen stehen <b>danach</b>.</p>
+<p><b>Faustregel:</b> <span class="old">bekannt</span> → <span class="mp">Partikel</span> → <span class="new">neu</span></p>
+<ul>
+ <li>Ich habe <span class="old">ihn</span> <span class="mp">doch</span> <span class="new">gestern</span> gesehen.
+  <span class="tr en"><b>EN</b>But I saw him yesterday!</span>
+  <span class="tr es"><b>ES</b>¡Pero si lo vi ayer!</span>
+  <span class="tr fr"><b>FR</b>Mais je l’ai vu hier !</span></li>
+ <li>Wir haben <span class="mp">ja</span> <span class="new">morgen ein Meeting</span>.
+  <span class="tr en"><b>EN</b>We’ve got a meeting tomorrow, you know.</span>
+  <span class="tr es"><b>ES</b>Ya sabes que mañana tenemos reunión.</span>
+  <span class="tr fr"><b>FR</b>On a une réunion demain, tu sais.</span></li>
+</ul>
+</div>
+
+<div class="rule" style="--c:var(--neg)">
+<h3><span class="num">3</span>Vor <span class="neg">nicht</span></h3>
+<p>Die Partikel steht <b>vor</b> der Negation <i>nicht</i>.</p>
+<ul>
+ <li>Das ist <span class="mp">doch</span> <span class="neg">nicht</span> so schlimm.
+  <span class="tr en"><b>EN</b>Come on, it’s not that bad.</span>
+  <span class="tr es"><b>ES</b>Pero si no es para tanto.</span>
+  <span class="tr fr"><b>FR</b>Ce n’est pas si grave, voyons.</span></li>
+ <li>Ich weiß es <span class="mp">halt</span> <span class="neg">nicht</span>.
+  <span class="tr en"><b>EN</b>I just don’t know, that’s all.</span>
+  <span class="tr es"><b>ES</b>Es que no lo sé.</span>
+  <span class="tr fr"><b>FR</b>Je ne sais pas, c’est tout.</span></li>
+</ul>
+</div>
+
+<div class="rule" style="--c:var(--new)">
+<h3><span class="num">4</span>In Fragen: nach Verb und Subjekt-Pronomen</h3>
+<p>In W-Fragen und Ja/Nein-Fragen steht die Partikel (meist <span class="mp">denn</span> oder <span class="mp">eigentlich</span>) direkt nach dem Verb und dem Pronomen.</p>
+<ul>
+ <li>Wo wohnst <span class="old">du</span> <span class="mp">denn</span>?
+  <span class="tr en"><b>EN</b>So where do you live?</span>
+  <span class="tr es"><b>ES</b>¿Y dónde vives?</span>
+  <span class="tr fr"><b>FR</b>Et tu habites où ?</span></li>
+ <li>Hast <span class="old">du</span> <span class="mp">denn</span> <span class="new">schon gegessen</span>?
+  <span class="tr en"><b>EN</b>Have you eaten yet, then?</span>
+  <span class="tr es"><b>ES</b>¿Y ya has comido?</span>
+  <span class="tr fr"><b>FR</b>Tu as déjà mangé, alors ?</span></li>
+</ul>
+</div>
+
+<div class="rule" style="--c:var(--verb)">
+<h3><span class="num">5</span>Im Nebensatz: nach dem Subjekt, Verb am Ende</h3>
+<p>Auch im Nebensatz steht die Partikel im Mittelfeld – meist direkt nach dem Subjekt-Pronomen. Das Verb bleibt am Ende.</p>
+<ul>
+ <li>Ich gehe früh ins Bett, weil <span class="old">ich</span> <span class="mp">ja</span> morgen eine Prüfung <span class="v">habe</span>.
+  <span class="tr en"><b>EN</b>I’m going to bed early because, as you know, I have an exam tomorrow.</span>
+  <span class="tr es"><b>ES</b>Me acuesto temprano, que mañana tengo un examen.</span>
+  <span class="tr fr"><b>FR</b>Je me couche tôt, puisque j’ai un examen demain.</span></li>
+</ul>
+</div>
+
+<div class="rule">
+<h3><span class="num">6</span>Zwei Partikeln: feste Reihenfolge</h3>
+<p>Partikeln kann man kombinieren. Dann gilt meistens: <span class="mp">ja</span> / <span class="mp">denn</span> zuerst – <span class="mp">doch</span> in der Mitte – <span class="mp">mal</span> zuletzt.</p>
+<div class="tw"><table>
+<tr><th>Kombination</th><th>Beispiel</th></tr>
+<tr><td><span class="mp">doch mal</span><br><span class="wrong">mal doch</span></td><td>Ruf ihn <span class="mp">doch mal</span> an!
+ <span class="tr en"><b>EN</b>Why don’t you give him a call!</span>
+ <span class="tr es"><b>ES</b>¡Llámalo, anda!</span>
+ <span class="tr fr"><b>FR</b>Appelle-le donc !</span></td></tr>
+<tr><td><span class="mp">denn eigentlich</span><br><span class="wrong">eigentlich denn</span></td><td>Was machst du <span class="mp">denn eigentlich</span> beruflich?
+ <span class="tr en"><b>EN</b>So what do you actually do for a living?</span>
+ <span class="tr es"><b>ES</b>¿Y tú a qué te dedicas, en realidad?</span>
+ <span class="tr fr"><b>FR</b>Et tu fais quoi dans la vie, au juste ?</span></td></tr>
+<tr><td><span class="mp">ja eigentlich</span><br><span class="wrong">eigentlich ja</span></td><td>Das ist <span class="mp">ja eigentlich</span> ganz einfach.
+ <span class="tr en"><b>EN</b>Actually, it’s pretty simple, you know.</span>
+ <span class="tr es"><b>ES</b>En realidad es bastante fácil.</span>
+ <span class="tr fr"><b>FR</b>En fait, c’est assez simple.</span></td></tr>
+</table></div>
+</div>
+
+<h3>Welche Partikel in welchem Satztyp?</h3>
+<p>Nicht jede Partikel passt in jeden Satz. Das hilft auch bei der Position: <span class="mp">denn</span> kommt nur in Fragen vor, <span class="mp">mal</span> vor allem in Bitten.</p>
+<div class="tw"><table>
+<tr><th>Partikel</th><th>Satztyp</th><th>Wirkung (vereinfacht)</th><th>Beispiel</th></tr>
+<tr><td class="mp">ja</td><td>Aussage</td><td>„Das weißt du schon“ / Überraschung</td><td>Das ist <span class="mp">ja</span> teuer!</td></tr>
+<tr><td class="mp">doch</td><td>Aussage, Aufforderung</td><td>Erinnerung, Widerspruch, Ratschlag</td><td>Komm <span class="mp">doch</span> mit!</td></tr>
+<tr><td class="mp">mal</td><td>Aufforderung, Bitte</td><td>macht die Bitte leichter, freundlicher</td><td>Warte <span class="mp">mal</span> kurz!</td></tr>
+<tr><td class="mp">denn</td><td>Frage</td><td>Interesse, Neugier</td><td>Was ist <span class="mp">denn</span> los?</td></tr>
+<tr><td class="mp">eigentlich</td><td>Frage, Aussage</td><td>neues Thema, „im Grunde“</td><td>Wie spät ist es <span class="mp">eigentlich</span>?</td></tr>
+<tr><td><span class="mp">halt</span> / <span class="mp">eben</span></td><td>Aussage</td><td>„Das ist so, man kann nichts ändern“</td><td>Das ist <span class="mp">halt</span> so.</td></tr>
+<tr><td class="mp">schon</td><td>Aussage</td><td>Beruhigung, „sicher“</td><td>Das klappt <span class="mp">schon</span>.</td></tr>
+</table></div>
+
+<div class="box"><b>Achtung, Betonung:</b> Modalpartikeln sind immer <b>unbetont</b>. Betont sind es andere Wörter mit anderen Regeln:
+<ul style="margin:4px 0 0;padding-left:18px">
+<li>„Hast du keine Zeit?“ – „<b>DOCH!</b>“ (Antwortwort, steht allein)</li>
+<li>Mach das <b>JA</b> nicht! (betont = Warnung)</li>
+<li><b>Doch</b>, ich komme mit. / Ich wollte kommen, <b>doch</b> ich war krank. (Antwort bzw. Konjunktion „aber“ – darf vorne stehen)</li>
+</ul></div>
+
+<h2>4. Typische Fehler</h2>
+<div class="tw"><table>
+<tr><th>Falsch</th><th>Richtig</th><th>Warum?</th></tr>
+<tr><td class="wrong">Mal schau her!</td><td class="ok">Schau mal her!</td><td>Partikel nie auf Position 1 (Regel 1).</td></tr>
+<tr><td class="wrong">Kannst du mir helfen mal?</td><td class="ok">Kannst du mir mal helfen?</td><td>Nicht nach dem Infinitiv – die Partikel bleibt in der Satzklammer (Regel 1). Englisch <i>Can you help me for a sec?</i> verleitet dazu.</td></tr>
+<tr><td class="wrong">Ich habe doch es dir gesagt.</td><td class="ok">Ich habe es dir doch gesagt.</td><td>Pronomen vor die Partikel (Regel 2).</td></tr>
+<tr><td class="wrong">Das ist nicht doch schlimm.</td><td class="ok">Das ist doch nicht schlimm.</td><td>Partikel vor <i>nicht</i> (Regel 3).</td></tr>
+<tr><td class="wrong">Wo denn wohnst du?</td><td class="ok">Wo wohnst du denn?</td><td>Verb auf Position 2, Partikel danach (Regel 4).</td></tr>
+<tr><td class="wrong">…, weil ich muss ja arbeiten.</td><td class="ok">…, weil ich ja arbeiten muss.</td><td>Im Nebensatz Verb ans Ende (Regel 5).</td></tr>
+<tr><td class="wrong">Was machst du eigentlich denn?</td><td class="ok">Was machst du denn eigentlich?</td><td><i>denn</i> vor <i>eigentlich</i> (Regel 6).</td></tr>
+<tr><td class="wrong">Ist das ja teuer?</td><td class="ok">Ist das denn teuer?</td><td><i>ja</i> passt nicht in Fragen – hier <i>denn</i>.</td></tr>
+<tr><td class="wrong">Komm nur vorbei!</td><td class="ok">Komm doch (einfach) vorbei!</td><td>Übersetzung aus EN <i>just</i>, ES <i>ven nomás</i>, FR <i>viens donc</i>: im Deutschen <i>doch</i> oder <i>doch einfach</i>.</td></tr>
+</table></div>
+
+<h2>5. Übungen</h2>
+
+<h3>Übung 1: Welcher Satz ist richtig?</h3>
+<p>Klicke auf den richtigen Satz.</p>
+<div id="u1"></div>
+<p class="score" id="s1"></p>
+
+<h3>Übung 2: Baue den Satz</h3>
+<p>Klicke die Wörter in der richtigen Reihenfolge an. Ein Klick auf ein Wort im Satz nimmt es wieder heraus.</p>
+<div id="u2"></div>
+<p class="score" id="s2"></p>
+
+<h3>Übung 3: Richtig oder falsch?</h3>
+<p>Ist die Position der Partikel korrekt?</p>
+<div id="u3"></div>
+<p class="score" id="s3"></p>
+
+<details>
+<summary>📄 Arbeitsblatt zum Kopieren (mit Lösungen)</summary>
+<pre id="ws"></pre>
+</details>
+
+<h2>6. Zusammenfassung</h2>
+<div class="sum">
+ <div><b>Wo?</b><br>Immer im <b>Mittelfeld</b>: nach dem konjugierten Verb (bzw. der Konjunktion), vor dem Verbende. Nie Position 1, nie ganz am Ende.</div>
+ <div><b>Reihenfolge im Mittelfeld</b><br><span class="old">Pronomen / Bekanntes</span> → <span class="mp">Partikel</span> → <span class="neg">nicht</span> / <span class="new">Neues</span><br>Zwei Partikeln: <span class="mp">ja/denn</span> → <span class="mp">doch</span> → <span class="mp">mal</span></div>
+ <div><b>Satztyp beachten</b><br><span class="mp">denn</span> nur in Fragen, <span class="mp">mal</span> in Bitten, <span class="mp">ja</span> nicht in Fragen. Partikeln sind immer unbetont.</div>
+</div>
+
+</main>
+
+<script>
+const U1=[
+ {o:["Ich habe es dir doch gesagt!","Ich habe doch es dir gesagt!","Ich habe es dir gesagt doch!"],r:0,w:"Pronomen (es, dir) stehen vor der Partikel – Regel 2.",t:["I told you so!","¡Ya te lo dije!","Je te l’avais bien dit !"]},
+ {o:["Kannst du mal mir helfen?","Kannst du mir mal helfen?","Kannst du mir helfen mal?"],r:1,w:"Pronomen vor die Partikel, Partikel vor den Infinitiv – Regeln 1 und 2.",t:["Could you give me a hand?","¿Me echas una mano?","Tu peux m’aider deux secondes ?"]},
+ {o:["Wo denn arbeitest du?","Denn arbeitest du wo?","Wo arbeitest du denn?"],r:2,w:"Fragewort – Verb – Pronomen – Partikel – Regel 4.",t:["So where do you work?","¿Y dónde trabajas?","Et tu travailles où ?"]},
+ {o:["Das ist doch nicht so schlimm.","Das ist nicht doch so schlimm.","Das ist nicht so schlimm doch."],r:0,w:"Die Partikel steht vor nicht – Regel 3.",t:["Come on, it’s not that bad.","Pero si no es para tanto.","Ce n’est pas si grave, voyons."]},
+ {o:["…, weil ich habe ja morgen eine Prüfung.","…, weil ich ja morgen eine Prüfung habe.","…, weil ja ich morgen eine Prüfung habe."],r:1,w:"Nebensatz: Subjekt-Pronomen – Partikel – … – Verb am Ende – Regel 5.",t:["…because, as you know, I have an exam tomorrow.","…, que mañana tengo un examen.","…, puisque j’ai un examen demain."]},
+ {o:["Was machst du eigentlich denn am Wochenende?","Was denn machst du eigentlich am Wochenende?","Was machst du denn eigentlich am Wochenende?"],r:2,w:"denn steht vor eigentlich – Regel 6.",t:["So what are you actually doing this weekend?","¿Y tú qué haces el fin de semana, por cierto?","Et tu fais quoi ce week-end, au fait ?"]},
+ {o:["Ruf ihn mal doch an!","Ruf ihn doch mal an!","Ruf ihn an doch mal!"],r:1,w:"Reihenfolge doch → mal, und vor dem Verbteil an – Regeln 1 und 6.",t:["Why don’t you give him a call!","¡Llámalo, anda!","Appelle-le donc !"]},
+ {o:["Das ja ist super!","Das ist super ja!","Das ist ja super!"],r:2,w:"Die Partikel steht nach dem Verb im Mittelfeld – Regel 1.",t:["Wow, that’s great!","¡Pero qué bien!","Mais c’est génial !"]}
+];
+const U2=[
+ {w:["doch","vorbei","Komm","mal"],a:["Komm doch mal vorbei"],p:"!",h:"Imperativ zuerst, dann doch → mal, vorbei ans Ende.",t:["Why don’t you drop by sometime!","¡Pásate un día!","Passe donc nous voir !"]},
+ {w:["denn","du","Woher","kommst"],a:["Woher kommst du denn"],p:"?",h:"Fragewort – Verb – Pronomen – Partikel.",t:["So where are you from?","¿Y de dónde eres?","Et tu viens d’où ?"]},
+ {w:["weiß","nicht","halt","Ich","es"],a:["Ich weiß es halt nicht"],p:".",h:"Pronomen es vor die Partikel, Partikel vor nicht.",t:["I just don’t know, that’s all.","Es que no lo sé.","Je ne sais pas, c’est tout."]},
+ {pre:"Wir müssen los, weil",w:["abfährt","ja","gleich","er"],a:["er ja gleich abfährt"],p:".",h:"Nebensatz: Pronomen – Partikel – … – Verb am Ende. (er = der Zug)",t:["We have to go – it’s leaving any minute, you know.","Tenemos que irnos, que sale enseguida.","Il faut y aller, il part dans une minute."]},
+ {w:["eigentlich","Was","beruflich","denn","du","machst"],a:["Was machst du denn eigentlich beruflich"],p:"?",h:"denn vor eigentlich; beruflich (neue Information) danach.",t:["So what do you actually do for a living?","¿Y tú a qué te dedicas, en realidad?","Et tu fais quoi dans la vie, au juste ?"]},
+ {w:["schon","Hast","gegessen","denn","du"],a:["Hast du denn schon gegessen"],p:"?",h:"Verb – Pronomen – Partikel – … – Partizip am Ende.",t:["Have you eaten yet, then?","¿Y ya has comido?","Tu as déjà mangé, alors ?"]}
+];
+const U3=[
+ {s:"Mal schau her!",ok:false,c:"Schau mal her!",w:"Partikel nie auf Position 1.",t:["Take a look!","¡Mira!","Regarde !"]},
+ {s:"Er hat ja recht.",ok:true,c:"Er hat ja recht.",w:"Verb – Partikel – neue Information.",t:["Well, he’s right.","Es que tiene razón.","Il a raison, quand même."]},
+ {s:"Ich habe doch ihn gestern gesehen.",ok:false,c:"Ich habe ihn doch gestern gesehen.",w:"Pronomen vor die Partikel.",t:["But I saw him yesterday!","¡Pero si lo vi ayer!","Mais je l’ai vu hier !"]},
+ {s:"Ist das denn wahr?",ok:true,c:"Ist das denn wahr?",w:"Frage: Verb – Pronomen – denn.",t:["Is that really true?","¿De verdad es cierto?","C’est vrai, ça ?"]},
+ {s:"Das weiß ich nicht eben.",ok:false,c:"Das weiß ich eben nicht.",w:"Partikel vor nicht.",t:["I just don’t know that.","Es que eso no lo sé.","Ça, je ne le sais pas, voilà."]},
+ {s:"Ist es ja kalt heute?",ok:false,c:"Ist es denn kalt heute?",w:"ja passt nicht in Fragen – hier denn.",t:["Is it cold today, then?","¿Hace frío hoy?","Il fait froid aujourd’hui ?"]},
+ {s:"Kannst du mir mal kurz das Salz geben?",ok:true,c:"Kannst du mir mal kurz das Salz geben?",w:"Pronomen – Partikel – neue Information – Infinitiv.",t:["Could you pass me the salt?","¿Me pasas la sal?","Tu peux me passer le sel ?"]},
+ {s:"Sie kommt nicht, weil sie hat ja keine Zeit.",ok:false,c:"Sie kommt nicht, weil sie ja keine Zeit hat.",w:"Im Nebensatz steht das Verb am Ende.",t:["She’s not coming because, well, she doesn’t have time.","No viene porque no tiene tiempo, claro.","Elle ne vient pas, puisqu’elle n’a pas le temps."]}
+];
+const tr=t=>`<span class="tr en"><b>EN</b>${t[0]}</span><span class="tr es"><b>ES</b>${t[1]}</span><span class="tr fr"><b>FR</b>${t[2]}</span>`;
+const score={1:[0,U1.length],2:[0,U2.length],3:[0,U3.length]};
+const done={1:new Set(),2:new Set(),3:new Set()};
+function upd(n,i,good){if(done[n].has(i))return;done[n].add(i);if(good)score[n][0]++;document.getElementById('s'+n).textContent=`Ergebnis: ${score[n][0]} von ${score[n][1]} beim ersten Versuch richtig (${done[n].size}/${score[n][1]} bearbeitet)`;}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
+// Übung 1
+const u1=document.getElementById('u1');
+U1.forEach((x,i)=>{const d=document.createElement('div');d.className='ex';
+ d.innerHTML=`<div class="q">${i+1}.</div><div class="opts"></div><div class="fb"></div>`;
+ const opts=d.querySelector('.opts'),fb=d.querySelector('.fb');
+ x.o.forEach((o,k)=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>{
+  if(k===x.r){b.classList.add('right');opts.querySelectorAll('button').forEach(z=>z.disabled=true);fb.innerHTML=`<span class="good">✓ Richtig!</span> ${x.w}${tr(x.t)}`;upd(1,i,!d.dataset.miss);}
+  else{b.classList.add('false');b.disabled=true;d.dataset.miss=1;fb.innerHTML=`<span class="bad">✗ Noch nicht.</span> Tipp: ${x.w}`;}
+  fb.classList.add('show');};opts.appendChild(b);});
+ u1.appendChild(d);});
+
+// Übung 2
+const u2=document.getElementById('u2');
+U2.forEach((x,i)=>{const d=document.createElement('div');d.className='ex';
+ d.innerHTML=`<div class="q">${i+1}. ${x.pre?x.pre+' …':''}</div><div class="answer"><span class="ph">Hier entsteht dein Satz …</span></div><div class="tiles"></div><div class="row"><button class="chk">Prüfen</button><button class="rst">Neu</button></div><div class="fb"></div>`;
+ const ans=d.querySelector('.answer'),tiles=d.querySelector('.tiles'),fb=d.querySelector('.fb');let miss=false,fin=false;
+ function build(){ans.innerHTML='<span class="ph">Hier entsteht dein Satz …</span>';tiles.innerHTML='';
+  shuffle(x.w).forEach(w=>{const b=document.createElement('button');b.className='tile';b.textContent=w;
+   b.onclick=()=>{if(fin)return;const ph=ans.querySelector('.ph');if(ph)ph.remove();
+    if(b.parentNode===tiles){ans.appendChild(b);}else{tiles.appendChild(b);if(!ans.querySelector('.tile'))ans.innerHTML='<span class="ph">Hier entsteht dein Satz …</span>';}};
+   tiles.appendChild(b);});}
+ build();
+ d.querySelector('.rst').onclick=()=>{if(fin)return;build();fb.classList.remove('show');};
+ d.querySelector('.chk').onclick=()=>{if(fin)return;const s=[...ans.querySelectorAll('.tile')].map(b=>b.textContent).join(' ');
+  if(tiles.children.length){fb.innerHTML='<span class="bad">Bitte alle Wörter verwenden.</span>';fb.classList.add('show');return;}
+  if(x.a.includes(s)){fin=true;ans.querySelectorAll('.tile').forEach(b=>b.classList.add('right'));fb.innerHTML=`<span class="good">✓ Richtig:</span> ${x.pre?x.pre+' ':''}${s}${x.p} – ${x.h}${tr(x.t)}`;upd(2,i,!miss);}
+  else{miss=true;fb.innerHTML=`<span class="bad">✗ Noch nicht.</span> Tipp: ${x.h}`;}
+  fb.classList.add('show');};
+ u2.appendChild(d);});
+
+// Übung 3
+const u3=document.getElementById('u3');
+U3.forEach((x,i)=>{const d=document.createElement('div');d.className='ex';
+ d.innerHTML=`<div class="q">${i+1}. ${x.s}</div><div class="rf"><button data-v="1">✓ richtig</button><button data-v="0">✗ falsch</button></div><div class="fb"></div>`;
+ const fb=d.querySelector('.fb');
+ d.querySelectorAll('button').forEach(b=>b.onclick=()=>{const v=b.dataset.v==='1';d.querySelectorAll('button').forEach(z=>z.disabled=true);
+  const good=v===x.ok;b.classList.add(good?'right':'false');
+  fb.innerHTML=(good?'<span class="good">✓ Genau!</span> ':'<span class="bad">✗ Leider nicht.</span> ')+(x.ok?'Der Satz ist korrekt. ':`Richtig ist: <b>${x.c}</b> `)+x.w+tr(x.t);
+  fb.classList.add('show');upd(3,i,good);});
+ u3.appendChild(d);});
+
+// Arbeitsblatt
+const L='abc';let t='MODALPARTIKELN – WO STEHEN SIE?\n\nÜbung 1: Welcher Satz ist richtig? Kreuze an.\n';
+U1.forEach((x,i)=>{t+=`\n${i+1}. `+x.o.map((o,k)=>`( ) ${L[k]}) ${o}`).join('\n   ')+'\n';});
+t+='\nÜbung 2: Bilde Sätze.\n';
+U2.forEach((x,i)=>{t+=`\n${i+1}. ${x.pre?x.pre+' … ':''}[ ${x.w.join(' / ')} ] ${x.p}\n   ________________________________________\n`;});
+t+='\nÜbung 3: Richtig (R) oder falsch (F)? Korrigiere die falschen Sätze.\n';
+U3.forEach((x,i)=>{t+=`\n${i+1}. ${x.s}   R  F\n   ________________________________________\n`;});
+t+='\n\nLÖSUNGEN\n\nÜbung 1: '+U1.map((x,i)=>`${i+1}${L[x.r]}`).join(', ');
+t+='\n\nÜbung 2:\n'+U2.map((x,i)=>`${i+1}. ${x.pre?x.pre+' ':''}${x.a[0]}${x.p}`).join('\n');
+t+='\n\nÜbung 3:\n'+U3.map((x,i)=>`${i+1}. ${x.ok?'R':'F → '+x.c}`).join('\n');
+document.getElementById('ws').textContent=t;
+</script>
+</body>
+</html>
