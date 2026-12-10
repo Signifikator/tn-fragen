@@ -1,0 +1,116 @@
+{
+ "quelle": "Kontext B2.1 · Kapitel 2 · Kursbuch S.28 · Aufgabe 1b",
+ "titel": "Sie suchen mich!",
+ "hinweis": "Lies die Stellenanzeige. Welche Aussagen sind richtig, welche falsch?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Die Firma sucht eine Person, die eine 100 %-Stelle haben möchte.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Überschrift:",
+     "text": "SOCIAL-MEDIA-MANAGER (m/w/d) in ^Vollzeit^"
+    }
+   ]
+  },
+  {
+   "frage": "Die Firma sucht eine Person, die Fakten zusammenfassen kann.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Aufgabengebiet:",
+     "text": "Erstellung von ^Berichten^ zu den Social-Media-Kanälen auf Basis von Datenanalysen"
+    }
+   ]
+  },
+  {
+   "frage": "Die Firma sucht eine Person, die digitale Inhalte für die Homepage erstellt.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Aufgabengebiet:",
+     "text": "^Gestaltung^ von Inhalten (Text, Bild und Video) für unsere Nutzer/innen, auch ^auf unserer Website^"
+    }
+   ]
+  },
+  {
+   "frage": "Die Firma sucht eine Person, die im Team und allein arbeiten kann.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Qualifikation:",
+     "text": "^Teamfähigkeit^, Engagement, ^selbstständige^ und zuverlässige ^Arbeitsweise^ sowie Kommunikationsstärke"
+    }
+   ]
+  },
+  {
+   "frage": "Die Firma sucht eine Person, die Sprachen gut beherrscht.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Qualifikation:",
+     "text": "sehr gute Ausdrucksweise, ^sicher in deutscher und englischer Sprache^"
+    }
+   ]
+  },
+  {
+   "frage": "Die Firma sucht eine Person, die eine Aufgabe ohne viel Verantwortung sucht.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Angebot:",
+     "text": "Arbeitsplatz ^mit Verantwortung^ in einem motivierten und kompetenten Team"
+    }
+   ]
+  },
+  {
+   "frage": "Die Firma sucht eine Person, die weiß, was ältere Kunden wollen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Qualifikation:",
+     "text": "Leidenschaft für Social Media, ^digitale Trends und Innovationen^"
+    }
+   ]
+  },
+  {
+   "frage": "Die Firma sucht eine Person, die Anfänger/in in dem Aufgabenbereich ist.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Qualifikation:",
+     "text": "^mind. 3 Jahre Berufserfahrung^ im Bereich Social Media, idealerweise in einer Agentur"
+    }
+   ]
+  },
+  {
+   "frage": "Die Firma sucht eine Person, die sich noch weiterentwickeln will.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Angebot:",
+     "text": "Angebote zur persönlichen ^Weiterentwicklung^ im Unternehmen"
+    }
+   ]
+  },
+  {
+   "frage": "Die Firma sucht eine Person, die eine langfristige Arbeit sucht.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Angebot:",
+     "text": "finanziell attraktive Vergütung, ^unbefristeter Vertrag^"
+    }
+   ]
+  }
+ ]
+}
