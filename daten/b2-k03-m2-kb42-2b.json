@@ -1,0 +1,110 @@
+{
+ "quelle": "Kontext B2.1 · Kapitel 3 · Kursbuch S.42 · Aufgabe 2b",
+ "titel": "Seid ihr aktiv?",
+ "hinweis": "Lies die Beiträge im Forum. Auf welche Person trifft die Aussage zu? Eine Person kann mehrmals die Lösung sein.",
+ "liste": [
+  "Fritz",
+  "Bascha",
+  "Yanis",
+  "Lina"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Wer nimmt an Demonstrationen teil?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 12–13:",
+     "text": "Ich äußere auch meine Meinung, indem ich mit anderen ^auf die Straße gehe. Letzte Woche zum Beispiel habe ich gegen den Klimawandel demonstriert.^"
+    }
+   ]
+  },
+  {
+   "frage": "Wer möchte sich ehrenamtlich engagieren?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Z. 30–31:",
+     "text": "Und ^ich möchte jetzt Mitglied in einem Verein an der Uni werden.^"
+    }
+   ]
+  },
+  {
+   "frage": "Wer versucht, auf bewussten Konsum zu achten?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 14–16:",
+     "text": "Außerdem versuche ich, darauf zu achten, was ich kaufe. ^Zum Beispiel kaufe ich von bestimmten Firmen keine Produkte, weil ich nicht damit einverstanden bin, unter welchen Bedingungen diese Produkte hergestellt werden.^"
+    }
+   ]
+  },
+  {
+   "frage": "Wer unterschreibt regelmäßig Petitionen?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Z. 25:",
+     "text": "Also, ich ^unterschreibe wirklich ständig Online-Petitionen^, fast täglich bekomme ich eine Nachricht mit der Aufforderung, etwas zu unterschreiben."
+    }
+   ]
+  },
+  {
+   "frage": "Wer weiß nicht, wen er/sie bei der nächsten Wahl wählen soll?",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 5:",
+     "text": "Ich finde das hilfreich, ich habe nämlich noch gar ^keine Ahnung, für wen ich mich entscheide.^"
+    }
+   ]
+  },
+  {
+   "frage": "Wer liest regelmäßig die Nachrichten?",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Z. 18–19:",
+     "text": "^Jeden Morgen auf dem Weg zur Arbeit und jeden Abend auf dem Rückweg informiere ich mich auf diversen Seiten über das Weltgeschehen.^"
+    }
+   ]
+  },
+  {
+   "frage": "Wer denkt auch an die nächsten Generationen?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Z. 32:",
+     "text": "Dieser Verein gibt kostenlos Nachhilfe für benachteiligte ^Kinder und Jugendliche. Die sind die Zukunft^, wir dürfen sie nicht vergessen."
+    }
+   ]
+  },
+  {
+   "frage": "Wer interessiert sich nicht für Politik?",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 6:",
+     "text": "Das liegt vielleicht auch daran, dass ich mich generell ^nicht so viel mit Politik beschäftige, es interessiert mich einfach nicht so richtig.^"
+    }
+   ]
+  },
+  {
+   "frage": "Wer möchte etwas positiv im Privatleben verändern?",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Z. 21–23:",
+     "text": "Ich versuche deshalb einfach, ^in meinem Umfeld Dinge positiv zu beeinflussen.^ Ich habe zum Beispiel neulich die Leute aus meinem Haus zum Grillen eingeladen."
+    }
+   ]
+  }
+ ]
+}
