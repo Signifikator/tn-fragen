@@ -1,0 +1,59 @@
+{
+ "quelle": "Kontext B2.1 · Kapitel 4 · Kursbuch S.58 · Aufgabe 2a",
+ "titel": "Die Sprache der Tiere",
+ "hinweis": "Lies den Text. Welche Überschrift passt zu welchem Abschnitt?",
+ "liste": [
+  "Mein Haustier – ein Gesprächspartner?",
+  "Digitale Suche nach Sprachsystemen",
+  "Überraschend – Was sich Tiere gegenseitig mitteilen",
+  "Was können unsere tierischen Verwandten?"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "fragen": [
+  {
+   "frage": "Abschnitt A („Wer ein Haustier hat, fragt sich immer wieder …“)",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 1–4:",
+     "text": "^Wer ein Haustier hat, fragt sich immer wieder, was Hund, Katze oder Kaninchen wohl gerade denken^ oder was sie einem sagen wollen. Seitdem Tiere bei uns Menschen leben, sprechen wir mit ihnen."
+    }
+   ]
+  },
+  {
+   "frage": "Abschnitt B („Anders verhält es sich bei Versuchen mit Affen …“)",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Z. 13–17:",
+     "text": "Anders verhält es sich bei Versuchen mit Affen. ^Menschenaffen wie Gorillas haben gezeigt, dass sie eine Zeichensprache erlernen können.^ Schimpansen können sogar auf Fragen antworten, indem sie an einem Computer auf Symbole tippen."
+    }
+   ]
+  },
+  {
+   "frage": "Abschnitt C („Bei anderen Tieren haben Forscherteams versucht …“)",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Z. 20–24:",
+     "text": "Bei anderen Tieren haben Forscherteams versucht, deren Sprache untereinander zu entschlüsseln. Sie fanden durch Beobachtung, Aufnahmen und Tests Erstaunliches heraus: ^Ein Großteil der Tiere ist fähig, elementare Informationen an die eigene Gruppe weiterzugeben.^"
+    }
+   ]
+  },
+  {
+   "frage": "Abschnitt D („Noch interessanter für die Erforschung der tierischen Kommunikation …“)",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 46–49:",
+     "text": "^Mithilfe von speziellen digitalen Lernprogrammen hat er mit einem internationalen Team die Aufnahmen der Wal-Laute analysiert.^"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext B2.1 · Kapitel 4 · Übungsbuch S.138 (52) · Aufgabe 1a",
+ "titel": "Online-Meetings",
+ "hinweis": "Welche Aussage passt zu welchem Begriff?",
+ "liste": [
+  "Man lernt die Kollegen und Kolleginnen auf jeden Fall besser kennen, wenn man sie auch mal auf dem Gang oder in der Kaffeeküche trifft.",
+  "Ich finde es super, dass ich nicht mehr für eine Besprechung in eine andere Filiale fahren muss.",
+  "Weil man sich ständig selbst sieht, kontrolliert man auch andauernd sein eigenes Aussehen vor der Kamera.",
+  "Ich finde es komisch, dass man sich im Gespräch nicht in die Augen sehen kann.",
+  "Nervig ist, wenn die Internetverbindung nicht gut ist oder irgendetwas mit dem Programm nicht funktioniert.",
+  "Viele Gesprächssignale, die man sonst über Gestik und Mimik bekommt, fehlen bei der Online-Kommunikation."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "der Blickkontakt",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "keine Anfahrt",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "technische Probleme",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "persönliche Kontakte",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "die optische Wirkung",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "die Körpersprache",
+   "richtig": 5,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "quelle": "Kontext B2.1 · Kapitel 4 · Kursbuch S.59 · Aufgabe 2b",
+ "titel": "Die Sprache der Tiere",
+ "hinweis": "Lies noch einmal. Über welche Tiere wird das im Text gesagt?",
+ "liste": [
+  "Pottwale",
+  "Menschenaffen",
+  "Haustiere",
+  "Erdmännchen"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "… beschreiben sogar das Aussehen eines Menschen.",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Z. 28–34:",
+     "text": "...wozu ^Erdmännchen darüber hinaus in der Lage sind: Sie können Menschen beschreiben.^ Wenn sie jemanden sehen, der sich nähert, können sie die Größe der Person und sogar die Farbe der Kleidung durch Laute differenzieren."
+    }
+   ]
+  },
+  {
+   "frage": "… sind in der Lage, sich mit uns über Zeichen zu verständigen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 13–15:",
+     "text": "^Menschenaffen wie Gorillas haben gezeigt, dass sie eine Zeichensprache erlernen können.^"
+    }
+   ]
+  },
+  {
+   "frage": "… verwenden in ihrer Gruppe eine eigene Sprache, an der sie sich erkennen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 40–41:",
+     "text": "Der Biologe Shane Gero vermutet, dass ^jede Walfamilie eine eigene Sprache verwendet.^"
+    }
+   ]
+  },
+  {
+   "frage": "… können mit etwas Training Befehle des Menschen verstehen.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Z. 4–6:",
+     "text": "Wir trainieren ^mit Hunden Kommandos wie „Sitz“ oder „Stopp“ oder bringen Vögeln bei, Wörter nachzusprechen.^"
+    }
+   ]
+  },
+  {
+   "frage": "… müssen als Jungtiere die Sprache ihrer Gruppe erst erlernen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 41–42:",
+     "text": "Die ^jungen Wale müssen diese Sprache wie kleine Kinder lernen.^"
+    }
+   ]
+  }
+ ]
+}

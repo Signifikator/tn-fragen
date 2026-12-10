@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext B2.1 · Kapitel 4 · Kursbuch S.60 · Aufgabe 1b",
+ "titel": "Klartext reden",
+ "hinweis": "Was wollen Jannik und Noah eigentlich sagen? Ordne die passenden „Übersetzungen“ zu.",
+ "liste": [
+  "Kannst du nicht ein Mal pünktlich sein, Jannik?",
+  "Na, danke, lieber Noah, für die tolle Begrüßung.",
+  "Jedes Mal lässt du mich warten.",
+  "Und du motzt immer.",
+  "Weil du immer zu spät kommst und mir nie Bescheid sagst.",
+  "Entspann dich mal. So macht das keinen Spaß, dich zu treffen."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "Für mich ist es nicht schön, statt einer Begrüßung Vorwürfe zu bekommen.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Ich finde es schade, dass du mich nicht informierst, wenn du zu spät kommst.",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Ich finde es nicht in Ordnung, dass du mich so oft kritisierst.",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Wenn du pünktlich wärst, würde ich mich freuen. Aber leider bist du so oft zu spät.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Ich würde mir wünschen, dass du lockerer mit der Situation umgehst.",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "Warum kommst du so spät? Für mich ist das ärgerlich, wenn ich immer auf dich warten muss.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

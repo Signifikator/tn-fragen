@@ -1,0 +1,97 @@
+{
+ "quelle": "Kontext B2.1 · Kapitel 4 · Übungsbuch S.140 (54) · Aufgabe 2a",
+ "titel": "Kommunikation mit allen Menschen",
+ "hinweis": "Lies den Text im Kursbuch noch einmal. Zu welchem Textabschnitt passt die Aussage?",
+ "liste": [
+  "Leicht gesagt (Leichte Sprache)",
+  "Mit den Händen sprechen",
+  "Aber was ist, wenn man nicht sehen kann?"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C"
+ ],
+ "fragen": [
+  {
+   "frage": "Wer nicht sehen kann, muss alle wichtigen Schreiben in Blindenschrift erhalten.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Z. 60–63:",
+     "text": "...für blinde Menschen oder Menschen mit Sehbehinderung werden ^Bescheide, Verträge und Formulare ohne zusätzliche Kosten in Blindenschrift oder Großdruck verschickt.^"
+    }
+   ]
+  },
+  {
+   "frage": "Ein Screenreader hilft beim Verstehen von Webseiten.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Z. 64–66:",
+     "text": "Um Informationen im Internet zu verstehen, nutzen viele blinde Menschen ^sogenannte Screenreader, die die Internettexte in Blindenschrift übersetzen oder vorlesen.^"
+    }
+   ]
+  },
+  {
+   "frage": "Nur die wichtigsten Informationen werden genannt.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 23–24:",
+     "text": "Die Seiten sind sehr übersichtlich gestaltet, ^nur die wirklich wichtigen Informationen sind sichtbar.^"
+    }
+   ]
+  },
+  {
+   "frage": "Mimik, Gestik und Hände übermitteln die Informationen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 40–42:",
+     "text": "Beim Sprechen wird der gesamte Körper eingesetzt: ^Mimik und Mund, Gestik, Bewegungen des Oberkörpers und der Hände.^"
+    }
+   ]
+  },
+  {
+   "frage": "Wichtige Informationen werden mit einfachen Wörtern und Sätzen formuliert.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 15–17:",
+     "text": "Diese Texte sind stark vereinfacht: Sie bestehen zum Beispiel ^nur aus kurzen Hauptsätzen und einfachen Wörtern.^"
+    }
+   ]
+  },
+  {
+   "frage": "Je nach Land und Region gibt es Unterschiede in den Gebärden.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 38–40:",
+     "text": "^Gebärdensprachen sind national und in Deutschland gibt es je nach Region verschiedene Gebärdendialekte.^"
+    }
+   ]
+  },
+  {
+   "frage": "Texte werden in großer Schrift geschrieben und optisch klar gestaltet.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 22–23:",
+     "text": "^Die Schrift ist größer und die Seiten sind sehr übersichtlich gestaltet^"
+    }
+   ]
+  },
+  {
+   "frage": "Bei Behördengesprächen muss auf Wunsch ein/e Dolmetscher/in hinzukommen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 49–53:",
+     "text": "Außerdem haben gehörlose Menschen ^einen rechtlichen Anspruch auf einen Gebärdendolmetscher/eine Gebärdendolmetscherin, wenn sie zum Beispiel mit einem Amt kommunizieren^"
+    }
+   ]
+  }
+ ]
+}
