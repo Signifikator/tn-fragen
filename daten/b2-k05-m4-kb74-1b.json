@@ -1,0 +1,90 @@
+{
+ "titel": "Umweltschutz, CityTree, Moos",
+ "hinweis": "Lies den Text und klicke auf die richtige Antwort.",
+ "quelle": "Kontext B2 · Kapitel 5 · Kursbuch S. 74 · Lesen 1b",
+ "fragen": [
+  {
+   "frage": "Umweltschutz ist",
+   "optionen": [
+    "ein wichtiges Thema für eine sehr aktive Minderheit in Deutschland.",
+    "in Deutschland für sehr viele ein wichtiges Thema – mit steigender Tendenz.",
+    "erst im letzten Jahr für viele Menschen in Deutschland wichtig geworden."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "A, Z. 1–3:",
+     "text": "^Umweltschutz^ ist ein ^wichtiges Thema,^ das geben jedenfalls ^rund 65 % der Menschen in Deutschland^ an."
+    },
+    {
+     "stelle": "A, Z. 7–9:",
+     "text": "Inzwischen ist es für viele wichtig und 16 % geben sogar an, dass das Thema für sie ^im letzten Jahr massiv an Bedeutung gewonnen^ hat."
+    }
+   ]
+  },
+  {
+   "frage": "Eine Firma aus Brandenburg hat den *CityTree* entwickelt,",
+   "optionen": [
+    "um die Luft in Städten zu verbessern.",
+    "um Bäume zu schützen.",
+    "um Bäume in Städten durch Moos zu ersetzen."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "A, Z. 10–12:",
+     "text": "Auch für die Gründer einer ^Firma aus Brandenburg^ ist Umweltschutz bedeutend. Daher haben sie an einer Idee gearbeitet, mit der sie die ^Luftqualität verbessern können.^"
+    },
+    {
+     "stelle": "A, Z. 19–21:",
+     "text": "Deshalb haben wir den weltweit ersten Bio-Tech-Filter zur nachweisbaren ^Verbesserung der Luftqualität entwickelt:^ Den ^CityTree.^"
+    }
+   ]
+  },
+  {
+   "frage": "Moos ist eine Pflanze, die",
+   "optionen": [
+    "Luft säubert und kühlt.",
+    "viel Wasser verbraucht.",
+    "anfällig für Krankheiten ist."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "A, Z. 38–40:",
+     "text": "Der künstliche Baum aus ^Moos reinigt und kühlt^ also schmutzige ^Stadtluft.^"
+    }
+   ]
+  },
+  {
+   "frage": "Im Bereich Landwirtschaft und Ernährung wünschen sich die meisten insbesondere",
+   "optionen": [
+    "mehr fleischlose Lebensmittel.",
+    "einen besseren Schutz der Tiere.",
+    "weniger Abfälle."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "B, Z. 4–10:",
+     "text": "Laut einer aktuellen Umfrage sehen die Menschen in Deutschland vor allem großen Handlungsbedarf im ^Bereich Landwirtschaft und Ernährung.^ Hier ist den Befragten mit ^rund 90 Prozent^ der Stimmen vor allem wichtig, dass der ^Verpackungsmüll verringert^ wird und ^weniger Lebensmittel weggeworfen^ werden."
+    }
+   ]
+  },
+  {
+   "frage": "In einigen Supermärkten gibt es Salat,",
+   "optionen": [
+    "der frisch zubereitet ist.",
+    "der im Supermarkt angebaut und geerntet wurde.",
+    "der von den Kunden selbst geerntet werden kann."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "B, Z. 31–35:",
+     "text": "Das Unternehmen Infarm aus Berlin hat die ^Idee für Supermärkte^ weiterentwickelt: In abgeschlossenen Glasvitrinen ^wächst Salat,^ der über eine Cloud-Lösung kontrolliert und versorgt wird und dann ^erntefrisch^ direkt an die Kunden verkauft werden kann."
+    }
+   ]
+  }
+ ]
+}
