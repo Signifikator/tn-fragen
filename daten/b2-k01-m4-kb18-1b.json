@@ -1,0 +1,29 @@
+{
+ "quelle": "Kontext B2 · Kapitel 1 · Kursbuch S. 18 · Aufgabe 1b",
+ "titel": "Känguru-Chroniken: Welche Textsorte?",
+ "hinweis": "Lies den Beginn der Känguru-Chroniken von Marc-Uwe Kling. Um welche Textsorte handelt es sich?",
+ "marken": [
+  "A",
+  "B"
+ ],
+ "fragen": [
+  {
+   "frage": "Um welche Textsorte handelt es sich?",
+   "optionen": [
+    "Ein Märchen, das von einem verzauberten Känguru handelt, das eigentlich ein Mensch ist und mithilfe seines Nachbarn den Zauber brechen will.",
+    "Eine lustige Satire mit einem frechen Känguru, das sprechen kann, in Berlin wohnt und bei jeder Gelegenheit kritische Kommentare von sich gibt."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 5–7:",
+     "text": "Das Känguru ist immer noch da. „Hallo“, ^sagt das Känguru^."
+    },
+    {
+     "stelle": "Z. 11–14:",
+     "text": "„Ich bin gerade gegenüber eingezogen, wollte mir Eierkuchen backen, und da ist mir aufgefallen, dass ich vergessen habe, ^Eier zu kaufen^ …“"
+    }
+   ]
+  }
+ ]
+}

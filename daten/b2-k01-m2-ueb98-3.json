@@ -1,0 +1,137 @@
+{
+ "quelle": "Kontext B2 · Kapitel 1 · Übungsbuch S. 98 · Aufgabe 3",
+ "titel": "Welcher Info-Text passt zu welcher Situation?",
+ "hinweis": "Ordne jeder Situation den passenden Text zu. Zu einer Situation passt kein Text.",
+ "liste": [
+  "Kuh-L-tur",
+  "Interkulturelle Kommunikation",
+  "Der erste Eindruck",
+  "Bühnen vor dem Aus?",
+  "Typisch?! – Woher wissen wir das?",
+  "Unmotivierte MitarbeiterInnen? … Wir helfen und geben Rat.",
+  "Ein Besuch lohnt sich",
+  "Interessiert an vielfältigen Welten?",
+  "Mit Vorurteilen bewusst umgehen",
+  "Ausbildung zum Professional Coach",
+  "Freiwilligenarbeit im Naturschutz – Projekte weltweit",
+  "Bühne frei",
+  "keine Lösung"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K",
+  "L",
+  "x"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Ein Kollege möchte eine Weiterbildung zum Thema *Vorurteile* besuchen.",
+   "richtig": 8,
+   "belege": [
+    {
+     "stelle": "Text I:",
+     "text": "Ziele des Seminars: sich eigener ^Vorurteile^ bewusst werden und damit umgehen."
+    }
+   ]
+  },
+  {
+   "frage": "2. Eine Freundin interessiert sich für historische Kunst aus Deutschland.",
+   "richtig": 12,
+   "belege": [
+    {
+     "stelle": "Kein Text passt:",
+     "text": "Keiner der Texte handelt von ^historischer Kunst aus Deutschland^. Das Museum in Text G zeigt Kunst und Kulturen aus aller Welt."
+    }
+   ]
+  },
+  {
+   "frage": "3. Sie möchten mit einem Bekannten ein gesellschaftskritisches Theaterstück sehen.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text C:",
+     "text": "Alle Personen des ^Stücks^ werden von fünf männlichen Schauspielern dargestellt … ^Sie sind ganz anders, als man das im ersten Moment denkt.^"
+    }
+   ]
+  },
+  {
+   "frage": "4. Ein Bekannter möchte sich über die Entstehung von Vorurteilen informieren.",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Text E:",
+     "text": "Das will die Filmemacherin Selena Gromer herausfinden … ^Wieso haben Menschen überhaupt Vorurteile?^"
+    }
+   ]
+  },
+  {
+   "frage": "5. Eine Bekannte schreibt in ihrer Freizeit Sketche und Kabarett-Stücke und möchte vor Publikum auftreten.",
+   "richtig": 11,
+   "belege": [
+    {
+     "stelle": "Text L:",
+     "text": "Besonders willkommen sind Künstler*innen, die ^kritische oder satirische Stücke aufführen^ … Interessiert? Wir freuen uns über eine kurze Vita …"
+    }
+   ]
+  },
+  {
+   "frage": "6. Die Tochter eines Kollegen möchte nach der Schule im Ausland arbeiten.",
+   "richtig": 10,
+   "belege": [
+    {
+     "stelle": "Text K:",
+     "text": "Freiwilligenarbeit im Naturschutz – ^Projekte weltweit^ … Du benötigst ^keine beruflichen Vorkenntnisse^ …"
+    }
+   ]
+  },
+  {
+   "frage": "7. Ihr Nachbar hat gerade Abitur gemacht und möchte sich später beruflich mit Tätigkeiten im internationalen Umfeld befassen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text B:",
+     "text": "^Interkulturelle Kompetenz^ … Master-Studiengang ^Interkulturelle Kommunikation^ …"
+    }
+   ]
+  },
+  {
+   "frage": "8. Sie möchten Informationen über einen Beruf, in dem man andere Menschen z. B. bei der Entscheidungsfindung unterstützt.",
+   "richtig": 9,
+   "belege": [
+    {
+     "stelle": "Text J:",
+     "text": "^Beratung^ und Mediation … Ausbildung zum ^Professional Coach^ … Coaching mit Einzelpersonen, Teams (Entscheidungskrise, Konfliktbearbeitung)"
+    }
+   ]
+  },
+  {
+   "frage": "9. Ihr Freund hat zwei Wochen frei und sucht einen Job. Er würde gerne bei einem kulturellen Event mithelfen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text A:",
+     "text": "Du willst von Anfang an dabei sein? Dann ^hilf mit^ und unterstütze uns beim Auf- und Abbau der Stände und Bühnen und/oder beim Verkauf der internationalen Speisen und Getränke."
+    }
+   ]
+  },
+  {
+   "frage": "10. Sie müssen für Ihre Chefin Informationen über verschiedene Angebote zum Thema *Teambildung* zusammenstellen.",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Text F:",
+     "text": "Wir bieten eine nützliche und klare Kurzübersicht über bewährte Methoden, mit deren Hilfe Sie das ^Wir-Gefühl^ in Ihrem Unternehmen (wieder) stärken können."
+    }
+   ]
+  }
+ ]
+}
