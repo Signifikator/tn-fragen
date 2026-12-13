@@ -1,0 +1,109 @@
+{
+ "quelle": "Kontext B2 · Kapitel 6 · Testheft Aufgabe 6 · Lesen",
+ "titel": "Gesundheitsapps – Fluch oder Segen?",
+ "hinweis": "Lies den Text und klicke auf die richtige Antwort.",
+ "fragen": [
+  {
+   "frage": "Apps, mit denen man das eigene Sportprogramm planen kann, gehören …",
+   "optionen": [
+    "zu den Lifestyle-Apps.",
+    "zu den medizinischen Apps.",
+    "zu den serviceorientierten Apps."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Absatz 1:",
+     "text": "Die meisten gehören zu den ^Lifestyle-Apps^. Das sind Apps, mit denen man zum Beispiel ^Schritte oder Kalorien zählen^ kann, ^Fitness-, Yoga- oder Ernährungsapps^."
+    }
+   ]
+  },
+  {
+   "frage": "Apps, die Ärzte verschreiben dürfen, …",
+   "optionen": [
+    "erleichtern das Leben von Erkrankten.",
+    "müssen von den Krankenkassen geprüft werden.",
+    "sind sehr teuer für die Patienten."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Absatz 2:",
+     "text": "Seit Oktober 2020 kann man einige Gesundheitsapps auch ^auf Rezept^ bekommen."
+    },
+    {
+     "stelle": "Absatz 2:",
+     "text": "Für die Kranken sind diese Apps ^eine wertvolle Hilfe^."
+    }
+   ]
+  },
+  {
+   "frage": "Bei Apps, die man umsonst runterladen kann, …",
+   "optionen": [
+    "ist Werbung das größte Problem.",
+    "wird garantiert, dass die Daten geschützt sind.",
+    "wird oft nur wenig angeboten oder man muss Angebote dazukaufen."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Absatz 3:",
+     "text": "Meist hat man mit diesen Apps nur ^eine Basisvariante mit nur wenigen Optionen oder Übungen^. Wenn man mehr möchte, ^muss man doch bezahlen^."
+    }
+   ]
+  },
+  {
+   "frage": "Mit den Apps kann man der Gesundheit auch schaden, …",
+   "optionen": [
+    "weil die Apps falsche Rezepte anzeigen können.",
+    "wenn man die eigenen Werte nicht richtig eingibt.",
+    "wenn man nur der App glaubt."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Absatz 3:",
+     "text": "… kann es dazu kommen, dass ^sich Menschen zu sehr auf die Apps verlassen^, zum Beispiel wenn es um die Diagnose von Krankheiten geht …"
+    },
+    {
+     "stelle": "Absatz 3:",
+     "text": "Wenn Menschen dann trotz Beschwerden nicht zum Arzt gehen, weil ^die Werte laut der App in Ordnung sind^, kann das ein Problem werden."
+    }
+   ]
+  },
+  {
+   "frage": "Der Besuch beim Arzt ist wichtig, …",
+   "optionen": [
+    "um zu besprechen, wie man die App verwendet.",
+    "wenn die App eine schwere Krankheit erkennt.",
+    "wenn man Schmerzen hat, egal was die App sagt."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Absatz 3:",
+     "text": "Wenn Menschen dann trotz Beschwerden nicht zum Arzt gehen, weil ^die Werte laut der App in Ordnung sind^, kann das ein Problem werden."
+    },
+    {
+     "stelle": "Absatz 3:",
+     "text": "Gerade wenn man schon Beschwerden hat, ^sollte man immer erst zur Ärztin gehen^ und sich auch mit ihr über die Nutzung der Apps beraten."
+    }
+   ]
+  },
+  {
+   "frage": "Verschiedene Stellen helfen den Nutzerinnen und Nutzern, …",
+   "optionen": [
+    "den Datenschutz und die Sicherheit der Apps zu beurteilen.",
+    "die eigenen Daten richtig einzugeben und zu speichern.",
+    "mithilfe der Apps die Gesundheit zu verbessern."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Absatz 4:",
+     "text": "Dafür gibt es von ^verschiedenen Stellen^, zum Beispiel von Krankenkassen, Checklisten, Tipps und Tools, mit denen man ^Apps prüfen^ kann. Besonders wichtig ist dabei die Frage, ^was mit den eingegebenen Informationen^ über die Nutzerinnen und Nutzer ^passiert^."
+    }
+   ]
+  }
+ ]
+}
