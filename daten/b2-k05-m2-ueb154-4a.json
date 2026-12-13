@@ -1,0 +1,93 @@
+{
+ "quelle": "Kontext B2, Übungsbuch S. 154, Aufgabe 4a",
+ "titel": "Überschriften zuordnen",
+ "hinweis": "Lies die Überschriften. Welche Überschrift passt am besten zu welchem Text? Wähle für jeden Text eine Überschrift.",
+ "liste": [
+  "Gewinnsteigerung dank zufriedenem Personal",
+  "Die Internetnutzung nimmt ab",
+  "Neue Kunden gewinnen durch innovative Aktion",
+  "Potenzial von Gamification im Unterricht",
+  "Internet bleibt an der Spitze",
+  "Ganz Österreich mit einer neuen App erkunden",
+  "Nutzungsverhalten von jungen Menschen im Netz",
+  "Gamification bringt Vorteile für Firmen und Angestellte",
+  "Gesundheitliche Schäden durch Online-Sucht",
+  "Bessere Noten in Computerklassen"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j"
+ ],
+ "fragen": [
+  {
+   "frage": "Text 1",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Text 1:",
+     "text": "Seit über 30 Jahren gibt es das World Wide Web und in dieser Zeit hat es sich zur ^beliebtesten Freizeitbeschäftigung^ der Deutschen entwickelt. Fast ^97 Prozent^ geben an, das Internet regelmäßig zu nutzen – und ^ein Abwärtstrend ist nicht zu erkennen^."
+    }
+   ]
+  },
+  {
+   "frage": "Text 2",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text 2:",
+     "text": "Denn ^Games können die Kreativität fördern^, für Erholung sorgen oder sogar soziale Beziehungen schaffen."
+    },
+    {
+     "stelle": "Text 2:",
+     "text": "Sie kann dieses aber ^sinnvoll ergänzen^, um so ^für alle Lerntypen passende Lernumgebungen^ zu schaffen."
+    }
+   ]
+  },
+  {
+   "frage": "Text 3",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Text 3:",
+     "text": "Das Internet ist im Leben der ^unter 30-jährigen^ nicht mehr wegzudenken, denn laut einer diesjährigen Umfrage sind sie alle ^regelmäßig im Internet unterwegs^. ^Mit Abstand am beliebtesten^ ist dabei der Austausch von (Kurz-)Nachrichten …"
+    }
+   ]
+  },
+  {
+   "frage": "Text 4",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text 4:",
+     "text": "Die Marketing-Agentur ^erhofft^ sich mit dem Angebot, ^neue Zielgruppen anzusprechen^ und die Konkurrenz abzuhängen."
+    },
+    {
+     "stelle": "Text 4:",
+     "text": "Beim diesjährigen ^Launchen der App^ kann man in den ersten Monaten nicht nur Pokale erhalten und die Vorfreude steigern, sondern auch ^einen Kurzurlaub gewinnen^."
+    }
+   ]
+  },
+  {
+   "frage": "Text 5",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Text 5:",
+     "text": "So können ^Arbeitszufriedenheit und Mitarbeitermotivation^ um bis zu ein Drittel ^gesteigert^ werden, außerdem kommt es weniger oft zu Fehlern."
+    },
+    {
+     "stelle": "Text 5:",
+     "text": "Auf diese Weise können ^die Unternehmen^ auch Ideen zur Verbesserung der firmeninternen Prozesse erhalten."
+    }
+   ]
+  }
+ ]
+}
