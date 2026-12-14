@@ -1,0 +1,70 @@
+{
+ "quelle": "Kontext B2, Kursbuch S. 26, Aufgabe 1c",
+ "titel": "Ziele und Chancen von Vielfalt im Unternehmen",
+ "hinweis": "Lies den Text „Ziele und Chancen von Vielfalt im Unternehmen“. Stimmt die Aussage?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Mit Diversity Management wollen Unternehmen allen Mitarbeitenden die gleichen Möglichkeiten bieten.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 13–14:",
+     "text": "Das große Ziel von Diversity Management ist ^Chancengleichheit für alle^."
+    }
+   ]
+  },
+  {
+   "frage": "Wenn man Diversität im Unternehmen erreichen will, können Kreativität und Ideenvielfalt der Mitarbeiter/innen nicht immer voll ausgeschöpft werden.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 14–18:",
+     "text": "Gelingen kann das nur in einer toleranten, produktiven und flexiblen Atmosphäre, in der ^eine Vielfalt an Ideen wachsen kann^ und ^überraschende Lösungen gefunden werden können^."
+    },
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Wenn man Diversität im Unternehmen erreicht, kann die Ideenvielfalt der Mitarbeiter/innen ^gut genutzt^ werden."
+    }
+   ]
+  },
+  {
+   "frage": "In vielfältigen Teams können alle Beteiligten voneinander lernen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 19–23:",
+     "text": "Denn sie können aufgrund ihres vielfältigen und breiten Wissens und ihrer unterschiedlichen Einstellungen, sich gegenseitig bereichern, zu einem bunten Team zusammenwachsen und ^voneinander lernen^."
+    }
+   ]
+  },
+  {
+   "frage": "Durch Diversity Management wird die Kommunikation im Unternehmen gefördert.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 24–27:",
+     "text": "Es liegt in der Natur der Sache, dass Diversität auch die interkulturellen Kompetenzen aller Beteiligten fördert und ^die sprachliche Kommunikation und den Austausch untereinander unterstützt^."
+    }
+   ]
+  },
+  {
+   "frage": "Dank eines bunten Teams können Firmen auch international besser agieren.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 27–32:",
+     "text": "Auch davon profitieren Unternehmen, denn so können sie ^erfolgreicher mit der Kundschaft oder Partnern aus dem In- und Ausland kommunizieren^ und sowohl sprachliche als auch interkulturelle Missverständnisse vermeiden."
+    }
+   ]
+  }
+ ]
+}

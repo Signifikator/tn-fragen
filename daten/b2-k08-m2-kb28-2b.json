@@ -1,0 +1,90 @@
+{
+ "quelle": "Kontext B2, Kursbuch S. 28, Aufgabe 2b",
+ "titel": "Freundschaft – welcher Text passt?",
+ "hinweis": "Lies die Texte A bis D zum Thema Freundschaft noch einmal. Zu welchem Text passt die Aussage? Ein Text passt zu mehreren Aussagen.",
+ "liste": [
+  "Text A",
+  "Text B",
+  "Text C",
+  "Text D"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Das Entstehen von Freundschaften hängt oft von einem Zufall ab.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text B, Z. 5–10:",
+     "text": "So wurde bei Studierenden an der Universität Münster ^per Los bestimmt^, wo sie bei einer Einführungsveranstaltung sitzen sollten. Die Befragung ein Jahr später zeigte, dass eher diejenigen miteinander befreundet waren, ^die beim ersten Kennenlernen nebeneinander gesessen hatten^."
+    }
+   ]
+  },
+  {
+   "frage": "Man kann nicht viele echte Freunde und Freundinnen haben.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text A, Z. 1–4:",
+     "text": "Frauen haben im statistischen Durchschnitt 6,5 und Männer 5,5 echte Freunde, so die Anthropologin Dr. Elisabeth Oberzaucher. ^Mehr ist nicht möglich^ – denn eine Freundschaft wächst langsam."
+    }
+   ]
+  },
+  {
+   "frage": "Die Vorstellung von Freundschaft ist kulturell unterschiedlich.",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text D, Z. 1–3:",
+     "text": "Begegnet man Menschen aus anderen Ländern oder Kulturkreisen, zeigen sich oft auch ^verschiedene Vorstellungen von Freundschaft^."
+    }
+   ]
+  },
+  {
+   "frage": "Freunde geben uns eine Bestätigung und ein gutes Gefühl.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text C, Z. 11–12:",
+     "text": "Gute Freunde ^bestätigen uns in unseren sozialen Rollen^ und ^stärken unser Selbstwertgefühl^."
+    }
+   ]
+  },
+  {
+   "frage": "In Familien herrscht heute meistens ein freundschaftliches Verhältnis.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text A, Z. 15–17:",
+     "text": "Statt Autorität und Distanz herrscht zwischen Kindern und Eltern heute meist ^freundschaftliche Nähe^."
+    }
+   ]
+  },
+  {
+   "frage": "Freundschaften entwickeln sich nur, wenn man Persönliches teilt.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text C, Z. 5–8:",
+     "text": "Allerdings entwickeln sich lose Bekanntschaften ^nur dann^ zu Freundschaften, wenn man sich nach und nach öffnet und ^persönliche Gedanken und Gefühle äußert^."
+    }
+   ]
+  },
+  {
+   "frage": "Freundschaften haben heute oft den gleichen Stellenwert wie Familie.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text A, Z. 7–10:",
+     "text": "Oft ^ersetzen Freunde und Freundinnen die Familie^. Sie sind es, mit denen man die Krisen und Höhepunkte, die Probleme und die glücklichen Momente teilt."
+    }
+   ]
+  }
+ ]
+}

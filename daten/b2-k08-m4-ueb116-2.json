@@ -1,0 +1,101 @@
+{
+ "quelle": "Kontext B2, Übungsbuch S. 116, Aufgabe 2",
+ "titel": "Spaß am Teamtag – ist das die Lösung?",
+ "hinweis": "Du liest in einer Zeitung einen Artikel über Teamevents. Wähle bei jeder Aufgabe die richtige Lösung.",
+ "fragen": [
+  {
+   "frage": "Teamevents in den Gebäuden der Firmen …",
+   "optionen": [
+    "liegen im Trend.",
+    "sind einfach zu planen.",
+    "werden von vielen Firmen selbst organisiert."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 9–12:",
+     "text": "Schon lange sind Coaching-Angebote ^in den firmeneigenen Räumen^ beliebt […]. Solche Veranstaltungen lassen sich gut in den Arbeitsalltag integrieren und ^erfordern daher keine allzu großen organisatorischen Anstrengungen^."
+    }
+   ]
+  },
+  {
+   "frage": "Events mit dem Fokus auf Spaß und Unterhaltung …",
+   "optionen": [
+    "eignen sich für neue Teams oder online-Teams.",
+    "sind in der Teamforschung hoch angesehen.",
+    "wirken besonders langfristig nach."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 14–16:",
+     "text": "Oft liegt dann der Fokus eher auf Spaß und Abenteuer […]. Das ist ^vor allem dann zielführend, wenn sich Teams neu kennenlernen, oder für Teams, die ausschließlich virtuell zusammenarbeiten^."
+    }
+   ]
+  },
+  {
+   "frage": "Eine Teambuilding-Maßnahme ist erfolgreich, …",
+   "optionen": [
+    "wenn Auftraggebende und Veranstaltende ein gutes Gefühl haben.",
+    "wenn die Teilnehmenden sich amüsieren.",
+    "wenn sie langfristig positive Auswirkungen auf die Zusammenarbeit hat."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Z. 16–20:",
+     "text": "Allerdings ist inzwischen wissenschaftlich erwiesen, dass sich solche Spaßevents allein ^nicht nachhaltig auf die Zusammenarbeit in Teams auswirken^. Aber genau das ist für erfolgreiches Teambuilding wichtig […]."
+    },
+    {
+     "stelle": "Z. 36–37:",
+     "text": "[…] kann das ^langfristig wirken^."
+    }
+   ]
+  },
+  {
+   "frage": "Marjan Rubens empfiehlt den Unternehmen …",
+   "optionen": [
+    "die Teamevents nicht von den Kosten abhängig zu machen.",
+    "Teamevents regelmäßig durchzuführen.",
+    "Kosten und gewünschte Wirkung in Relation zu setzen."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Z. 30–32:",
+     "text": "„Deswegen empfehle ich, die Inhalte von Teamevents kritisch zu hinterfragen […]. Die entscheidende Frage ist, ob ^die Kosten für das Event im Verhältnis zum Effekt stehen^“, erklärt Rubens."
+    }
+   ]
+  },
+  {
+   "frage": "Effektive Teamevents …",
+   "optionen": [
+    "kombinieren Spaß- und Analysephasen.",
+    "fördern Teams durch gemeinsames Bearbeiten von Aufgaben.",
+    "stärken das Wir-Gefühl durch ein geselliges Essen."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 33–35:",
+     "text": "Wichtig ist aus seiner Sicht, dass man ^Unterhaltung und Reflexion verbindet^. Wer zum Beispiel mit seinem Team bei einem Escape-Game komplizierte Rätsel lösen möchte, der kann dies ^mit einer intensiven Austauschphase abrunden^."
+    }
+   ]
+  },
+  {
+   "frage": "Die Wahl des besten Teamevents …",
+   "optionen": [
+    "spielt eine nebensächliche Rolle, wenn alle Beteiligten Spaß haben.",
+    "hängt von den Bedürfnissen des jeweiligen Teams ab.",
+    "können Teamcoaches am besten treffen."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 39–41:",
+     "text": "„Man muss sich über den ^Zweck und das Ziel der Veranstaltung^ im Klaren sein. Je nachdem kann auch mal der Spaß im Vordergrund stehen. Geht es aber darum, Vertrauen aufzubauen, dann kann ein Klettergarten und anschließende Reflexion die richtige Wahl sein.“"
+    }
+   ]
+  }
+ ]
+}
