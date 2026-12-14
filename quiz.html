@@ -86,6 +86,14 @@ h1{font-size:1.45rem; line-height:1.2; margin:0 0 6px}
 .opt.bad .buchstabe{background:var(--bad); color:var(--card)}
 .opt[disabled]{cursor:default}
 .opt.aus{opacity:.55}
+.opt.sel{border-color:var(--accent); background:color-mix(in srgb,var(--accent) 12%,var(--card))}
+.opt.sel .buchstabe{background:var(--accent); color:var(--card)}
+.mehrfach-hinweis{display:block; margin:-4px 0 10px 2.2em; font-size:.88rem; font-weight:400; color:var(--muted)}
+.pruefen{
+  margin:10px 0 0; font:inherit; font-size:.95rem; font-weight:600; color:var(--card);
+  background:var(--accent); border:0; border-radius:8px; padding:8px 18px; cursor:pointer;
+}
+.pruefen[disabled]{opacity:.4; cursor:default}
 .opt.bad .text{text-decoration:line-through; text-decoration-thickness:1px}
 .rueckmeldung{min-height:1.3em; margin:8px 2px 0; font-size:.95rem; font-weight:600}
 .rueckmeldung.ok{color:var(--ok)}
@@ -199,7 +207,7 @@ function aufbauen(){
   MARKEN = AUFGABE.marken || "abcdefgh".split("");
   document.title = AUFGABE.titel + " – Quiz";
   elFragen.textContent = ""; elPunkte.textContent = "";
-  stand = AUFGABE.fragen.map(() => ({fehler: 0, geloest: false}));
+  stand = AUFGABE.fragen.map(() => ({fehler: 0, geloest: false, sel: new Set(), fest: new Set()}));
 
   AUFGABE.fragen.forEach((f, i) => {
     elPunkte.appendChild(neu("span", "punkt"));
@@ -209,6 +217,11 @@ function aufbauen(){
     h.appendChild(neu("span", "nr", (i + 1) + "."));
     const stamm = neu("span"); kursiv(stamm, f.frage); h.appendChild(stamm);
     karte.appendChild(h);
+    const mehrfach = Array.isArray(f.richtig);
+    if(mehrfach){
+      karte.appendChild(neu("span", "mehrfach-hinweis",
+        "Mehrere Antworten sind richtig (" + f.richtig.length + "). Wähle alle richtigen aus und klicke dann auf „Prüfen“."));
+    }
 
     const liste = neu("div", "optionen");
     liste.setAttribute("role", "group");
@@ -220,10 +233,16 @@ function aufbauen(){
       b.appendChild(neu("span", "buchstabe", MARKEN[j] || ""));
       const t = neu("span", "text"); kursiv(t, o); b.appendChild(t);
       b.appendChild(neu("span", "symbol"));
-      b.addEventListener("click", () => waehlen(i, j));
+      b.addEventListener("click", () => mehrfach ? umschalten(i, j) : waehlen(i, j));
+      if(mehrfach) b.setAttribute("aria-pressed", "false");
       liste.appendChild(b);
     });
     karte.appendChild(liste);
+    if(mehrfach){
+      const pb = neu("button", "pruefen", "Prüfen"); pb.type = "button"; pb.disabled = true;
+      pb.addEventListener("click", () => pruefen(i));
+      karte.appendChild(pb);
+    }
     const r = neu("div", "rueckmeldung"); r.id = "r" + i; r.setAttribute("aria-live", "polite");
     karte.appendChild(r);
     const belege = f.belege || [];
@@ -265,6 +284,48 @@ function waehlen(i, j){
     knopf.querySelector(".symbol").textContent = "✗";
     r.className = "rueckmeldung bad";
     r.textContent = "Leider falsch. Probier es noch einmal.";
+    falschTon();
+  }
+  anzeigen();
+}
+
+function umschalten(i, j){
+  const s = stand[i]; if(s.geloest || s.fest.has(j)) return;
+  const knoepfe = elFragen.children[i].querySelectorAll(".opt");
+  if(s.sel.has(j)) s.sel.delete(j); else s.sel.add(j);
+  knoepfe[j].classList.toggle("sel", s.sel.has(j));
+  knoepfe[j].setAttribute("aria-pressed", String(s.sel.has(j)));
+  elFragen.children[i].querySelector(".pruefen").disabled = s.sel.size === 0;
+}
+
+function pruefen(i){
+  const f = AUFGABE.fragen[i], s = stand[i];
+  if(s.geloest || s.sel.size === 0) return;
+  const karte = elFragen.children[i];
+  const knoepfe = karte.querySelectorAll(".opt"), r = document.getElementById("r" + i);
+  let falsch = 0;
+  s.sel.forEach(j => {
+    const k = knoepfe[j]; k.classList.remove("sel"); k.disabled = true; s.fest.add(j);
+    if(f.richtig.includes(j)){ k.classList.add("ok"); k.querySelector(".symbol").textContent = "✓"; }
+    else { falsch++; k.classList.add("bad"); k.querySelector(".symbol").textContent = "✗"; }
+  });
+  s.sel.clear();
+  const fehlt = f.richtig.filter(j => !s.fest.has(j)).length;
+  const pb = karte.querySelector(".pruefen");
+  if(falsch === 0 && fehlt === 0){
+    s.geloest = true;
+    knoepfe.forEach(k => { k.disabled = true; if(!k.classList.contains("ok")) k.classList.add("aus"); });
+    pb.hidden = true;
+    r.className = "rueckmeldung ok";
+    r.textContent = s.fehler === 0 ? "Richtig!" : "Richtig – jetzt stimmt es.";
+    const bl = document.getElementById("b" + i); if(bl) bl.hidden = false;
+    bling();
+  } else {
+    s.fehler++;
+    pb.disabled = true;
+    r.className = "rueckmeldung bad";
+    r.textContent = falsch ? "Nicht ganz: Mindestens eine Antwort stimmt nicht (rot). Wähle die fehlenden richtigen Antworten und prüfe noch einmal."
+                           : "Noch nicht vollständig: Es fehlen richtige Antworten.";
     falschTon();
   }
   anzeigen();
