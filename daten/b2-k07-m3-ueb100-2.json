@@ -1,0 +1,83 @@
+{
+ "quelle": "Kontext B2, Übungsbuch S. 100, Aufgabe 2",
+ "titel": "Studium früher und heute",
+ "hinweis": "Lies den Text „Studium früher und heute“ im Kursbuch (Aufgabe 1b) noch einmal. Welches Satzende passt zu welchem Satzanfang?",
+ "liste": [
+  "die eine Professur erhalten.",
+  "änderte sich die Unterrichtsart.",
+  "deren Familien wohlhabend waren.",
+  "wurden nur wenige Fächer angeboten.",
+  "wurde vieles an den Unis modernisiert.",
+  "verringerte sich die Studiendauer."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "Im Mittelalter haben Männer studiert, …",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Z. 4–7:",
+     "text": "Anschließend wurden im Mittelalter und in der Neuzeit zahlreiche Universitäten gegründet, an denen in der Regel ^Söhne reicher oder adeliger Familien^ studierten."
+    }
+   ]
+  },
+  {
+   "frage": "In den Anfängen der Universitäten …",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Z. 22–24:",
+     "text": "An den ersten Universitäten gab es anfangs ^nur drei Fakultäten^ (Theologie, Jura und Philosophie), danach folgte das Fach Medizin […]."
+    }
+   ]
+  },
+  {
+   "frage": "Durch die Reformen von W. v. Humboldt …",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 34–40:",
+     "text": "Nachdem Wilhelm von Humboldt Anfang des 19. Jahrhunderts ^Reformen^ im Bildungssystem eingeführt hatte, […] ^Seminare als Unterrichtsform^, in der Professoren und Studierende gemeinsam diskutierten und forschten, ^wurden eingeführt^."
+    }
+   ]
+  },
+  {
+   "frage": "Nachdem Studierende 1968 demonstriert hatten, …",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Z. 10–14:",
+     "text": "Einen großen Einfluss auf die universitäre Lehre hatte die internationale Studentenbewegung, die 1968 einen Bruch mit veralteten Traditionen forderte und unter anderem für ^zeitgemäße Lerninhalte^ und Chancengleichheit für Studierende aus allen Schichten kämpfte."
+    }
+   ]
+  },
+  {
+   "frage": "Dank des europaweiten Bologna-Prozesses …",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Z. 14–20:",
+     "text": "1999 schließlich wurde mit dem ^Bologna-Prozess^ eine transnationale Hochschulreform begonnen […]. Sobald der Bachelor-Studiengang eingeführt war, hat sich in Deutschland die ^durchschnittliche Studiendauer auf acht Semester verkürzt^."
+    }
+   ]
+  },
+  {
+   "frage": "Bis heute gibt es weniger Frauen als Männer, …",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 49–51:",
+     "text": "Heutzutage ist die Zahl der Frauen im Studium so hoch wie die der Männer, es gibt jedoch noch deutlich ^mehr männliche Professoren^."
+    }
+   ]
+  }
+ ]
+}

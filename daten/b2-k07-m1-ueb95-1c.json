@@ -1,0 +1,60 @@
+{
+ "quelle": "Kontext B2, Übungsbuch S. 95, Aufgabe 1c",
+ "titel": "Welcher Lerntyp passt zu welcher Person?",
+ "hinweis": "Lies noch einmal die vier Texte A bis D aus Aufgabe 1a. Welche Beschreibung passt zu welcher Person? Wähle für jede Beschreibung eine Person.",
+ "liste": [
+  "Person A",
+  "Person B",
+  "Person C",
+  "Person D"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Typ: analytisch und genau",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text B:",
+     "text": "Ich brauche ^eine genaue Erklärung^. Deshalb lese ich immer die ^Bedienungsanleitungen^ oder ich benutze Hilfsmittel wie ein ^Grammatikbuch^ oder ein Tutorial."
+    }
+   ]
+  },
+  {
+   "frage": "Typ: kommunikativ und gesellig",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text D:",
+     "text": "Ich brauche laufend den ^Austausch mit anderen Menschen^, wenn ich eine Sprache lerne. […] Die Hauptsache ist doch, dass ich mich ^mit anderen unterhalten^ kann."
+    }
+   ]
+  },
+  {
+   "frage": "Typ: fleißig, aber unsicher",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text C:",
+     "text": "Vor allem in Prüfungen kann ich die Sprache ^nicht so souverän^ verwenden, dass ich dann auch problemlos bestehe. Dabei ^lerne ich vor den Tests tagelang^. Während der Tests kann ich mein Wissen aber nicht abrufen."
+    }
+   ]
+  },
+  {
+   "frage": "Typ: abwechslungsreich und multimedial",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text A:",
+     "text": "Mich motivieren Aufgaben, bei denen ich ^viel hören, sehen und sprechen^ kann. […] Ich arbeite am liebsten mit ^Videos oder Podcasts^ und ich mache bei einer ^Theatergruppe^ mit, die Stücke auf Deutsch aufführt."
+    }
+   ]
+  }
+ ]
+}

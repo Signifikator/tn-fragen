@@ -1,0 +1,76 @@
+{
+ "quelle": "Kontext B2, Übungsbuch S. 102, Aufgabe 1",
+ "titel": "Das deutsche Schulsystem – richtig oder falsch?",
+ "hinweis": "Sieh dir die Grafik zum deutschen Schulsystem an. Stimmt die Aussage?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "In Deutschland gehen die Kinder mindestens neun Jahre in die Schule.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Grafik:",
+     "text": "^Klasse 1 bis 4^ Grundschule, danach ^Klasse 5 bis 9^ an der Haupt-/Mittelschule, Realschule oder am Gymnasium."
+    }
+   ]
+  },
+  {
+   "frage": "Nach der fünften Klasse besuchen die Kinder unterschiedliche Schulformen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Nach der ^vierten^ Klasse besuchen die Kinder verschiedene Schulformen."
+    }
+   ]
+  },
+  {
+   "frage": "Um eine Fachhochschule zu besuchen, muss man nach der Realschule noch drei Jahre weiter zur Schule gehen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Grafik:",
+     "text": "Die Realschule endet nach ^Klasse 10^. Die Fachoberschule geht bis ^Klasse 13^ und führt zur Fachhochschule."
+    }
+   ]
+  },
+  {
+   "frage": "Der Besuch der Realschule dauert sechs Jahre.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Grafik:",
+     "text": "Realschule: ^Klasse 5 bis 10^."
+    }
+   ]
+  },
+  {
+   "frage": "Beim Abschluss des Gymnasiums ist man in der Regel siebzehn Jahre alt.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Beim Abschluss des Gymnasiums ist man in der Regel ^18 oder 19^ Jahre alt."
+    }
+   ]
+  },
+  {
+   "frage": "Zur Universität wird man mit Abitur zugelassen, also wenn man das Gymnasium abgeschlossen hat.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Grafik:",
+     "text": "Das ^Gymnasium^ geht bis ^Klasse 13^ und führt zur ^Uni^."
+    }
+   ]
+  }
+ ]
+}

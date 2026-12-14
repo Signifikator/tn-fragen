@@ -1,0 +1,87 @@
+{
+ "quelle": "Kontext B2, Übungsbuch S. 103, Aufgabe 3a",
+ "titel": "Meinungen zur Schulbildung",
+ "hinweis": "Lies die Meinungsäußerungen a bis h über Schulbildung. Welche Äußerung passt zu welcher Überschrift? Eine Äußerung passt nicht. Äußerung a ist das Beispiel (Überschrift 0) und kommt nicht noch einmal vor.",
+ "liste": [
+  "In Deutschland hat jedes Bundesland …",
+  "In anderen Ländern gibt es zentrale …",
+  "Ich interessiere mich schon seit meiner Kindheit …",
+  "Die Schulzeit ist eine prägende Zeit …",
+  "Die Konzepte für die Grundschule …",
+  "Die offiziellen Schulpläne …",
+  "In der Schule lernt man nicht nur …",
+  "Ich war gern in der Schule …"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h"
+ ],
+ "fragen": [
+  {
+   "frage": "Persönliche Erfahrungen entscheidend für Berufswahl",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text c:",
+     "text": "Ich interessiere mich schon seit meiner Kindheit für ^Geschichte^, obwohl der Unterricht nicht wirklich spannend war. […] Nach dem Abschluss wurde ich selbst ^Geschichtslehrerin^, um das besser zu machen."
+    }
+   ]
+  },
+  {
+   "frage": "Zu viel Druck an höheren Schulen",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Text e:",
+     "text": "[…] auf dem Gymnasium wird ^zu viel Wert auf die messbare Leistung^ gelegt […]. So wird die ^Schulzeit zur Stresszeit^ und viele schaffen es nicht bis zum Abitur."
+    }
+   ]
+  },
+  {
+   "frage": "Ohne Förderung schlechtere Chancen",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text d:",
+     "text": "Wenn sie in dieser Zeit ^nicht gefördert und unterstützt^ werden […], dann kann sich das auf ihren weiteren Lebensweg ^negativ auswirken^."
+    }
+   ]
+  },
+  {
+   "frage": "Schulzeit ist in vielerlei Hinsicht prägend fürs Leben",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Text g:",
+     "text": "In der Schule lernt man nicht nur wichtige Inhalte, sondern man ^findet Freunde^ und ^probiert sich auch selbst aus^. […] Die Schulzeit ist also eine ^entscheidende Etappe in der Entwicklung^ junger Menschen […]."
+    }
+   ]
+  },
+  {
+   "frage": "Leistungen besser einschätzbar durch faires Verfahren",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text b:",
+     "text": "So ein System ist ^gerechter, transparenter und motivierender^, denn zukünftige Arbeitgeber wollen die vorgelegten Zeugnisnoten ^vergleichen und richtig einschätzen^ können."
+    }
+   ]
+  },
+  {
+   "frage": "Stärkere Individualität bei Schulinhalten gefordert",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Text h:",
+     "text": "Wäre es nicht schön, wenn die Schüler und Schülerinnen ^stärker selbst bestimmen könnten, was sie lernen^? […] So ein Angebot würde die Leistung von vielen verbessern."
+    }
+   ]
+  }
+ ]
+}
