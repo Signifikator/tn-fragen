@@ -1,0 +1,48 @@
+{
+ "quelle": "Kontext B2, Übungsbuch S. 113, Aufgabe 3a",
+ "titel": "Eine Radiosendung zum Thema Freundschaft – wer antwortet auf welche Frage?",
+ "hinweis": "Du hast die Aussagen der drei Personen gehört (Hörtext 2.12). Wer antwortet auf welche Frage? Wähle die passende Person.",
+ "liste": [
+  "Person A",
+  "Person B",
+  "Person C"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Welchen Stellenwert haben Freunde und Freundinnen für Sie?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext, Person B:",
+     "text": "„Meine Freunde sind ^sehr wichtig für mich^. … Meine Familie sehe ich nur ungefähr zweimal im Jahr. … gerade darum ^bedeuten mir meine Freunde wirklich viel^. In gewisser Weise ^ersetzen sie fast meine Familie^, zumindest im Alltag.“"
+    }
+   ]
+  },
+  {
+   "frage": "Was macht für Sie eine gute Freundschaft aus?",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext, Person C:",
+     "text": "„Also, ich finde das wichtigste in einer Freundschaft ist, dass man sich ^vertrauen^ kann und dass man absolut ^ehrlich^ zueinander ist. … Also, ^Vertrauen, Ehrlichkeit und Verschwiegenheit^ sind für mich die wichtigsten Dinge in einer Freundschaft.“"
+    }
+   ]
+  },
+  {
+   "frage": "Woran können Ihrer Meinung nach Freundschaften zerbrechen?",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext, Person A:",
+     "text": "„… ich habe das Gefühl, dass die ^Freundschaft … eigentlich zu Ende ist^. … Das hat mich sehr ^verletzt^ und ich glaube, das war es jetzt mit unserer Freundschaft. Echt schade.“"
+    }
+   ]
+  }
+ ]
+}
