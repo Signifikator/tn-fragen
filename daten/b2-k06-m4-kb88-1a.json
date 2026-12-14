@@ -1,0 +1,47 @@
+{
+ "quelle": "Kontext B2, Kursbuch S. 88, Aufgabe 1a",
+ "titel": "Wer spricht?",
+ "hinweis": "Wer spricht hier: ein Arzt / eine Ärztin, ein Patient / eine Patientin oder ein Dolmetscher / eine Dolmetscherin? Ordne die Aussagen zu.",
+ "liste": [
+  "Arzt / Ärztin",
+  "Patient / Patientin",
+  "Dolmetscher / Dolmetscherin"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c"
+ ],
+ "fragen": [
+  {
+   "frage": "Manche Patienten reden und reden und kommen überhaupt nicht auf den Punkt. […] Am Ende weiß ich gar nicht, was eigentlich das aktuelle Problem ist.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text 1:",
+     "text": "Manche ^Patienten^ reden und reden und kommen überhaupt nicht auf den Punkt. […] am Ende ^weiß ich gar nicht, was eigentlich das aktuelle Problem ist^."
+    }
+   ]
+  },
+  {
+   "frage": "Wenn ich aus der Praxis rauskomme, habe ich erst mal keine Fragen. Aber dann … wenn ich zu Hause bin, geht es los: Wann soll ich noch mal in die Sprechstunde kommen? […]",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text 2:",
+     "text": "^Wenn ich aus der Praxis rauskomme^, habe ich erst mal keine Fragen. […] Wann soll ich noch mal in die Sprechstunde kommen […]? Darf oder soll ich die ^Tabletten^ vor oder nach dem Essen nehmen?"
+    }
+   ]
+  },
+  {
+   "frage": "Manchmal sind die unterschiedlichen Sprachen gar nicht das Problem. Aber ich übersetze oft „zwischen den Zeilen“. […]",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text 3:",
+     "text": "Manchmal sind die ^unterschiedlichen Sprachen^ gar nicht das Problem […]. Aber ich ^übersetze^ oft „zwischen den Zeilen“."
+    }
+   ]
+  }
+ ]
+}
