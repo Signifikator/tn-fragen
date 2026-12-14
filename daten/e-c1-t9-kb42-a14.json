@@ -1,0 +1,116 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 2 · S.42 · Aufgabe A14",
+ "titel": "Zehn Thesen zum Thema Stress",
+ "hinweis": "Was meinst du: Ist die Aussage richtig oder falsch? Nach jeder Antwort siehst du die passende Stelle im Lesetext „Stress und seine Folgen“ (S.43, A16).",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Stress ist ein lebenswichtiger Vorgang zur Gefahrenabwehr.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 3–5",
+     "text": "Stress […] ist eigentlich ein ^Überlebensreflex^. Biologisch ist der Ablauf ganz einfach zu erklären: In einer ^Gefahrensituation^ alarmiert das Gehirn das vegetative Nervensystem […]"
+    }
+   ]
+  },
+  {
+   "frage": "Stress hängt immer von der äußeren Situation ab.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 16–19",
+     "text": "Die Intensität des empfundenen Stresses hängt aber ^nicht nur von äußeren Faktoren^ ab, sondern auch ^vom Individuum selbst^. Etwa 30 Prozent der Stressreaktion wird von den Genen bestimmt […]"
+    }
+   ]
+  },
+  {
+   "frage": "Das Phänomen Stress kam mit der modernen Informationsgesellschaft.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 1–3",
+     "text": "Stress ist ^nicht^, wie viele Leute annehmen, eine Erscheinung unseres modernen Informationszeitalters. Stress hat es ^schon immer^ gegeben […]"
+    }
+   ]
+  },
+  {
+   "frage": "Frauen empfinden häufiger Stress als Männer.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 19–21",
+     "text": "Ein zweiter Punkt ist das Geschlecht, ^Frauen empfinden Stress stärker als Männer^."
+    }
+   ]
+  },
+  {
+   "frage": "Das beste Mittel gegen Stress ist Nichtstun.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 48–51",
+     "text": "^Das Wichtigste^ bei der Bewältigung von Stress ist nach Meinung von Experten jedoch, dass ^das Leben mit den eigenen Zielen^ und die Ziele mit den eigenen Fähigkeiten im Einklang stehen."
+    }
+   ]
+  },
+  {
+   "frage": "Stressempfinden kennt keine geografischen Grenzen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 14–15",
+     "text": "Dieses Stressempfinden haben die Menschen ^überall auf der Welt^, egal, wo sie leben."
+    }
+   ]
+  },
+  {
+   "frage": "Die Möglichkeit der Selbstbestimmung bei der Arbeit spielt für das Stressempfinden eine große Rolle.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 42–47",
+     "text": "[…] hat ein Gefühl beim Umgang mit Stress einen ^besonderen Stellenwert^: das Gefühl der ^Selbstbestimmung^. […] Das ^entlastet die Psyche^ nachweislich."
+    }
+   ]
+  },
+  {
+   "frage": "Vorgesetzte leiden viel mehr unter Stress als andere Mitarbeiterinnen und Mitarbeiter.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 35–40",
+     "text": "Am meisten stressgefährdet sind in der Arbeitswelt aber ^nicht diejenigen, die die größte Verantwortung tragen^. […] dass sich die Angehörigen der ^niedrigsten Hierarchiestufen^ dreimal so oft krankmelden wie ihre Vorgesetzten […]"
+    }
+   ]
+  },
+  {
+   "frage": "Dauerstress äußert sich unter anderem in Konzentrationsschwäche, Vergesslichkeit und Unzufriedenheit.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 25–29",
+     "text": "Dann bleibt der Körper auf ^Daueralarm^ und das hat direkte Auswirkungen auf die Gesundheit. Die ^Konzentrationsfähigkeit lässt nach^, ^wir vergessen immer mehr^. Unsere Gefühlswelt verändert sich, ^wir werden unzufrieden^ […]"
+    }
+   ]
+  },
+  {
+   "frage": "Der menschliche Organismus bleibt vom Stress unberührt.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 31–34",
+     "text": "Es kann außerdem zu ^Verkrampfungen und Verspannungen der Muskeln^ kommen, im allerschlimmsten Fall entstehen durch die ständige Reaktionsbereitschaft des Körpers ^ernsthafte Krankheiten^."
+    }
+   ]
+  }
+ ]
+}

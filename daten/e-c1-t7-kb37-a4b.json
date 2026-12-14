@@ -1,0 +1,101 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 2 · S.37 · Aufgabe A4b",
+ "titel": "Die Wissenschaft vom Glück",
+ "hinweis": "Lies den Text „Die Wissenschaft vom Glück“ (S.36). Ist die Aussage richtig oder falsch? Wenn der Text dazu nichts sagt, wähle ×.",
+ "liste": [
+  "richtig",
+  "falsch",
+  "Der Text sagt dazu nichts."
+ ],
+ "marken": [
+  "r",
+  "f",
+  "×"
+ ],
+ "fragen": [
+  {
+   "frage": "Die ökonomische Glücksforschung untersucht weltweit anhand statistischer Daten die Zufriedenheit der Menschen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 36–43",
+     "text": "Die „ökonomischen Glücksforscher/-innen“ […] versuchen, das Glücksempfinden mit ^empirischen Methoden^ zu erfassen. […] Die Antworten der ^weltweit durchgeführten Umfrage^ wurden in eine Skala von 1 (extrem unzufrieden) bis 10 (extrem zufrieden) übertragen."
+    }
+   ]
+  },
+  {
+   "frage": "Mit dem Thema *Was ist Glück?* beschäftigt sich die Menschheit schon seit der Antike.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 11–12",
+     "text": "^Schon die griechischen Philosophen^ haben sich zum Thema Glück Gedanken gemacht […]"
+    }
+   ]
+  },
+  {
+   "frage": "Glück hängt ausschließlich von den Lebensumständen ab.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 25–26",
+     "text": "Dass Glücksfähigkeit ^zum Teil angeboren^ ist, bestätigen auch die Zwillingsforschungen des Psychologen David Lykken."
+    }
+   ]
+  },
+  {
+   "frage": "Das familiäre Umfeld spielt in der Glücksforschung die größte Rolle.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 57–66",
+     "text": "Die Wissenschaftler/-innen haben ^sechs Punkte^ definiert, die für die durchschnittliche Zufriedenheit der Bewohner/-innen eines Landes entscheidend sind: das Vertrauen der Menschen untereinander, […] ^die Scheidungsrate^, die Arbeitslosenquote, […] der Gesundheitsstatus."
+    }
+   ]
+  },
+  {
+   "frage": "Die Eigenschaft, sich mit anderen zu vergleichen, kann sich negativ auf das Glücksempfinden auswirken.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 76–80",
+     "text": "[…] aber sie fühlten sich subjektiv ^unglücklicher^. Das lag daran, dass sie nach der Wiedervereinigung begannen, ^sich mit den (reicheren) Westdeutschen zu vergleichen^ […]"
+    }
+   ]
+  },
+  {
+   "frage": "Amerikaner/-innen sind von Natur aus glücklich.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 49–52",
+     "text": "So gehört es in den USA schon fast zur Bürgerpflicht, sich selbst als „happy“ zu bezeichnen. Dennoch sind die Amerikaner/-innen mit ihrem Leben ^nicht so zufrieden^ wie die zurückhaltenden Schweizer/-innen."
+    }
+   ]
+  },
+  {
+   "frage": "Der Einfluss von Schokolade auf die Glücksgefühle ist mithilfe wissenschaftlicher Untersuchungen belegt worden.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Z. 54–56",
+     "text": "Nach den Erkenntnissen der Forscher/-innen ^scheint^ der Verzehr von Schokolade allerdings ^keine Rolle^ beim Glücksempfinden der Schweizer/-innen zu spielen."
+    },
+    {
+     "stelle": "Achtung:",
+     "text": "Über eine Untersuchung, die einen Einfluss von Schokolade belegt, sagt der Text nichts."
+    }
+   ]
+  },
+  {
+   "frage": "Ob jemand Vertrauen zu anderen hat, einer Arbeit nachgehen kann oder keine Angst um seine Gesundheitsversorgung haben muss, ist für die Zufriedenheit der Menschen entscheidend.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 57–66",
+     "text": "[…] die für die durchschnittliche Zufriedenheit der Bewohner/-innen eines Landes ^entscheidend^ sind: das ^Vertrauen^ der Menschen untereinander, […] die ^Arbeitslosenquote^, […] der ^Gesundheitsstatus^."
+    }
+   ]
+  }
+ ]
+}
