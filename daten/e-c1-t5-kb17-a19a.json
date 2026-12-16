@@ -1,0 +1,97 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 1 · S.17 · Aufgabe A19a (Track 03)",
+ "titel": "Sprache im Wandel",
+ "hinweis": "Hör das Gespräch mit der Expertin (Track 03). Wähle die richtige Lösung. Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "fragen": [
+  {
+   "frage": "Der Spruch *Deutsche Sprache – schwere Sprache* ist …",
+   "optionen": [
+    "allgemein bekannt.",
+    "der Titel eines Aufsatzes von Mark Twain.",
+    "irreführend."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Beginnen möchte ich gerne mit dem ^allgemein beliebten und oft zitierten Spruch^ „Deutsche Sprache, schwere Sprache“, der auf den Inhalt eines Aufsatzes von Mark Twain über die deutsche Sprache zurückgeht."
+    }
+   ]
+  },
+  {
+   "frage": "Erfolge beim Deutschlernen …",
+   "optionen": [
+    "sind mühsam zu erreichen.",
+    "werden in erster Linie durch die Motivation der Lernenden bestimmt.",
+    "hängen von verschiedenen Faktoren ab."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Und ob man eine Sprache leicht oder mit etwas Mühe erlernt, ^das liegt an verschiedenen Faktoren^, auch an den Lernenden selbst, zum Beispiel an ihrer Motivation, ihren Lernerfahrungen oder an den Lernmethoden."
+    }
+   ]
+  },
+  {
+   "frage": "Kritik an der Entwicklung der Sprache …",
+   "optionen": [
+    "gibt es schon seit Jahrhunderten und hat eine lange Tradition.",
+    "ist zurzeit modern.",
+    "kommt vor allem von den Fachleuten."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Wir können auch noch weiter zurückgehen, nach Weimar in das Jahr 1617. … ^Kritik an der Sprachentwicklung hat also eine lange Tradition^."
+    }
+   ]
+  },
+  {
+   "frage": "Viele Kritiker sind der Meinung, dass …",
+   "optionen": [
+    "im Alltag zu viel Englisch gesprochen wird.",
+    "die Veränderungen zu einem Niveauverlust der Sprache führen.",
+    "das Internet die Hauptschuld an den Veränderungen trägt."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Nach ihrem Gefühl ^wird die Sprache immer primitiver, sie verliert an Ausdrucksvielfalt^."
+    }
+   ]
+  },
+  {
+   "frage": "Frau Dr. Bach …",
+   "optionen": [
+    "kann die Kritik vieler Menschen nicht verstehen.",
+    "sieht in der Kommunikation auf Social-Media-Kanälen die Zukunft der Sprache.",
+    "beschreibt die Veränderungen als normalen Prozess."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Wie die Gesellschaft, so unterliegt auch die Sprache ständigen Veränderungen.^ … Wir müssen uns immer wieder an neue Lebensverhältnisse anpassen und das tun wir unter anderem mithilfe der Sprache."
+    }
+   ]
+  },
+  {
+   "frage": "Die Expertin ist der Ansicht, dass die Benutzung englischer Wörter …",
+   "optionen": [
+    "durch Gesetze reglementiert werden sollte.",
+    "die Sprache in manchen Fällen bereichern kann.",
+    "nicht eingeschränkt werden sollte."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Fremdwörter, für die es kein synonymes deutsches Wort gibt, ^empfinde ich als Bereicherung der Sprache^. Allerdings kann ich die Kritik nachvollziehen, wenn Wörter aus dem Englischen im Übermaß verwendet werden."
+    }
+   ]
+  }
+ ]
+}

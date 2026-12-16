@@ -1,0 +1,97 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 2 · S.45 · Aufgabe A19a (Track 06)",
+ "titel": "Wie sich Stress am Arbeitsplatz reduzieren lässt",
+ "hinweis": "Hör den Vortrag (Track 06). Wähle die richtige Lösung. Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "fragen": [
+  {
+   "frage": "Negativer Stress …",
+   "optionen": [
+    "ist allen Menschen bekannt.",
+    "wird überwiegend durch den beruflichen Alltag ausgelöst.",
+    "beeinträchtigt unsere Gesundheit kaum."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Für viele Menschen ist ^der Beruf die Hauptursache für negativ empfundenen Stress^."
+    }
+   ]
+  },
+  {
+   "frage": "Zeitdruck …",
+   "optionen": [
+    "stellt für viele Beschäftigte das Hauptproblem dar.",
+    "erfordert Schulungen zum Zeitmanagement.",
+    "kann mithilfe ständiger Optimierungsprozesse nachhaltig reduziert werden."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Beginnen möchte ich mit einem Stressauslöser, ^der die meisten Beschäftigten belastet^ – dem Zeitdruck."
+    }
+   ]
+  },
+  {
+   "frage": "Seminare und Ratgeber zum Thema *Zeitmanagement* …",
+   "optionen": [
+    "boomen.",
+    "helfen.",
+    "haben keinerlei Auswirkungen."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Gleichzeitig ^wächst die Anzahl von Ratgebern und Seminarangeboten^, mit deren Hilfe man lernt, wie man seine Arbeitszeit optimiert und effizienter gestaltet."
+    }
+   ]
+  },
+  {
+   "frage": "Multitasking …",
+   "optionen": [
+    "führt zu einer optimierten Nutzung der Arbeitszeit.",
+    "trainiert das Gehirn.",
+    "hat Zeitverlust bei der Aufgabenbewältigung zur Folge."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Außerdem konnte nachgewiesen werden, dass ^man beim Multitasking für jede einzelne Aufgabe mehr Zeit braucht^, als wenn man sich auf die Aktivitäten nacheinander konzentrieren würde."
+    }
+   ]
+  },
+  {
+   "frage": "Arbeitsunterbrechungen …",
+   "optionen": [
+    "finden in Deutschland alle elf Minuten statt.",
+    "stören den Arbeitsfluss.",
+    "kann man auch positiv sehen."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Der Arbeitsablauf wird dadurch in kleine Teile zerlegt^ und immer bleibt etwas unerledigt. Es entsteht das Gefühl, dass es unvorhersehbare Elemente gibt, ^die den eigenen Arbeits- und Zeitplan zerstören^."
+    }
+   ]
+  },
+  {
+   "frage": "Man sollte lernen, …",
+   "optionen": [
+    "seine Arbeitsmenge zu reduzieren.",
+    "seine Aufgaben selbstbestimmt und ungestört zu erledigen.",
+    "Ablenkung von außen als Arbeitsrealität anzuerkennen."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Das Problem besteht also nicht darin, keine Zeit zu verlieren, sondern darin, ^wie wir unsere Arbeit selbst kontrollieren können^. … Man muss sich ^an seine eigene Planung halten^ und die Aufgaben ganz konsequent zum Abschluss bringen. ^Unterbrechungen sollte man nicht akzeptieren^."
+    }
+   ]
+  }
+ ]
+}

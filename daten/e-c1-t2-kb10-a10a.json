@@ -1,0 +1,96 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 1 · S.10 · Aufgabe A10a (Track 02)",
+ "titel": "Naturkatastrophen und ihre Folgen",
+ "hinweis": "Hör den Beitrag (Track 02). Stimmt die Aussage, stimmt sie nicht, oder sagt der Text nichts dazu? Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "liste": [
+  "stimmt",
+  "stimmt nicht",
+  "dazu wird nichts gesagt"
+ ],
+ "fragen": [
+  {
+   "frage": "Im Jahr 2021 haben Stürme und Überschwemmungen zu den größten jemals festgestellten finanziellen Schäden geführt.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Aus Sicht der Versicherungswirtschaft machten verheerende Stürme in den USA und die Überschwemmungen in Europa das Jahr 2021 zu ^einem der teuersten^ Naturkatastrophenjahre."
+    }
+   ]
+  },
+  {
+   "frage": "Die Schäden waren 17 Prozent höher als im Jahr davor.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Allein die versicherten Schäden summierten sich … weltweit auf über 105 Milliarden US-Dollar. Damit wurde der ^Vorjahreswert um 17 Prozent übertroffen^."
+    }
+   ]
+  },
+  {
+   "frage": "Die Anzahl der Naturkatastrophen hat sich insgesamt verzehnfacht.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Der Anstieg betrifft aber ^nicht die Katastrophen, die durch endogene bzw. tektonische Ursachen entstehen^ … denn die Anzahl von Vulkanausbrüchen, Erdbeben oder Tsunamis ist seit Jahren ^weitgehend konstant^. Es sind Ereignisse wie Stürme, Hochwasser oder Erdrutsche, die seit 1960 immer häufiger auftreten … Experten sprechen über eine Verzehnfachung."
+    }
+   ]
+  },
+  {
+   "frage": "Naturkatastrophen richten immer größere Schäden an.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… aber Orkane und Taifune wüten heftiger als früher und ^verursachen dadurch größere Schäden^."
+    }
+   ]
+  },
+  {
+   "frage": "Auch die Zahl der menschlichen Opfer steigt.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Das teuerste Ereignis in Europa waren die Überschwemmungen in Deutschland, Belgien und angrenzenden Ländern, die … in Deutschland ^mehr als 180 Menschenleben^ kosteten."
+    },
+    {
+     "stelle": "Achtung:",
+     "text": "Der Text nennt nur die Opfer dieser einen Überschwemmung – ob die Zahl der Opfer insgesamt steigt, sagt er nicht."
+    }
+   ]
+  },
+  {
+   "frage": "Bei der Zunahme der wetterbedingten Katastrophen trägt der Mensch eine Mitverantwortung.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Dass wetterbedingte Naturkatastrophen durch den ^menschengemachten Klimawandel begünstigt^ werden, gilt in der Wissenschaft als sicher."
+    }
+   ]
+  },
+  {
+   "frage": "Eine Hauptursache ist der allgemeine Temperaturanstieg.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Aus der wachsenden Menge von Treibhausgasen in der Atmosphäre resultieren ^immer weiter ansteigende Temperaturen^. … Das hat natürlich auch ^Folgen für bestimmte Wetterereignisse^."
+    }
+   ]
+  },
+  {
+   "frage": "Durch präventive Maßnahmen lassen sich auch in Zukunft negative Folgen von Stürmen oder Hochwasser minimieren.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Wenn die Temperaturen bis Mitte des Jahrhunderts um zwei bis vier Grad nach oben klettern, werden Ereignisse wie Stürme und Überschwemmungen so katastrophal, dass man sich ^präventiv nicht mehr davor schützen kann^."
+    }
+   ]
+  }
+ ]
+}
