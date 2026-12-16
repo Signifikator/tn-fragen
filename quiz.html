@@ -78,6 +78,9 @@ h1{font-size:1.45rem; line-height:1.2; margin:0 0 6px}
   display:inline-grid; place-items:center; width:1.55em; height:1.55em; border-radius:5px;
   background:var(--badge); color:var(--badge-ink); font-weight:600; font-size:.88em;
 }
+.buchstabe.jn,.opt.ok .buchstabe.jn,.opt.bad .buchstabe.jn,.opt.sel .buchstabe.jn{background:none; width:auto; height:auto; min-width:2.1em; display:inline-block; text-align:left; font-weight:700; font-size:1em; padding:0}
+.buchstabe.jn.ja{color:#00B050 !important}
+.buchstabe.jn.nein{color:#FF0000 !important}
 .symbol{font-weight:700; font-size:1.1em; min-width:1.2em; text-align:center}
 .optionen.kompakt{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
 .opt.ok{background:var(--ok-bg); border-color:var(--ok-line); color:var(--ok)}
@@ -230,7 +233,7 @@ function aufbauen(){
     const opts = f.optionen || AUFGABE.liste || [];
     opts.forEach((o, j) => {
       const b = neu("button", "opt"); b.type = "button";
-      b.appendChild(neu("span", "buchstabe", MARKEN[j] || ""));
+      const mk = MARKEN[j] || ""; const bs = neu("span", "buchstabe", mk); if(/^(ja|nein)$/i.test(mk)) bs.classList.add("jn", mk.toLowerCase()); b.appendChild(bs);
       const t = neu("span", "text"); kursiv(t, o); b.appendChild(t);
       b.appendChild(neu("span", "symbol"));
       b.addEventListener("click", () => mehrfach ? umschalten(i, j) : waehlen(i, j));
