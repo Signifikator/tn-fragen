@@ -1,0 +1,76 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 2 · S.52 · Aufgabe A25b (Track 08)",
+ "titel": "Ist Lachen gesund?",
+ "hinweis": "Hör das Radiointerview (Track 08). Ist die Aussage richtig oder falsch? Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Lachen senkt den Blutdruck.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Wahr ist allerdings, dass ^Lachen zwar den Blutdruck senkt^ – aber nur für wenige Sekunden!"
+    }
+   ]
+  },
+  {
+   "frage": "Lachen hilft gegen Herzinfarkt.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Experten behaupten nun, Lachen senke den Blutdruck, und schließen daraus automatisch: Lachen hilft gegen Herzinfarkt. … ^Als Behandlungsmethode gegen Herzinfarkt hätte das nur Sinn, wenn die blutdrucksenkende Wirkung des Lachens viel länger anhalten würde.^"
+    }
+   ]
+  },
+  {
+   "frage": "Die Wirkung, dass Lachen die Muskeln entspannt, konnte nicht nachgewiesen werden.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Doch ^es ließen sich hinterher keinerlei Entspannungen im Muskel- oder Stirnbereich feststellen^."
+    }
+   ]
+  },
+  {
+   "frage": "Lachen hilft in jedem Fall gegen Schmerzen, weil Glückshormone ausgeschüttet werden.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Interessant ist ebenfalls, dass wir bei unseren Versuchen herausgefunden haben, dass ^nur echte Erheiterung eine Wirkung hat, unechtes Lachen hilft gegen Schmerzen nicht^."
+    }
+   ]
+  },
+  {
+   "frage": "Das Lachen über makabre Witze kann man erlernen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Es gibt Untersuchungen, die darauf hindeuten, dass Humor zum Teil vererbt wird, zumindest ^die Freude an makabren Witzen scheint angeboren zu sein^ …"
+    }
+   ]
+  },
+  {
+   "frage": "Humorvolle Kinder sind die beliebtesten in der Klasse.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Schon bei Kindern hat man festgestellt, dass ^die Kinder mit dem meisten Humor die beliebtesten in der Klasse sind^ …"
+    }
+   ]
+  }
+ ]
+}
