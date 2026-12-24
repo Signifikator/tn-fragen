@@ -2,30 +2,19 @@
  "quelle": "Erkundungen C1 · Kapitel 4 · S.106 · Aufgabe A22a",
  "titel": "Energiewende in Deutschland",
  "hinweis": "Lies den Text und wähle für jede Lücke den passenden (Teil-)Satz. Zwei Vorgaben passen nicht. Nach jeder Antwort siehst du die Textstelle.",
- "marken": [
-  "a",
-  "b",
-  "c",
-  "d",
-  "e",
-  "f",
-  "g",
-  "h",
-  "i"
- ],
  "fragen": [
   {
    "frage": "Lücke 1: „Doch wie sieht die Energiewende konkret aus? [1] … der sich aus erneuerbaren und konventionellen Energiequellen zusammensetzt.“",
    "optionen": [
-    "Ziel des Umbaus der Energieversorgung war und ist, …",
-    "Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
-    "In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
-    "Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
-    "Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
-    "Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
-    "Man muss die alten Energiequellen einfach durch neue ersetzen, …",
-    "Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
-    "Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
+    "a) Ziel des Umbaus der Energieversorgung war und ist, …",
+    "b) Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
+    "c) In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
+    "d) Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
+    "e) Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
+    "f) Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
+    "g) Man muss die alten Energiequellen einfach durch neue ersetzen, …",
+    "h) Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
+    "i) Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
    ],
    "richtig": 2,
    "belege": [
@@ -38,15 +27,15 @@
   {
    "frage": "Lücke 2: „… die Kohle folgt mit 27,2 Prozent dicht dahinter. [2] … und sind für einen Großteil der Quecksilberemissionen verantwortlich.“",
    "optionen": [
-    "Ziel des Umbaus der Energieversorgung war und ist, …",
-    "Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
-    "In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
-    "Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
-    "Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
-    "Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
-    "Man muss die alten Energiequellen einfach durch neue ersetzen, …",
-    "Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
-    "Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
+    "a) Ziel des Umbaus der Energieversorgung war und ist, …",
+    "b) Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
+    "c) In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
+    "d) Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
+    "e) Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
+    "f) Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
+    "g) Man muss die alten Energiequellen einfach durch neue ersetzen, …",
+    "h) Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
+    "i) Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
    ],
    "richtig": 4,
    "belege": [
@@ -59,15 +48,15 @@
   {
    "frage": "Lücke 3: „… das Erneuerbare-Energien-Gesetz (kurz EEG). [3] … die alten Kohle- und Atomkraftwerke abzuschalten …“",
    "optionen": [
-    "Ziel des Umbaus der Energieversorgung war und ist, …",
-    "Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
-    "In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
-    "Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
-    "Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
-    "Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
-    "Man muss die alten Energiequellen einfach durch neue ersetzen, …",
-    "Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
-    "Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
+    "a) Ziel des Umbaus der Energieversorgung war und ist, …",
+    "b) Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
+    "c) In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
+    "d) Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
+    "e) Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
+    "f) Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
+    "g) Man muss die alten Energiequellen einfach durch neue ersetzen, …",
+    "h) Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
+    "i) Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
    ],
    "richtig": 0,
    "belege": [
@@ -80,15 +69,15 @@
   {
    "frage": "Lücke 4: „Der endgültige Kohleausstieg wurde … erst einmal verschoben. [4] Das betrifft hauptsächlich Energie aus Windkraft, Fotovoltaik …“",
    "optionen": [
-    "Ziel des Umbaus der Energieversorgung war und ist, …",
-    "Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
-    "In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
-    "Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
-    "Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
-    "Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
-    "Man muss die alten Energiequellen einfach durch neue ersetzen, …",
-    "Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
-    "Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
+    "a) Ziel des Umbaus der Energieversorgung war und ist, …",
+    "b) Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
+    "c) In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
+    "d) Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
+    "e) Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
+    "f) Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
+    "g) Man muss die alten Energiequellen einfach durch neue ersetzen, …",
+    "h) Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
+    "i) Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
    ],
    "richtig": 5,
    "belege": [
@@ -101,15 +90,15 @@
   {
    "frage": "Lücke 5: „… Betreiber von Wind- oder Solarparks. [5] … auch der Transport des Stroms stellt neue Anforderungen an die Netzbetreiber.“",
    "optionen": [
-    "Ziel des Umbaus der Energieversorgung war und ist, …",
-    "Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
-    "In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
-    "Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
-    "Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
-    "Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
-    "Man muss die alten Energiequellen einfach durch neue ersetzen, …",
-    "Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
-    "Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
+    "a) Ziel des Umbaus der Energieversorgung war und ist, …",
+    "b) Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
+    "c) In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
+    "d) Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
+    "e) Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
+    "f) Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
+    "g) Man muss die alten Energiequellen einfach durch neue ersetzen, …",
+    "h) Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
+    "i) Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
    ],
    "richtig": 7,
    "belege": [
@@ -122,15 +111,15 @@
   {
    "frage": "Lücke 6: „… auf eine dezentrale, weitverzweigte Stromproduktion umzustellen. [6] Um solche Schwankungen besser zu überbrücken …“",
    "optionen": [
-    "Ziel des Umbaus der Energieversorgung war und ist, …",
-    "Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
-    "In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
-    "Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
-    "Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
-    "Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
-    "Man muss die alten Energiequellen einfach durch neue ersetzen, …",
-    "Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
-    "Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
+    "a) Ziel des Umbaus der Energieversorgung war und ist, …",
+    "b) Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
+    "c) In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
+    "d) Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
+    "e) Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
+    "f) Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
+    "g) Man muss die alten Energiequellen einfach durch neue ersetzen, …",
+    "h) Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
+    "i) Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
    ],
    "richtig": 1,
    "belege": [
@@ -143,15 +132,15 @@
   {
    "frage": "Lücke 7: „… werden künftig flexiblere, größere und leistungsfähigere Speicher benötigt. [7] Die Energiewende kann nur erfolgreich sein …“",
    "optionen": [
-    "Ziel des Umbaus der Energieversorgung war und ist, …",
-    "Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
-    "In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
-    "Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
-    "Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
-    "Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
-    "Man muss die alten Energiequellen einfach durch neue ersetzen, …",
-    "Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
-    "Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
+    "a) Ziel des Umbaus der Energieversorgung war und ist, …",
+    "b) Dazu kommt, dass Sonne und Wind nicht immer gleich stark sind und die Leistungen demzufolge vom Wetter und/oder von der Tageszeit abhängen.",
+    "c) In Deutschland wird die Stromversorgung durch einen Energiemix garantiert, …",
+    "d) Deutschland liegt bei der Verwendung neuer Energien an der Spitze, …",
+    "e) Kohlekraftwerke stoßen allerdings viele Treibhausgase aus …",
+    "f) Neben der Reduzierung fossiler Brennstoffe soll laut Gesetz „grüner“ (also CO₂-freier) Strom stärker gefördert werden.",
+    "g) Man muss die alten Energiequellen einfach durch neue ersetzen, …",
+    "h) Aber es reicht nicht, die Energiequellen einfach nur auszutauschen, …",
+    "i) Bei dieser Modernisierung der Stromnetze besteht noch ein hoher Investitionsbedarf."
    ],
    "richtig": 8,
    "belege": [
