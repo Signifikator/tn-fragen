@@ -1,0 +1,262 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 3 · S.78/79 · Aufgabe A22a",
+ "titel": "Tipps für mehr Erfolg im Job",
+ "hinweis": "Lies die Tipps. Wähle für jeden Tipp die passende Überschrift. Nach jeder Antwort siehst du die passende Stelle im Text.",
+ "fragen": [
+  {
+   "frage": "Teil A, Tipp 1: Welche Überschrift passt?",
+   "optionen": [
+    "Behalten Sie Ihre Ziele im Auge",
+    "Lästern Sie nicht über andere",
+    "Nehmen Sie Feedback ernst",
+    "Vertrauen Sie auf Ihr Können",
+    "Übernehmen Sie Verantwortung"
+   ],
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Tipp 1:",
+     "text": "^Nur wenn Sie selbst an sich und Ihre Fähigkeiten glauben, können Sie damit auch andere Menschen überzeugen.^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil A, Tipp 2: Welche Überschrift passt?",
+   "optionen": [
+    "Behalten Sie Ihre Ziele im Auge",
+    "Lästern Sie nicht über andere",
+    "Nehmen Sie Feedback ernst",
+    "Vertrauen Sie auf Ihr Können",
+    "Übernehmen Sie Verantwortung"
+   ],
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Tipp 2:",
+     "text": "^Niemand gesteht sich gerne Fehler ein. … Stehen Sie zu Ihren Fehlern, analysieren Sie, was schiefgegangen ist, und machen Sie es besser.^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil A, Tipp 3: Welche Überschrift passt?",
+   "optionen": [
+    "Behalten Sie Ihre Ziele im Auge",
+    "Lästern Sie nicht über andere",
+    "Nehmen Sie Feedback ernst",
+    "Vertrauen Sie auf Ihr Können",
+    "Übernehmen Sie Verantwortung"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Tipp 3:",
+     "text": "^Wenn man auf den Bürofluren Witze über Vorgesetzte und Kolleginnen oder Kollegen macht, … kommen abfällige oder geringschätzige Bemerkungen immer ans Licht.^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil A, Tipp 4: Welche Überschrift passt?",
+   "optionen": [
+    "Behalten Sie Ihre Ziele im Auge",
+    "Lästern Sie nicht über andere",
+    "Nehmen Sie Feedback ernst",
+    "Vertrauen Sie auf Ihr Können",
+    "Übernehmen Sie Verantwortung"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Tipp 4:",
+     "text": "^Lassen Sie sich durch negativ denkende Menschen nicht von Ihren Ideen und Vorhaben abbringen. Halten Sie daran fest …^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil A, Tipp 5: Welche Überschrift passt?",
+   "optionen": [
+    "Behalten Sie Ihre Ziele im Auge",
+    "Lästern Sie nicht über andere",
+    "Nehmen Sie Feedback ernst",
+    "Vertrauen Sie auf Ihr Können",
+    "Übernehmen Sie Verantwortung"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Tipp 5:",
+     "text": "^Manchmal sind kritische Hinweise berechtigt und es lohnt sich, darüber nachzudenken. … Nehmen Sie das Beste für sich mit.^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil B, Tipp 6: Welche Überschrift passt?",
+   "optionen": [
+    "Bewahren Sie sich den Spaß an Ihrer Arbeit",
+    "Denken Sie nicht egoistisch",
+    "Kommunizieren Sie richtig",
+    "Sagen Sie auch mal Nein",
+    "Treffen Sie Entscheidungen"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Tipp 6:",
+     "text": "^Damit ist nicht nur gemeint, dass man freundlich, diplomatisch, sachlich und korrekt reden oder schreiben kann, sondern auch, dass man gut zuhört.^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil B, Tipp 7: Welche Überschrift passt?",
+   "optionen": [
+    "Bewahren Sie sich den Spaß an Ihrer Arbeit",
+    "Denken Sie nicht egoistisch",
+    "Kommunizieren Sie richtig",
+    "Sagen Sie auch mal Nein",
+    "Treffen Sie Entscheidungen"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Tipp 7:",
+     "text": "^Erfolg ist in der Regel keine Einzel-, sondern eine Teamleistung. Setzen Sie sich auch für andere ein …^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil B, Tipp 8: Welche Überschrift passt?",
+   "optionen": [
+    "Bewahren Sie sich den Spaß an Ihrer Arbeit",
+    "Denken Sie nicht egoistisch",
+    "Kommunizieren Sie richtig",
+    "Sagen Sie auch mal Nein",
+    "Treffen Sie Entscheidungen"
+   ],
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Tipp 8:",
+     "text": "^Lernen Sie Ihre Belastungsgrenzen kennen und machen Sie deutlich, wenn diese erreicht sind.^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil B, Tipp 9: Welche Überschrift passt?",
+   "optionen": [
+    "Bewahren Sie sich den Spaß an Ihrer Arbeit",
+    "Denken Sie nicht egoistisch",
+    "Kommunizieren Sie richtig",
+    "Sagen Sie auch mal Nein",
+    "Treffen Sie Entscheidungen"
+   ],
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Tipp 9:",
+     "text": "^Entscheidungen werden immer getroffen. Entweder von Ihnen – oder von jemand anderem für Sie.^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil B, Tipp 10: Welche Überschrift passt?",
+   "optionen": [
+    "Bewahren Sie sich den Spaß an Ihrer Arbeit",
+    "Denken Sie nicht egoistisch",
+    "Kommunizieren Sie richtig",
+    "Sagen Sie auch mal Nein",
+    "Treffen Sie Entscheidungen"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Tipp 10:",
+     "text": "^Wirkliche Zufriedenheit mit Ihrem Job empfinden Sie nur dann, wenn Sie Ihre Arbeit nicht nur gut, sondern vor allem auch gern erledigen.^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil C, Tipp 11: Welche Überschrift passt?",
+   "optionen": [
+    "Entwickeln Sie sich weiter",
+    "Pflegen Sie Ihre Kontakte",
+    "Spezialisieren Sie sich",
+    "Zeigen Sie innere Stärke",
+    "Üben Sie sich in Geduld"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Tipp 11:",
+     "text": "^Die Anforderungen an Arbeits- und Führungskräfte befinden sich im stetigen Wandel. Nehmen Sie an Fort- und Weiterbildungen teil …^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil C, Tipp 12: Welche Überschrift passt?",
+   "optionen": [
+    "Entwickeln Sie sich weiter",
+    "Pflegen Sie Ihre Kontakte",
+    "Spezialisieren Sie sich",
+    "Zeigen Sie innere Stärke",
+    "Üben Sie sich in Geduld"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Tipp 12:",
+     "text": "^Trotzdem ist es für die Karriere immer gut, wenn Vorgesetzte bei einem bestimmten Thema automatisch an Sie und Ihre Expertise denken müssen.^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil C, Tipp 13: Welche Überschrift passt?",
+   "optionen": [
+    "Entwickeln Sie sich weiter",
+    "Pflegen Sie Ihre Kontakte",
+    "Spezialisieren Sie sich",
+    "Zeigen Sie innere Stärke",
+    "Üben Sie sich in Geduld"
+   ],
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Tipp 13:",
+     "text": "^… manchmal müssen auch Aufgaben erledigt werden, die Ihnen weniger Spaß machen. Dazu benötigen Sie Disziplin.^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil C, Tipp 14: Welche Überschrift passt?",
+   "optionen": [
+    "Entwickeln Sie sich weiter",
+    "Pflegen Sie Ihre Kontakte",
+    "Spezialisieren Sie sich",
+    "Zeigen Sie innere Stärke",
+    "Üben Sie sich in Geduld"
+   ],
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Tipp 14:",
+     "text": "^Manchmal muss man auf Chancen oder Anerkennung lange warten. Vertrauen Sie mit einer positiven Grundeinstellung und etwas Gelassenheit darauf …^"
+    }
+   ]
+  },
+  {
+   "frage": "Teil C, Tipp 15: Welche Überschrift passt?",
+   "optionen": [
+    "Entwickeln Sie sich weiter",
+    "Pflegen Sie Ihre Kontakte",
+    "Spezialisieren Sie sich",
+    "Zeigen Sie innere Stärke",
+    "Üben Sie sich in Geduld"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Tipp 15:",
+     "text": "^In einem Netzwerk von Menschen mit ähnlichem beruflichen Hintergrund … kann man voneinander lernen und über Erfahrungen sprechen.^"
+    }
+   ]
+  }
+ ]
+}

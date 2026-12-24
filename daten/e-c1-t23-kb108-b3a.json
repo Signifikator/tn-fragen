@@ -1,0 +1,97 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 4 · S.108 · Aufgabe B3a",
+ "titel": "Wie viel Wasser braucht der Mensch?",
+ "hinweis": "Lies die vier Texte (B2). Steht das im Text? Wähle ja, nein oder ×. Nach jeder Antwort siehst du die passende Textstelle.",
+ "fragen": [
+  {
+   "frage": "Die steigende Bevölkerungszahl ist der Hauptgrund für den zunehmenden Wassermangel.",
+   "optionen": [
+    "Ja, das steht im Text.",
+    "Nein, das steht so nicht im Text.",
+    "× Dazu sagt der Text nichts."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Die Nachfrage nach Wasser … wird … ^aufgrund der Bedürfnisse der wachsenden Bevölkerung und der wachsenden Wirtschaft und aufgrund der sich ändernden Lebensgewohnheiten und Konsummuster^ weiterhin deutlich steigen. (Globaler Wasserbedarf)"
+    }
+   ]
+  },
+  {
+   "frage": "Kein Trinkwasserzugang und mangelnde Hygiene sind verantwortlich für den Tod vieler Kinder.",
+   "optionen": [
+    "Ja, das steht im Text.",
+    "Nein, das steht so nicht im Text.",
+    "× Dazu sagt der Text nichts."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Immer noch ^sterben jeden Tag fast 1 000 Kinder unter fünf Jahren an Erkrankungen, die auf verschmutztes Trinkwasser oder unzureichende Hygiene zurückzuführen sind.^ (Menschenrecht Wasser)"
+    }
+   ]
+  },
+  {
+   "frage": "Politiker/-innen fordern jetzt ein Umdenken.",
+   "optionen": [
+    "Ja, das steht im Text.",
+    "Nein, das steht so nicht im Text.",
+    "× Dazu sagt der Text nichts."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "In keinem der vier Texte ist von einer Forderung der Politik die Rede."
+    }
+   ]
+  },
+  {
+   "frage": "Heute verbrauchen die Deutschen im Haushalt weniger Wasser als früher.",
+   "optionen": [
+    "Ja, das steht im Text.",
+    "Nein, das steht so nicht im Text.",
+    "× Dazu sagt der Text nichts."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Anfang der 1990er-Jahre ^lag der Pro-Kopf-Verbrauch in Deutschland bei 147 Litern, das waren immerhin 20 Liter mehr.^ (127 Liter pro Kopf)"
+    }
+   ]
+  },
+  {
+   "frage": "Der Obst- und Gemüseanbau ist im landwirtschaftlichen Bereich Spitzenreiter im Wasserverbrauch.",
+   "optionen": [
+    "Ja, das steht im Text.",
+    "Nein, das steht so nicht im Text.",
+    "× Dazu sagt der Text nichts."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "^Übertroffen wird der Wasserbrauch im Obst- und Gemüseanbau noch von der Fleischproduktion.^ (15 000 Liter Wasser …)"
+    }
+   ]
+  },
+  {
+   "frage": "Auch marode Wasserleitungen tragen zum hohen Verbrauch bei.",
+   "optionen": [
+    "Ja, das steht im Text.",
+    "Nein, das steht so nicht im Text.",
+    "× Dazu sagt der Text nichts."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… ^geht ein Großteil des Wassers durch marode Leitungen verloren.^ (15 000 Liter Wasser …)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 3 · S.70 · Aufgabe A12b (Track 12)",
+ "titel": "Scheitern – Teil 2",
+ "hinweis": "Hör Teil 2 des Gesprächs (Track 12). Wähle die richtige Lösung. Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "fragen": [
+  {
+   "frage": "Untersuchungen belegen, …",
+   "optionen": [
+    "dass 90 Prozent der Projektteams scheitern, die sich auf veränderte Situationen einstellen müssen.",
+    "dass 26 Prozent der Projektteams scheitern, die etwas Neues schaffen sollen.",
+    "dass 90 Prozent aller Projektteams scheitern, die versuchen, Prozesse zu optimieren."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Anders sieht es bei Projektteams aus, ^die etwas Neues schaffen oder auf völlig veränderte Situationen reagieren müssen. Diese Teams scheitern zu 90 Prozent.^"
+    }
+   ]
+  },
+  {
+   "frage": "Für die Arbeit in Projektteams …",
+   "optionen": [
+    "sind risikofreudige Mitarbeitende am geeignetsten.",
+    "ist das richtige Verhältnis von erfahrenen und risikofreudigen Mitarbeitenden von Bedeutung.",
+    "ist der Konkurrenzkampf zwischen erfahrenen und risikofreudigen Mitarbeitenden sehr förderlich."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Es geht um eine ausgewogene Balance zwischen Erfahrung und Risiko.^"
+    }
+   ]
+  },
+  {
+   "frage": "Aus Misserfolgen …",
+   "optionen": [
+    "kann man in jedem Fall etwas lernen.",
+    "muss man in jedem Fall etwas lernen.",
+    "kann man nur etwas lernen, wenn man etwas lernen will."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Scheitern macht klug, vorausgesetzt, man will aus dem Scheitern etwas lernen.^"
+    }
+   ]
+  },
+  {
+   "frage": "Emotionale Betroffenheit …",
+   "optionen": [
+    "führt im Falle von Misserfolg zu Depressionen.",
+    "ist eine wichtige Voraussetzung, um aus Fehlern zu lernen.",
+    "sollte bei Projekten absolut keine Rolle spielen."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Die emotionale Bindung spielt auch eine wichtige Rolle … ^Ist jemand aber wirklich betroffen, kann aus dem Scheitern etwas Positives entstehen.^"
+    }
+   ]
+  },
+  {
+   "frage": "Um einen positiven Umgang der Mitarbeitenden mit dem Scheitern zu fördern, sollten die Betriebe …",
+   "optionen": [
+    "die Mitarbeitenden zur Verantwortung ziehen.",
+    "die Mitarbeitenden im Umgang mit Misserfolgen trainieren.",
+    "Misserfolge nicht so ernst nehmen."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Trainieren Sie Ihre Mitarbeiterinnen und Mitarbeiter, nach Misserfolgen Verantwortung zu übernehmen und Fehleranalyse zu betreiben^, um aus den Fehlern zu lernen."
+    }
+   ]
+  },
+  {
+   "frage": "Ansätze, das Scheitern aus der Tabuzone zu holen, …",
+   "optionen": [
+    "gibt es noch nicht.",
+    "gibt es im Bereich der Kunst.",
+    "gibt es auf künstlerischem und wissenschaftlichem Gebiet."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Neben verschiedenen künstlerischen Aktionen gibt es jetzt auch in der psychologischen Forschung erste Ansätze^, das Scheitern aus der Tabuzone herauszuholen."
+    }
+   ]
+  },
+  {
+   "frage": "Neueste wissenschaftliche Arbeiten sehen …",
+   "optionen": [
+    "den richtigen Umgang mit Niederlagen als menschliche Stärke.",
+    "Niederlagen als Fitnessprogramm für den Körper.",
+    "die Krise als wachsenden Druck auf den Menschen."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^In den neuesten Arbeiten wird der richtige Umgang mit Niederlagen als menschliche Stärke gesehen.^"
+    }
+   ]
+  },
+  {
+   "frage": "Die Einstellung, Misserfolge müssten unbedingt vermieden werden, …",
+   "optionen": [
+    "lässt die Krise gar nicht erst entstehen.",
+    "verhindert einen positiven Umgang mit dem Scheitern und somit den Lernerfolg.",
+    "verhindert Depressionen und Passivität."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Die Einstellung, Misserfolge müssten auf jeden Fall vermieden werden, bringt uns nicht weiter. ^Sie verhindert einen konstruktiven Umgang damit.^"
+    }
+   ]
+  }
+ ]
+}

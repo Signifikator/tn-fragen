@@ -1,0 +1,97 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 4 · S.93 · Aufgabe A6 (Track 15)",
+ "titel": "Smarthome",
+ "hinweis": "Hör das Radiointerview (Track 15). Wähle die richtige Lösung. Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "fragen": [
+  {
+   "frage": "Der Begriff Smarthome steht für …",
+   "optionen": [
+    "ein komplexes technisches System im Bereich Wohnen.",
+    "miteinander vernetzte Systeme und Geräte in einem Haushalt.",
+    "Energiesparen und Sicherheit."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Er steht als Oberbegriff für ^technische Verfahren und Systeme in Wohnräumen und Häusern, die auf der Basis von vernetzten und fernsteuerbaren Geräten^ verschiedene Aspekte des Wohnens verbessern."
+    }
+   ]
+  },
+  {
+   "frage": "Das Smarthome …",
+   "optionen": [
+    "braucht Funkwellen zum Senden der Befehle.",
+    "basiert auf der direkten Kommunikation der Endgeräte miteinander.",
+    "besteht aus vielen verschiedenen Komponenten."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Ein Smarthome besteht typischerweise aus mehreren Elementen^: … Endgeräte … Eingabegeräte … Sensoren … und schließlich braucht man eine zentrale Steuerungseinheit …"
+    }
+   ]
+  },
+  {
+   "frage": "Die Bedienung …",
+   "optionen": [
+    "kann bei komplexeren Systemen über mobile Endgeräte erfolgen.",
+    "benötigt Fachwissen und technisches Geschick.",
+    "ist kinderleicht."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Oft werden die Benutzeroberflächen zur Gebäudesteuerung ^auch auf mobilen Geräten zur Verfügung gestellt^, mit denen die Haustechnik … ^von unterwegs gesteuert werden kann^."
+    }
+   ]
+  },
+  {
+   "frage": "Ein Smarthome …",
+   "optionen": [
+    "bietet mehr Vorteile als Nachteile.",
+    "kann den Wohnkomfort und die Energieeffizienz verbessern.",
+    "ist mit sehr hohen Kosten verbunden."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Also, dass ein Mehrwert entsteht, ^wenn man durch smarte Anwendungen Energie einsparen kann^, liegt … auf der Hand. ^Auch der Komfort erhöht sich.^"
+    }
+   ]
+  },
+  {
+   "frage": "Persönliche Daten …",
+   "optionen": [
+    "sind bei den Anbietern von smarten Geräten sicher.",
+    "sind beim Smarthome nicht erforderlich.",
+    "können von Anbietern oder Cloudbetreibern gelesen und gespeichert werden."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Die übermittelten Daten werden ^nicht nur vom Smarthome-Anbieter selbst, sondern oftmals auch von Drittanbietern verarbeitet^. Dazu gehören z. B. ^Cloud-Betreiber, auf deren Servern die Daten gespeichert werden^."
+    }
+   ]
+  },
+  {
+   "frage": "Datensicherheit …",
+   "optionen": [
+    "ist bei internetfähigen Geräten niemals vollständig gegeben.",
+    "kann mit einem Passwort hergestellt werden.",
+    "fanden die Zuhörerinnen und Zuhörer nicht so wichtig."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Grundsätzlich können alle internetfähigen Geräte potentielle Ziele für Cyberkriminelle sein^ …"
+    }
+   ]
+  }
+ ]
+}

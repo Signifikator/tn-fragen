@@ -1,0 +1,127 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 4 · S.98 · Aufgabe A13a (Track 16)",
+ "titel": "Stimmungstracker",
+ "hinweis": "Hör das Gespräch (Track 16). Wähle die richtige Lösung. Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "fragen": [
+  {
+   "frage": "Mithilfe elektronischer Hilfsmittel kann man …",
+   "optionen": [
+    "ausschließlich Daten zum physischen Zustand der Nutzer speichern und verarbeiten.",
+    "jetzt auch Wohlbefinden und Glücksgefühle dokumentieren.",
+    "den allgemeinen Gesundheitszustand der User ermitteln."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Heute geht es um neue Geräte und Apps, ^mit denen man das Zufriedenheitsgefühl – manche sagen auch, das Glück – messen kann.^"
+    }
+   ]
+  },
+  {
+   "frage": "Gefühle …",
+   "optionen": [
+    "sind überhaupt nicht messbar.",
+    "sollten nicht Gegenstand elektronischer Hilfsmittel sein.",
+    "werden über Fragebögen und körperliche Signale ermittelt."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… Apps …, in denen ^mithilfe von Fragebögen emotionale Zustände^ der Nutzerinnen und Nutzer dokumentiert werden. Eine zweite Möglichkeit bieten am Körper getragene Geräte, die ^über körperliche Signale, wie etwa den Puls,^ versuchen, die Emotionen einer Person zu erfassen."
+    }
+   ]
+  },
+  {
+   "frage": "Die genannten elektronischen Hilfsmittel …",
+   "optionen": [
+    "weisen einige Schwächen auf.",
+    "funktionieren überhaupt nicht.",
+    "lassen klare Rückschlüsse zu."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Hm, bei den beiden Methoden, die ich gerade genannt habe, ^sehe ich zunächst einige Probleme.^"
+    }
+   ]
+  },
+  {
+   "frage": "Die Fragebögen der Apps …",
+   "optionen": [
+    "funktionieren besser als körperliche Signale.",
+    "überfordern manche User.",
+    "sind sehr komplex."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Bei den Apps mit Fragebogen tritt ein anderes Problem auf: ^Nicht jede Person ist in der Lage, den eigenen emotionalen Zustand richtig zu bewerten und zu beschreiben.^"
+    }
+   ]
+  },
+  {
+   "frage": "Herr Weber …",
+   "optionen": [
+    "sieht die Anwendung der Hilfsmittel kritisch.",
+    "hebt das Ziel der Apps positiv hervor.",
+    "glaubt an den Einfluss der Apps auf die Gefühle."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Die Apps wollen ja nicht nur unser Wohlbefinden messen, ^sie wollen es vor allem beeinflussen. Deshalb bieten sie verschiedene psychologische Übungen an, die die Nutzer positiv stimmen sollen.^"
+    }
+   ]
+  },
+  {
+   "frage": "Eine Datenanalyse hat gezeigt, dass …",
+   "optionen": [
+    "sich reichlich ein Viertel der App-Nutzer besser fühlte.",
+    "die App schon nach kurzer Zeit wirkt.",
+    "der Einfluss der App minimal ist."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "In dieser Zeit ^verbesserte sich das Wohlbefinden der App-Nutzer um 27 Prozent.^"
+    }
+   ]
+  },
+  {
+   "frage": "Eine dauerhafte Verbesserung des Wohlbefindens …",
+   "optionen": [
+    "ist durch die Nutzung einer App erwiesen.",
+    "gibt es nicht.",
+    "bedarf einer differenzierten Herangehensweise."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Meiner Überzeugung nach braucht die Beschäftigung mit den eignen Gefühlen Zeit, Nachsicht mit sich selbst und ^ein differenziertes und nachhaltiges Herangehen.^"
+    }
+   ]
+  },
+  {
+   "frage": "Der Einsatz elektronischer Hilfsmittel …",
+   "optionen": [
+    "wird von beiden Experten sehr kritisch gesehen.",
+    "wird von einem Gast befürwortet.",
+    "wird in Zukunft zunehmen."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Herr Weber: … ^es steht fest, dass sich das Wohlbefinden offensichtlich bis zu einem gewissen Grad verbessern lässt und das ist meines Erachtens besser als nichts.^"
+    }
+   ]
+  }
+ ]
+}
