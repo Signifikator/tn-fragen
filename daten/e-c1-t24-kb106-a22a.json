@@ -2,6 +2,17 @@
  "quelle": "Erkundungen C1 · Kapitel 4 · S.106 · Aufgabe A22a",
  "titel": "Energiewende in Deutschland",
  "hinweis": "Lies den Text und wähle für jede Lücke den passenden (Teil-)Satz. Zwei Vorgaben passen nicht. Nach jeder Antwort siehst du die Textstelle.",
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i"
+ ],
  "fragen": [
   {
    "frage": "Lücke 1: „Doch wie sieht die Energiewende konkret aus? [1] … der sich aus erneuerbaren und konventionellen Energiequellen zusammensetzt.“",
