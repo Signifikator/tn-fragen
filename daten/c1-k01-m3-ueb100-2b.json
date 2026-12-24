@@ -1,0 +1,51 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 100, Aufgabe 2b",
+ "titel": "Rund ums Wohnen – Welches Wort passt nicht?",
+ "hinweis": "Welches Wort passt nicht? Wähle das Wort, das nicht passt.",
+ "fragen": [
+  {
+   "frage": "Welches Wort passt nicht: Die Wohnung ist …",
+   "optionen": [
+    "unbezahlbar",
+    "saniert",
+    "eingezogen",
+    "begehrt"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Welches Wort passt nicht: Der Wohnungsmarkt bleibt …",
+   "optionen": [
+    "erforderlich",
+    "spekulativ",
+    "umkämpft",
+    "gewinnorientiert"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Welches Wort passt nicht: Die Quote scheint … niedrig.",
+   "optionen": [
+    "vergleichsweise",
+    "verhältnismäßig",
+    "überraschend",
+    "interessant"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Welches Wort passt nicht: Das Unternehmen strebt … Gewinne an.",
+   "optionen": [
+    "höchstmögliche",
+    "attraktive",
+    "bezahlbare",
+    "marktübliche"
+   ],
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

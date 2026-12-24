@@ -1,0 +1,120 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 99, Aufgabe 3b",
+ "titel": "Jeder ist sich selbst der Nächste – Wie geht der Dialog?",
+ "hinweis": "Hör den Dialog noch einmal (Track 1.02) und bring ihn in die richtige Reihenfolge: Als Wievieltes sagt die Person diesen Satz? (Die erste Zeile „Was bedeutet eigentlich ‚Jeder ist sich selbst der Nächste‘?“ ist als Beispiel vorgegeben: Nr. 1. Das Ergänzen des Zitats gehört nicht zum Quiz.)",
+ "liste": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "marken": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Stimmt. Okay … Dann möchte ich an dein Argument anknüpfen, denn viele denken doch nur an den eigenen Vorteil, wie beim Thema Karriere oder Geld.",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Track 1.02:",
+     "text": "„… Ja, genau. Denn es gibt doch im Alltag so viele Beispiele, die dazu passen. – ^Stimmt. Okay^ … Dann möchte ich an dein Argument anknüpfen, …“"
+    }
+   ]
+  },
+  {
+   "frage": "Für mich ist die Aussage ganz klar: In der Regel denken viele nur an sich. Besonders in schwierigen Zeiten.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.02:",
+     "text": "„Was bedeutet eigentlich ‚Jeder ist sich selbst der Nächste‘? – ^Für mich ist die Aussage ganz klar^: In der Regel denken viele nur an sich. …“"
+    }
+   ]
+  },
+  {
+   "frage": "Okay, verstehe ich dich richtig, dass man damit sagen will, dass die Menschen egoistisch sind?",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Track 1.02:",
+     "text": "„… um etwas Negatives auszudrücken. – ^Okay, verstehe ich dich richtig^, dass man damit sagen will, dass die Menschen egoistisch sind?“"
+    }
+   ]
+  },
+  {
+   "frage": "Wirklich? Ich glaube, das Gegenteil ist der Fall. …",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.02:",
+     "text": "„… Besonders in schwierigen Zeiten. – ^Wirklich?^ Ich glaube, das Gegenteil ist der Fall …“"
+    }
+   ]
+  },
+  {
+   "frage": "Kann vielleicht sein, aber die Aussage wird doch oft verwendet, um etwas Negatives auszudrücken.",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Track 1.02:",
+     "text": "„Aha, das ist für mich ein ganz neuer Aspekt. Hm … ^Kann vielleicht sein^, aber die Aussage wird doch oft verwendet, um etwas Negatives auszudrücken.“"
+    }
+   ]
+  },
+  {
+   "frage": "Denn es könnte doch auch bedeuten, dass man sich selbst so gut behandeln soll, wie man seine Familie oder Freunde behandeln würde.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 1.02:",
+     "text": "„Wirklich? Ich glaube, das Gegenteil ist der Fall … ^Denn es könnte doch auch bedeuten^, dass man sich selbst so gut behandeln soll, …“"
+    }
+   ]
+  },
+  {
+   "frage": "Ja, genau. Denn es gibt doch im Alltag so viele Beispiele, die dazu passen.",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Track 1.02:",
+     "text": "„… dass die Menschen egoistisch sind? – ^Ja, genau.^ Denn es gibt doch im Alltag so viele Beispiele, die dazu passen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Und die Bedürfnisse von anderen sind egal.",
+   "richtig": 8,
+   "belege": [
+    {
+     "stelle": "Track 1.02:",
+     "text": "„… wie beim Thema Karriere oder Geld. ^Und die Bedürfnisse von den anderen sind egal.^“"
+    }
+   ]
+  },
+  {
+   "frage": "Aha, das ist für mich ein ganz neuer Aspekt. …",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 1.02:",
+     "text": "„… wie man seine Familie oder Freunde behandeln würde. – ^Aha, das ist für mich ein ganz neuer Aspekt.^ Hm …“"
+    }
+   ]
+  }
+ ]
+}

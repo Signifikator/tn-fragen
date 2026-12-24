@@ -1,0 +1,22 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 98, Aufgabe 3a",
+ "titel": "Über welches Zitat sprechen die Personen?",
+ "hinweis": "Hör den Dialog (Track 1.02). Über welches Zitat sprechen die Personen?",
+ "fragen": [
+  {
+   "frage": "Über welches Zitat sprechen die Personen?",
+   "optionen": [
+    "Jeder ist seines Glückes Schmied.",
+    "Des einen Freud ist des anderen Leid.",
+    "Jeder ist sich selbst der Nächste."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 1.02:",
+     "text": "„Was bedeutet eigentlich ‚Jeder ist sich selbst der ^Nächste^‘?“"
+    }
+   ]
+  }
+ ]
+}

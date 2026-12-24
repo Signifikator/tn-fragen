@@ -1,0 +1,73 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 98, Aufgabe 1b",
+ "titel": "Hilfe in der Not – Richtig, falsch oder nicht im Text?",
+ "hinweis": "Lies die Texte im Kursbuch (Aufgabe 1c) noch einmal. Sind die Aussagen richtig (r), falsch (f) oder werden sie nicht im Text genannt (x)?",
+ "liste": [
+  "richtig",
+  "falsch",
+  "nicht im Text genannt"
+ ],
+ "marken": [
+  "r",
+  "f",
+  "x"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Im Winter fährt der Kältebus jede Nacht zu den obdachlosen Menschen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig ist:",
+     "text": "Von November bis März fährt der Bus, wenn die Temperaturen unter Null Grad liegen."
+    }
+   ]
+  },
+  {
+   "frage": "Bedürftige können den Bus an festen Plätzen finden.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig ist:",
+     "text": "Der Bus fährt durch die ganze Stadt zu unterschiedlichen Stationen. Die Tour wird mit Hinweisen, wo sich Bedürftige befinden, täglich neu geplant."
+    }
+   ]
+  },
+  {
+   "frage": "Die Fahrt in Notunterkünfte ist kostenfrei.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Trotz der Risiken schlafen manche Menschen auch bei Frost draußen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Viele Einrichtungen für wohnungslose Menschen wurden geschlossen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig ist:",
+     "text": "Viele soziale Einrichtungen sind nicht immer geöffnet oder sie sind überlastet."
+    }
+   ]
+  },
+  {
+   "frage": "Am Gabenzaun darf jede Person täglich zwei Spenden mitnehmen.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Die Bedürftigen finden an einigen Tagen weitere Unterstützung am Zaun.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Wer Medikamente falsch verpackt, muss mit einer Strafe rechnen.",
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

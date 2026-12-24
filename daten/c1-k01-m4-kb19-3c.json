@@ -1,0 +1,39 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 19, Aufgabe 3c",
+ "titel": "Einen Streit schlichten – Welcher Schritt passt zu den Fragen?",
+ "hinweis": "Ordne die vier Schritte einer Streitschlichtung den Fragen des Schlichters / der Schlichterin zu.",
+ "liste": [
+  "Positionen der Parteien erfragen",
+  "nach Wünschen der Parteien fragen",
+  "Lösungsoptionen sammeln lassen",
+  "Lösungsoptionen bewerten lassen und eine Lösung finden"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "fragen": [
+  {
+   "frage": "„Wie haben Sie die Situation erlebt?“ / „Können Sie mir Ihre Sicht schildern?“",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "„Was wünschen Sie sich?“ / „Warum ist … wichtig für Sie?“ / „Was möchten Sie (nicht)?“",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "„Was wäre Ihrer Ansicht nach eine Lösung?“ / „Welche Ergebnisse könnten Sie sich vorstellen?“",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "„Wie beurteilen Sie den Vorschlag?“ / „Könnten Sie mit dieser Option leben?“ / „Wäre … ein annehmbarer Kompromiss für Sie?“",
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}

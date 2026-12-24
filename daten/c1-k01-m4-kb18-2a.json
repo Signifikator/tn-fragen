@@ -1,0 +1,56 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 18, Aufgabe 2a",
+ "titel": "Die Kolumne – Welche Merkmale passen zur Textsorte?",
+ "hinweis": "Lies die Kolumne. Welche Merkmale passen zu der Textsorte? Kreuze an. (Das Nennen der Beispiele aus dem Text gehört nicht zum Quiz.)",
+ "fragen": [
+  {
+   "frage": "Welche Merkmale passen zur Textsorte Kolumne?",
+   "optionen": [
+    "in der Ich-Form geschrieben",
+    "wissenschaftlich analytisch",
+    "mit einer Pointe am Ende",
+    "mit konkreten Beispielen",
+    "neutral",
+    "regelmäßig erscheinend",
+    "persönlich",
+    "teilweise überspitzt",
+    "knappe Informationen",
+    "fiktiv"
+   ],
+   "richtig": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "belege": [
+    {
+     "stelle": "in der Ich-Form geschrieben:",
+     "text": "z. B. Z. 1"
+    },
+    {
+     "stelle": "mit einer Pointe am Ende:",
+     "text": "Z. 52–56"
+    },
+    {
+     "stelle": "mit konkreten Beispielen:",
+     "text": "z. B. Z. 3–8, Z. 27 ff., Z. 36 ff."
+    },
+    {
+     "stelle": "regelmäßig erscheinend:",
+     "text": "die wöchentliche Kolumne"
+    },
+    {
+     "stelle": "persönlich:",
+     "text": "Ich-Form; der Autor spricht von seinem eigenen Sohn"
+    },
+    {
+     "stelle": "teilweise überspitzt:",
+     "text": "z. B. Z. 3–8"
+    }
+   ]
+  }
+ ]
+}

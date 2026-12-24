@@ -1,0 +1,67 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 94, Aufgabe 2a",
+ "titel": "Welches Verb passt nicht?",
+ "hinweis": "Welches Verb passt nicht zum Nomen? Wähle das Verb, das nicht passt.",
+ "fragen": [
+  {
+   "frage": "Welches Verb passt nicht zu: Kontakte?",
+   "optionen": [
+    "pflegen",
+    "knüpfen",
+    "treten"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: einen Streit?",
+   "optionen": [
+    "provozieren",
+    "schlichten",
+    "hegen"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: Rücksicht?",
+   "optionen": [
+    "geben",
+    "erwarten",
+    "nehmen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: Vorurteile?",
+   "optionen": [
+    "ausräumen",
+    "üben",
+    "abbauen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: ein Problem?",
+   "optionen": [
+    "anstoßen",
+    "lösen",
+    "angehen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: Mitgefühl?",
+   "optionen": [
+    "ausdrücken",
+    "anbringen",
+    "zeigen"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 103, Aufgabe 3a",
+ "titel": "Wenn Großstädter an Badeseen fahren – Welcher Satz passt in die Lücke?",
+ "hinweis": "Lies den Kommentar aus einer Zeitung. Welche Sätze passen in die Lücken? Zwei Sätze passen nicht. (Lücke 0 ist als Beispiel vorgegeben.)",
+ "liste": [
+  "Der Eintritt deckt die Reinigungs- und Entsorgungskosten von Müll und Dreck.",
+  "Dann geht man morgens früh oder abends spät schwimmen.",
+  "Viele andere – auch in der Stadt – sind davon genervt.",
+  "Dieses System wurde landesweit mit Erfolg eingeführt.",
+  "An manchen Badestellen räumen morgens und abends Freiwilligentrupps auf.",
+  "Nur an sehr heißen Tagen wagt man sich unter das Stadtvolk.",
+  "Oder die in ihrer Mini-Badebucht grillen, trotz Waldbrand-Warnstufe fünf.",
+  "Aber das setzt gewisse zivilisatorische Fähigkeiten voraus."
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h"
+ ],
+ "fragen": [
+  {
+   "frage": "Lücke 1",
+   "richtig": 7,
+   "belege": []
+  },
+  {
+   "frage": "Lücke 2",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Lücke 3",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Lücke 4",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Lücke 5",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "Lücke 6",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

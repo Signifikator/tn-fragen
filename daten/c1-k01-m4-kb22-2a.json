@@ -1,0 +1,24 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 22, Aufgabe 2a",
+ "titel": "Der Nachtbürgermeister von Mainz – Wer war an der Lösung beteiligt?",
+ "hinweis": "Probleme lösen – Sieh Szene 2. Wer war an der Lösung des Konflikts beteiligt? Kreuze an.",
+ "fragen": [
+  {
+   "frage": "Wer war an der Lösung des Konflikts beteiligt?",
+   "optionen": [
+    "die Gäste",
+    "die Polizei",
+    "die Hausverwaltung",
+    "die Nachbarschaft",
+    "das Ordnungsamt",
+    "die Betreiber der Bar"
+   ],
+   "richtig": [
+    2,
+    3,
+    5
+   ],
+   "belege": []
+  }
+ ]
+}

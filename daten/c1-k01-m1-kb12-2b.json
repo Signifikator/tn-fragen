@@ -1,0 +1,72 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 12, Aufgabe 2b",
+ "titel": "Vertrauen – In welcher Reihenfolge kommen die Punkte im Vortrag?",
+ "hinweis": "Lies die Gliederung des Vortrags „Vertrauen“. Hör dann den zweiten Teil des Vortrags (Track 1.04) und nummeriere die Punkte in der richtigen Reihenfolge. (Punkt 1 – „Definition: Gefühl mit Risikopotenzial“ – ist als Beispiel vorgegeben.)",
+ "liste": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "marken": [
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Das Selbstvertrauen: Wie kann es in uns wachsen?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.04:",
+     "text": "„Später folgt dem Urvertrauen das ^Selbstvertrauen^. Dieses Vertrauen in uns selbst wächst im weiteren Kindesalter.“"
+    }
+   ]
+  },
+  {
+   "frage": "Beruflich oder privat – ohne Vertrauen geht’s nicht",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Track 1.04:",
+     "text": "„Vertrauen ist für unser Miteinander aber absolut notwendig … Aber auch im ^Beruf^ hilft uns Vertrauen beispielsweise, uns zu öffnen, …“"
+    }
+   ]
+  },
+  {
+   "frage": "Angstgefühle – Gegenspieler und Motoren des Vertrauens",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 1.04:",
+     "text": "„Im Gehirn gibt es Regionen, in denen wir ^Angst^ spüren. … Genauer betrachtet brauchen wir die Angst sogar, um Vertrauen zu empfinden.“"
+    }
+   ]
+  },
+  {
+   "frage": "Wenn andere die Verantwortung für uns übernehmen – das Urvertrauen",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.04:",
+     "text": "„Zu Beginn unseres Lebens entsteht das sogenannte ^Urvertrauen^. … Ein Neugeborenes hat keine Wahl, zu entscheiden, wer es mit Nahrung und Wärme versorgt und wer es schützt.“"
+    }
+   ]
+  },
+  {
+   "frage": "Weniger Vertrauen durch digitale Plattformen?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 1.04:",
+     "text": "„Blickt man aber beispielsweise in die Medien, besonders in die ^sozialen Netzwerke^, so hat man den Eindruck, dass sie dem gegenseitigen Vertrauen schaden …“"
+    }
+   ]
+  }
+ ]
+}

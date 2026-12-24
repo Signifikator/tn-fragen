@@ -1,0 +1,36 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 20, Aufgabe 1a",
+ "titel": "Mit Kritik umgehen – Ist die Kritik berechtigt?",
+ "hinweis": "Hör die Dialoge (Track 1.08). Wo ist die Kritik berechtigt, wo nicht? (Das „Warum?“ gehört nicht zum Quiz.)",
+ "liste": [
+  "berechtigt",
+  "unberechtigt"
+ ],
+ "marken": [
+  "b",
+  "u"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Dialog A",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.08:",
+     "text": "„Die beiden Bestellungen von gestern sind noch nicht bearbeitet. Was ist denn da los? – … Mittags hatte ich noch gedacht, dass ich alles schaffen könnte, aber dann ist mir die Zeit leider davongelaufen. – … Und ich habe ja selbst gemerkt, dass ^mein Vorgehen nicht in Ordnung war^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Dialog B",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.08:",
+     "text": "„Warum antworten Sie nicht auf meine Mails? So geht das nicht. – … Ich kann dazu nur sagen, dass ^ich keine Mail zu dem Projekt von Ihnen bekommen habe^. – Das kann nicht sein! – Doch. Ich habe mich auch schon gewundert. …“"
+    }
+   ]
+  }
+ ]
+}

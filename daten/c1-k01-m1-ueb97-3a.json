@@ -1,0 +1,41 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 97, Aufgabe 3a",
+ "titel": "Welches Sprichwort passt zur Aussage?",
+ "hinweis": "Welche Sprichwörter passen zu den Aussagen? Ordne zu. (Aussage 1 – „Schlechter Führungsstil ist oft die Ursache, wenn es in einer Firma Misstrauen und Probleme gibt.“ – ist als Beispiel vorgegeben: „Der Fisch stinkt vom Kopf her.“)",
+ "liste": [
+  "Auf Regen folgt Sonnenschein.",
+  "Aus Schaden wird man klug.",
+  "Der Fisch stinkt vom Kopf her.",
+  "Es ist nicht alles Gold, was glänzt.",
+  "Viele Wege führen nach Rom."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "fragen": [
+  {
+   "frage": "Es gibt mehrere Möglichkeiten, wenn man ein Problem lösen will.",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Man wird vorsichtiger, wem man sein Vertrauen schenkt, wenn man von jemandem enttäuscht wurde.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Wenn etwas wertvoll aussieht, sollte man sich trotzdem nicht davon täuschen lassen und den Wert prüfen.",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Wenn man eine schlechte Phase hat, kann man trotzdem darauf vertrauen, dass auch wieder bessere Zeiten kommen.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

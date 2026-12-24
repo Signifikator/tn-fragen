@@ -1,0 +1,79 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 102, Aufgabe 1",
+ "titel": "Im Konflikt – Welche Bedeutung passt?",
+ "hinweis": "Welche Bedeutung passt zum Ausdruck?",
+ "fragen": [
+  {
+   "frage": "Was bedeutet: „Stress mit jdm. haben“?",
+   "optionen": [
+    "mit jdm. ein Problem haben",
+    "mit jdm. kooperieren"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Was bedeutet: „einen Kampf führen“?",
+   "optionen": [
+    "einen Konflikt haben",
+    "einen Konflikt lösen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Was bedeutet: „Wut staut sich auf“?",
+   "optionen": [
+    "innerlich immer wütender werden",
+    "jdn. aus Wut anschreien"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Was bedeutet: „jdn. stehen lassen“?",
+   "optionen": [
+    "sich mit jdm. verabreden",
+    "jdn. ignorieren"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Was bedeutet: „jd. kommt ins Spiel“?",
+   "optionen": [
+    "jd. verkompliziert",
+    "wird wichtig für eine Situation"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Was bedeutet: „bei jdm. die Neugier wecken“?",
+   "optionen": [
+    "jdn. neugierig machen",
+    "einem/r Neugierigen alles genau erzählen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Was bedeutet: „etwas schwelt vor sich hin“?",
+   "optionen": [
+    "etwas regelt sich von allein",
+    "Problematisches bleibt ungelöst"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Was bedeutet: „in Gewalt ausarten“?",
+   "optionen": [
+    "eine Situation wird immer angespannter",
+    "eine Situation wird immer aggressiver und eskaliert"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

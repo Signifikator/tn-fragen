@@ -1,0 +1,87 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 98, Aufgabe 2a",
+ "titel": "Hilfe in der Not – Welches Verb passt?",
+ "hinweis": "Welches Verb passt? Manchmal passen beide. (Satz 1 – „Keine eigene Wohnung zu haben, trifft | betrifft alle Menschen hart.“ – ist als Beispiel vorgegeben: trifft.)",
+ "fragen": [
+  {
+   "frage": "Das Team vom Kältebus ___ Wohnungslose im Winter.",
+   "optionen": [
+    "besorgt",
+    "versorgt"
+   ],
+   "richtig": [
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Im Winter können die Temperaturen unter den Gefrierpunkt ___.",
+   "optionen": [
+    "fallen",
+    "sinken"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Der Kältebus sucht Plätze auf, wo sich obdachlose Personen ___.",
+   "optionen": [
+    "aufhalten",
+    "befinden"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Manche Menschen ___ den ganzen Winter draußen.",
+   "optionen": [
+    "bringen",
+    "verbringen"
+   ],
+   "richtig": [
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Am Gabenzaun kann man Spenden ___.",
+   "optionen": [
+    "aufhängen",
+    "abgeben"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Alle Gaben muss man wasserdicht ___.",
+   "optionen": [
+    "verpacken",
+    "auspacken"
+   ],
+   "richtig": [
+    0
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Ein Verein ___ wegen des Zauns immer wieder das Gespräch mit Behörden.",
+   "optionen": [
+    "sucht",
+    "besucht"
+   ],
+   "richtig": [
+    0
+   ],
+   "belege": []
+  }
+ ]
+}

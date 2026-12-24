@@ -1,0 +1,95 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 10, Aufgabe 1a",
+ "titel": "Wem kann ich trauen? – Zu welcher Situation passt das Gespräch?",
+ "hinweis": "Hör die Gespräche (Track 1.01). Zu welchen Situationen auf dem Bild passen sie? Ordne zu.",
+ "liste": [
+  "Situation 1 (vor dem Co-Working-Space)",
+  "Situation 2 (am Spielplatz)",
+  "Situation 3 (auf der Bank)",
+  "Situation 4 (im Café, draußen)",
+  "Situation 5 (vor dem Haus „Nachbarschaftsdialog“)",
+  "Situation 6 (auf dem Hundespielplatz)",
+  "Situation 7 (vor dem Kiosk)"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "fragen": [
+  {
+   "frage": "Gespräch 1",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Track 1.01:",
+     "text": "„Mit den jungen ^Hunden^ ist das aber ganz normal, da musst du einfach Geduld haben. … Vielleicht kannst du mir mal die Nummer von deiner ^Trainerin^ geben?“"
+    }
+   ]
+  },
+  {
+   "frage": "Gespräch 2",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 1.01:",
+     "text": "„… ich denke schon, dass wir das ^Referat^ alle zusammen halten müssen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Gespräch 3",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.01:",
+     "text": "„Dann geh ich mal rein und suche mir nen ^Platz zum Arbeiten^. Wo sitzt du denn? – Äh, im hinteren Raum. …“"
+    }
+   ]
+  },
+  {
+   "frage": "Gespräch 4",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.01:",
+     "text": "„… mittlerweile schläft ^Fynn^ eigentlich regelmäßiger und ich habe mal die Zeit abends.“"
+    }
+   ]
+  },
+  {
+   "frage": "Gespräch 5",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 1.01:",
+     "text": "„… Richtig ^Remmidemmi^, sagt er, ist da. – Denkste etwa, unsere ^Kinder^ damals waren ruhiger? …“"
+    }
+   ]
+  },
+  {
+   "frage": "Gespräch 6",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Track 1.01:",
+     "text": "„… meine Eltern machen so Druck und ich darf unter der Woche nicht länger raus. – … Und wenn wir das mit der ^Band^ ernst meinen, …“"
+    }
+   ]
+  },
+  {
+   "frage": "Gespräch 7",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Track 1.01:",
+     "text": "„… sollte die ^Rollstuhlrampe^ nicht schon längst angebracht worden sein? …“"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 100, Aufgabe 2a",
+ "titel": "Rund ums Wohnen – Welches Wort passt zur Definition?",
+ "hinweis": "Welches Wort passt zur Definition? Verbinde.",
+ "liste": [
+  "Spekulationsobjekte",
+  "der Wohnraummangel",
+  "das Eigenheim",
+  "Immobilien",
+  "die Sanierung",
+  "der Eigenbedarf"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "Es gibt zu wenig Wohnungen.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Wohnungen werden renoviert und modernisiert.",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Ein Wohnungseigentümer braucht die Wohnung selbst und kündigt den Mietern.",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "Ein Haus, das man besitzt.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Häuser und Gebäude",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Wohnhäuser, mit denen die Besitzer und Besitzerinnen vor allem Geld verdienen möchten.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}
