@@ -1,0 +1,204 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 103, Aufgabe 4b",
+ "titel": "Verhaltenstypen in Meetings – Welche Benennung passt zu welchem Typ?",
+ "hinweis": "Hör den Beginn eines Vortrags zum Thema Verhaltenstypen in Meetings (Track 2.03). Welche Benennungen passen zu welchem Typ (A–E) in 4a? Es passen immer mehrere Wörter; einige Wörter passen zu zwei Typen (mehrere Antworten möglich).",
+ "liste": [
+  "Typ A",
+  "Typ B",
+  "Typ C",
+  "Typ D",
+  "Typ E"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "fragen": [
+  {
+   "frage": "der Besserwisser",
+   "richtig": [
+    4
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ E: „^Klugschwätzer^ – Aha, Menschen, die ^immer alles wissen – oder eher: besserwissen^. … (Kritiker: siehe Typ A)“"
+    }
+   ]
+  },
+  {
+   "frage": "der Unterbrecher",
+   "richtig": [
+    3
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ D: „Jemand, der ^immer andere unterbricht^. – Ja, die kennen wir alle – den oder die ‚^Ins-Wort-Faller^‘in‘. … (Phrasendrescher: siehe Typ C)“"
+    }
+   ]
+  },
+  {
+   "frage": "die Vielrednerin",
+   "richtig": [
+    2
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ C: „Ja, genau, die ^Labertasche^, oder auch der ^Phrasendrescher^, jemand der redet und redet und redet und nicht auf den Punkt kommt …“"
+    }
+   ]
+  },
+  {
+   "frage": "die Schüchterne",
+   "richtig": [
+    1
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ B: „Absolut! Die ^schweigsamen, stillen Personen^, die in Meetings nichts beitragen, entweder weil sie ^schüchtern^ sind, oder weil sie kein Interesse am Thema haben.“"
+    }
+   ]
+  },
+  {
+   "frage": "die Nein-Sagerin",
+   "richtig": [
+    0
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ A: „‚Ich sehe das ganz anders!‘ – Ja, die ‚^Immer-nein-Sagenden^‘ oder auch ^Skeptiker^. Das sind entweder ^sehr kritische Menschen^ oder Menschen, die eher stur und grundsätzlich gegen Veränderungen sind. … die ^schweigsamen^, stillen Personen … weil sie ^kein Interesse am Thema^ haben.“"
+    }
+   ]
+  },
+  {
+   "frage": "der Ins-Wort-Faller",
+   "richtig": [
+    3
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ D: „Jemand, der ^immer andere unterbricht^. – Ja, die kennen wir alle – den oder die ‚^Ins-Wort-Faller^‘in‘. … (Phrasendrescher: siehe Typ C)“"
+    }
+   ]
+  },
+  {
+   "frage": "die Labertasche",
+   "richtig": [
+    2
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ C: „Ja, genau, die ^Labertasche^, oder auch der ^Phrasendrescher^, jemand der redet und redet und redet und nicht auf den Punkt kommt …“"
+    }
+   ]
+  },
+  {
+   "frage": "die Desinteressierte",
+   "richtig": [
+    0
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ A: „‚Ich sehe das ganz anders!‘ – Ja, die ‚^Immer-nein-Sagenden^‘ oder auch ^Skeptiker^. Das sind entweder ^sehr kritische Menschen^ oder Menschen, die eher stur und grundsätzlich gegen Veränderungen sind. … die ^schweigsamen^, stillen Personen … weil sie ^kein Interesse am Thema^ haben.“"
+    }
+   ]
+  },
+  {
+   "frage": "der Schweigsame",
+   "richtig": [
+    0,
+    1
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ A: „‚Ich sehe das ganz anders!‘ – Ja, die ‚^Immer-nein-Sagenden^‘ oder auch ^Skeptiker^. Das sind entweder ^sehr kritische Menschen^ oder Menschen, die eher stur und grundsätzlich gegen Veränderungen sind. … die ^schweigsamen^, stillen Personen … weil sie ^kein Interesse am Thema^ haben.“"
+    },
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ B: „Absolut! Die ^schweigsamen, stillen Personen^, die in Meetings nichts beitragen, entweder weil sie ^schüchtern^ sind, oder weil sie kein Interesse am Thema haben.“"
+    }
+   ]
+  },
+  {
+   "frage": "die Skeptikerin",
+   "richtig": [
+    0
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ A: „‚Ich sehe das ganz anders!‘ – Ja, die ‚^Immer-nein-Sagenden^‘ oder auch ^Skeptiker^. Das sind entweder ^sehr kritische Menschen^ oder Menschen, die eher stur und grundsätzlich gegen Veränderungen sind. … die ^schweigsamen^, stillen Personen … weil sie ^kein Interesse am Thema^ haben.“"
+    }
+   ]
+  },
+  {
+   "frage": "der Klugschwätzer",
+   "richtig": [
+    4
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ E: „^Klugschwätzer^ – Aha, Menschen, die ^immer alles wissen – oder eher: besserwissen^. … (Kritiker: siehe Typ A)“"
+    }
+   ]
+  },
+  {
+   "frage": "die Stille",
+   "richtig": [
+    1
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ B: „Absolut! Die ^schweigsamen, stillen Personen^, die in Meetings nichts beitragen, entweder weil sie ^schüchtern^ sind, oder weil sie kein Interesse am Thema haben.“"
+    }
+   ]
+  },
+  {
+   "frage": "der Phrasendrescher",
+   "richtig": [
+    2,
+    3
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ C: „Ja, genau, die ^Labertasche^, oder auch der ^Phrasendrescher^, jemand der redet und redet und redet und nicht auf den Punkt kommt …“"
+    },
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ D: „Jemand, der ^immer andere unterbricht^. – Ja, die kennen wir alle – den oder die ‚^Ins-Wort-Faller^‘in‘. … (Phrasendrescher: siehe Typ C)“"
+    }
+   ]
+  },
+  {
+   "frage": "der Kritiker",
+   "richtig": [
+    0,
+    4
+   ],
+   "belege": [
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ A: „‚Ich sehe das ganz anders!‘ – Ja, die ‚^Immer-nein-Sagenden^‘ oder auch ^Skeptiker^. Das sind entweder ^sehr kritische Menschen^ oder Menschen, die eher stur und grundsätzlich gegen Veränderungen sind. … die ^schweigsamen^, stillen Personen … weil sie ^kein Interesse am Thema^ haben.“"
+    },
+    {
+     "stelle": "Track 2.03:",
+     "text": "Typ E: „^Klugschwätzer^ – Aha, Menschen, die ^immer alles wissen – oder eher: besserwissen^. … (Kritiker: siehe Typ A)“"
+    }
+   ]
+  }
+ ]
+}

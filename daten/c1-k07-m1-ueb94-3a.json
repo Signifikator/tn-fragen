@@ -1,0 +1,32 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 94, Aufgabe 3a",
+ "titel": "Definitionen – Welcher Begriff passt?",
+ "hinweis": "Lies die Definitionen und ordne die passenden Begriffe zu.",
+ "liste": [
+  "Effektivität",
+  "Anpassung",
+  "Weiterentwicklung"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c"
+ ],
+ "fragen": [
+  {
+   "frage": "A: Unter einer … versteht man eine Veränderung (des Verhaltens, Aussehens oder der Eigenschaften), durch die etwas besser zu einer Situation passt.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "B: Mit … meint man eine Veränderung in eine positive, vorteilhafte Richtung. Häufig gleichbedeutend mit Verbesserung.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "C: Der Begriff … bezeichnet das optimale Verhältnis zwischen einem angestrebten Ziel und dem dazu nötigen Aufwand.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 20 (104), Aufgabe 1b",
+ "titel": "Konfliktgespräch – Welche Antwort ist am höflichsten?",
+ "hinweis": "Hör drei unterschiedliche Antworten (Track 3.10). Welche Antwort ist am höflichsten? (Im Kurs begründest du deine Wahl; die Begründung steht hier unter „Hörtext“.)",
+ "fragen": [
+  {
+   "frage": "Welche Antwort ist am höflichsten?",
+   "optionen": [
+    "Antwort A",
+    "Antwort B",
+    "Antwort C"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Antwort A (Track 3.10):",
+     "text": "„Was soll das denn jetzt? ^Bitte nicht in diesem Ton!^ Also, ich lege jetzt auf.“ – nicht am höflichsten"
+    },
+    {
+     "stelle": "Antwort B (Track 3.10):",
+     "text": "„Moment, ich habe den Eindruck, dass das jetzt kein sachliches Gespräch mehr ist. ^Ich denke, wir sollten das Gespräch zu einem späteren Zeitpunkt weiterführen. Mein Angebot zur Hilfe besteht weiter^ …“ – am höflichsten: bleibt freundlich, lässt sich nicht provozieren, behält sein Angebot bei"
+    },
+    {
+     "stelle": "Antwort C (Track 3.10):",
+     "text": "„^Das muss ich mir nicht anhören.^ Sie können Ihren Ärger nicht einfach bei mir abladen. Ich breche das Gespräch jetzt ab.“ – nicht am höflichsten"
+    }
+   ]
+  }
+ ]
+}

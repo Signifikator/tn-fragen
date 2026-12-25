@@ -1,0 +1,67 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 99, Aufgabe 4",
+ "titel": "Jede Menge Entschuldigungen – Welches Verb passt?",
+ "hinweis": "Wähle das passende Wort.",
+ "fragen": [
+  {
+   "frage": "1. Ich hoffe, du kannst mir das … .",
+   "optionen": [
+    "übersehen",
+    "nachsehen",
+    "vorsehen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Ich … gar nicht, wie mir das passieren konnte!",
+   "optionen": [
+    "erkenne",
+    "sehe",
+    "verstehe"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "3. Das … mir wirklich sehr leid.",
+   "optionen": [
+    "tut",
+    "macht",
+    "ist"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Bitte … Sie mir das nicht übel.",
+   "optionen": [
+    "geben",
+    "nehmen",
+    "behalten"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Keine Sorge, das … jedem mal passieren.",
+   "optionen": [
+    "soll",
+    "darf",
+    "kann"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "6. Mach dir nichts …, das ist kein Drama.",
+   "optionen": [
+    "drauf",
+    "draus",
+    "drin"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

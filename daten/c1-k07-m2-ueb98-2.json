@@ -1,0 +1,43 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 98, Aufgabe 2",
+ "titel": "Was bedeuten die Sätze aus dem Radiofeature?",
+ "hinweis": "Was bedeuten die Sätze aus dem Radiofeature in Aufgabe 2 im Kursbuch? Wähle die passende Aussage.",
+ "fragen": [
+  {
+   "frage": "1. „Erst wenn wir uns gesehen und bewertet fühlen, geraten wir in Stress.“",
+   "optionen": [
+    "Es stresst uns, andere zu beobachten und zu beurteilen.",
+    "Wir sind entspannter, wenn wir uns nicht kritisch beobachtet fühlen."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. „Solche unangenehmen Momente beruhen im Kern auf nützlichen sozialen Mechanismen.“",
+   "optionen": [
+    "Solche Peinlichkeiten haben im Grunde mit wertvollen sozialen Zusammenhängen zu tun.",
+    "Solche unschönen Augenblicke sind nutzbringend, weil sie soziale Regeln entstehen lassen."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. „Peinlichkeit erinnert uns daran, wie sehr wir soziale Wesen sind.“",
+   "optionen": [
+    "Wenn wir peinlich berührt sind, merken wir, wie wichtig die anderen für uns sind.",
+    "Man sollte sich sozial verhalten, denn sonst gerät man in peinliche Situationen."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. „Peinlichkeit ist nicht eine Tatsache in der Welt, sondern etwas, was man fühlt.“",
+   "optionen": [
+    "Peinlichkeit ist ein Gefühl, das man in bestimmten Situationen hat.",
+    "Ob etwas peinlich ist, ist eine Frage unserer subjektiven Bewertung."
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

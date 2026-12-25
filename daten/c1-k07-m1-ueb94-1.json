@@ -1,0 +1,76 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 94, Aufgabe 1",
+ "titel": "Was bedeutet das Gleiche? A oder B?",
+ "hinweis": "Was bedeutet das Gleiche? A = „Das ist super!“, B = „Ich finde das schlecht!“ Wähle A oder B.",
+ "liste": [
+  "A: Das ist super!",
+  "B: Ich finde das schlecht!"
+ ],
+ "marken": [
+  "A",
+  "B"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Das ist ziemlich mies!",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Ich finde das eins a!",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Das ist einwandfrei.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Das ist unterdurchschnittlich.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Ich finde das tadellos!",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Das ist wirklich bescheiden!",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "7. Es ist makellos!",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "8. Das ist phänomenal.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "9. Meiner Meinung nach ist das eher mäßig.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "10. Ich würde das als ungenügend beurteilen.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "11. Das ist wirklich vollkommen!",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "12. Das Material ist echt minderwertig.",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

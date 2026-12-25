@@ -1,0 +1,84 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 100, Aufgabe 1",
+ "titel": "Was passt nicht in die Reihe?",
+ "hinweis": "Was passt nicht in die Reihe? Wähle den Ausdruck, der nicht passt.",
+ "fragen": [
+  {
+   "frage": "Reihe 1: Was passt nicht?",
+   "optionen": [
+    "der Effekt",
+    "die Entscheidung",
+    "die Wirkung",
+    "das Resultat"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 2: Was passt nicht?",
+   "optionen": [
+    "das Schnäppchen",
+    "das Sonderangebot",
+    "das Produkt",
+    "der preiswerte Kauf"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 3: Was passt nicht?",
+   "optionen": [
+    "sich etw. vornehmen",
+    "sich etw. gönnen",
+    "sich etw. leisten",
+    "sich etw. erlauben"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 4: Was passt nicht?",
+   "optionen": [
+    "die Motivation",
+    "der Antrieb",
+    "der Anreiz",
+    "die Überzeugung"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 5: Was passt nicht?",
+   "optionen": [
+    "anstreben",
+    "erzwingen",
+    "zum Ziel haben",
+    "erreichen wollen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 6: Was passt nicht?",
+   "optionen": [
+    "die Nivellierung",
+    "die Angleichung",
+    "die Verbindung",
+    "die Egalisierung"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 7: Was passt nicht?",
+   "optionen": [
+    "ausgleichen",
+    "entgegnen",
+    "sich aufheben",
+    "kompensieren"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

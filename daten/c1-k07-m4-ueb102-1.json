@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 102, Aufgabe 1",
+ "titel": "Welches Verb passt?",
+ "hinweis": "Welches Verb passt zu den Ausdrücken? Ordne zu.",
+ "liste": [
+  "erreichen",
+  "festhalten",
+  "bleiben",
+  "verknüpfen",
+  "erbringen",
+  "verfallen"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "Gefühle mit etwas …",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "in Verbindung …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "ein Ziel …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "in Tagträume …",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "eine Leistung …",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Ergebnisse …",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

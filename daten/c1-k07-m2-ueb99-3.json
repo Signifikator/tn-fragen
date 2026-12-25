@@ -1,0 +1,98 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 99, Aufgabe 3",
+ "titel": "Fremdscham – Welche Aussagen stimmen?",
+ "hinweis": "Lies den Text „Fremdscham“ (Übungsbuch S. 99). Welche der Aussagen 1–8 stimmen? Ordne vier richtige Aussagen den Kategorien zu: Ursache der Fremdscham in der Psyche oder Folge für das Verhalten. Alle anderen stimmen nicht.",
+ "liste": [
+  "Ursache der Fremdscham in der Psyche",
+  "Folge für das Verhalten",
+  "stimmt nicht"
+ ],
+ "marken": [
+  "U",
+  "F",
+  "✗"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Unser Gehirn verwechselt Fremdscham und eigene Scham.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text, Z. 6–8:",
+     "text": "„Unser Gehirn ^simuliert^ das, was anderen passiert, so als ob wir es selbst erleben würden.“ – Es verwechselt nichts, es simuliert."
+    }
+   ]
+  },
+  {
+   "frage": "2. Sehr sensible Menschen schämen sich vor allem bei Fremden mit.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text, Z. 12–17:",
+     "text": "„… dass sich Menschen für ^nahestehende oder ihnen sympathische Menschen stärker^ mitschämen als für Fremde, die ihnen gleichgültig sind.“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Fremdscham entsteht auch durch unser Gefühl für soziale Regeln.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text, Z. 23–25:",
+     "text": "„… sie ist auch fest mit unserem ^Bewusstsein für gemeinschaftliche Normen und Normbrüche^ verbunden.“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Sich fremdzuschämen ist ein stützendes Element des Ich-Bewusstseins.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text, Z. 36–40:",
+     "text": "„… Fremdscham [kann] auch willkommen sein, denn sie hat eine ^psychologische Funktion für unser Selbstbild^. Wer über Fremde in blamablen Lagen lacht, kann sich selbst ‚richtig‘ fühlen.“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Bei nahestehenden Personen sieht man Peinlichkeiten nicht so deutlich.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text, Z. 12–17:",
+     "text": "„… dass sich Menschen für ^nahestehende^ oder ihnen sympathische Menschen ^stärker mitschämen^ als für Fremde …“"
+    }
+   ]
+  },
+  {
+   "frage": "6. Kinder messen ihre Eltern an ihren jugendlichen Verhaltensnormen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text, Z. 28–32:",
+     "text": "„So kann es dazu kommen, dass Kinder und Jugendliche ihre eigenen Eltern peinlich finden, wenn deren Verhalten und Stil ^nicht den Vorstellungen der jugendlichen Altersgruppe^ entspricht.“"
+    }
+   ]
+  },
+  {
+   "frage": "7. Das Gefühl der Fremdscham ruft auch körperliche Reaktionen hervor.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text, Z. 10–13:",
+     "text": "„Das kann so weit gehen, dass unser Gehirn ähnlich alarmiert reagiert wie beim ^Beobachten von körperlichen Schmerzen^.“ – Von körperlichen Reaktionen auf Fremdscham ist nicht die Rede."
+    }
+   ]
+  },
+  {
+   "frage": "8. Zuschauende von peinlichen Internet- und TV-Beiträgen suchen das Gefühl von Überlegenheit.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text, Z. 38–44:",
+     "text": "„Wer über Fremde in blamablen Lagen lacht, kann sich selbst ‚richtig‘ fühlen. Dieser simple Zusammenhang erklärt, ^warum so viele Menschen Reality-Shows und YouTube-Beiträge schauen^, in denen beschämende Situationen im Mittelpunkt stehen.“"
+    }
+   ]
+  }
+ ]
+}

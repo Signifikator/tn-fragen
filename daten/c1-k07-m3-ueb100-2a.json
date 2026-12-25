@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 100, Aufgabe 2a",
+ "titel": "Wörter mit makro- und mikro- – Was bedeutet das?",
+ "hinweis": "Wörter mit den Präfixen makro- (= groß) und mikro- (= klein): Ordne die Begriffe ihrer Bedeutung zu.",
+ "liste": [
+  "winzig klein, kaum mit bloßem Auge zu erkennen",
+  "das Weltall, das ganze Universum",
+  "die gesamtwirtschaftlichen Zusammenhänge betreffend",
+  "Garn oder Stoff aus feinsten synthetischen Bestandteilen",
+  "die übergeordneten, größeren Strukturen bei einer Analyse",
+  "millionster Teil eines Gramms"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "das Mikrogramm",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "makroökonomisch",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "die Mikrofaser",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "mikroskopisch",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "der Makrokosmos",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "die Makroebene",
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}

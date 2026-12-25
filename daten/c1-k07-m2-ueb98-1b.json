@@ -1,0 +1,46 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 98, Aufgabe 1b",
+ "titel": "Was bedeuten die Wörter?",
+ "hinweis": "Was bedeuten die Wörter? Verbinde Wort und Bedeutung.",
+ "liste": [
+  "selbstbewusstes, sicheres Verhalten oder Auftreten",
+  "unkluges, gedankenloses Handeln oder Sprechen",
+  "sehr unangenehmes Gefühl von Peinlichkeit oder Versagen",
+  "ungeeignetes, hilfloses Verhalten",
+  "impulsives und schnelles Entscheiden"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "fragen": [
+  {
+   "frage": "die Scham",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "die Spontaneität",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "die Ungeschicktheit",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "die Unüberlegtheit",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "die Souveränität",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

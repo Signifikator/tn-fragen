@@ -1,0 +1,62 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 96, Aufgabe 2a",
+ "titel": "Schadstoffe im Hausstaub – Welches Wort passt?",
+ "hinweis": "Lies den Text „Schadstoffe im Hausstaub“ (Übungsbuch S. 96) und entscheide, welches Wort passt.",
+ "fragen": [
+  {
+   "frage": "(1) Bodenbeläge, Möbel oder auch Elektrogeräte und natürlich Farben und Lacke können … Chemikalien wie z. B. Lösungsmittel abgeben.",
+   "optionen": [
+    "ungesunde",
+    "unwichtige",
+    "beschädigte",
+    "berührte"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "(2) Die … dieser Schadstoffe hängt auch von den Temperaturen ab. Wenn es heiß ist, treten mehr Substanzen aus als bei kühlen Temperaturen.",
+   "optionen": [
+    "Befreiung",
+    "Freiheit",
+    "Belastung",
+    "Freisetzung"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "(3) Umso wichtiger ist es also, … zu lüften.",
+   "optionen": [
+    "zeitgleich",
+    "zeitnah",
+    "regelmäßig",
+    "pünktlich"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "(4) Wenn Sie keinen unangenehmen Geruch … und keine gesundheitlichen Probleme haben, können Sie zunächst aufatmen.",
+   "optionen": [
+    "annehmen",
+    "wahrnehmen",
+    "verstehen",
+    "einnehmen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "(5) Falls Sie im Keller noch Reste von verwendeten Farben und Lacken haben, lohnt sich ein … auf die Inhaltsstoffe, um eventuellen Schadstoffen auf die Spur zu kommen.",
+   "optionen": [
+    "Augenblick",
+    "Anblick",
+    "Ausblick",
+    "Blick"
+   ],
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}
