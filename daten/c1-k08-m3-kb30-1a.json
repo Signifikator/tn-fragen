@@ -1,0 +1,60 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 30 (114), Aufgabe 1a",
+ "titel": "Alles gleich, trotzdem anders – Welche Begriffe passen zusammen?",
+ "hinweis": "Welche Begriffe passen zusammen? Bilde Paare. Das Beispiel (Schrottauto – Bastlerfahrzeug) ist im Buch schon gelöst und hier nicht dabei.",
+ "liste": [
+  "herausfordernd",
+  "Mitbewerber",
+  "wegschmeißen",
+  "Hitzewelle",
+  "alternativlos",
+  "Stagnation",
+  "stur"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "fragen": [
+  {
+   "frage": "schwierig",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Konkurrent",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "entsorgen",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Schönwetterperiode",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "unvermeidbar",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Nullwachstum",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "beratungsresistent",
+   "richtig": 6,
+   "belege": []
+  }
+ ]
+}

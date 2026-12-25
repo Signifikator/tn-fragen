@@ -1,0 +1,39 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 114, Aufgabe 1",
+ "titel": "Was Sprache kann – Welches Verb passt?",
+ "hinweis": "Ordne die Bedeutungen zu: Welches Verb passt in die Lücke? Beachte, dass das Verb im Satz in der richtigen Form stehen muss (z. B. „ausgegrenzt“ für ausgrenzen).",
+ "liste": [
+  "ausgrenzen",
+  "manipulieren",
+  "verharmlosen",
+  "verneinen"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "fragen": [
+  {
+   "frage": "Mich hat der Vortrag überzeugt. Ich werde die Seminare von Herrn Smit buchen. – Mir war das alles viel zu einseitig. Der wollte uns doch nur … .",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Unsere Bürgermeisterin hat auf keine kritische Frage zur Mülldeponie geantwortet. – Stimmt, sie sieht auch nichts Negatives und möchte alle Probleme … .",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "„Geht nicht! Kein Geld! Geht Sie nichts an!“ Wann sagt Herr Müller denn mal etwas Positives? – Keine Ahnung, der … im Moment einfach alles.",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Im Gegensatz zu meinem Kollegen darf ich nichts mehr mitentscheiden. Ich fühle mich von meinem Vorgesetzten total … . – Was? Das geht doch nicht!",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

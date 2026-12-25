@@ -1,0 +1,23 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 32 (116), Aufgabe 1b",
+ "titel": "Herkunft – Um welche Romanform handelt es sich?",
+ "hinweis": "Lies die Kurzbeschreibung des Romans „Herkunft“ von Saša Stanišić. Um welche Romanform handelt es sich?",
+ "fragen": [
+  {
+   "frage": "Um welche Romanform handelt es sich?",
+   "optionen": [
+    "historischer Roman",
+    "Liebesroman",
+    "autobiografischer Roman",
+    "Abenteuerroman"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Kurzbeschreibung:",
+     "text": "„In seinem Buch ‚Herkunft‘ erzählt der Autor Saša Stanišić, wie es war, als er im Alter von 14 Jahren mit seinen Eltern aus Bosnien vor dem Krieg fliehen musste und nach Heidelberg kam. Im Roman, in dem er ^viele persönliche Erlebnisse verarbeitet^, beschreibt er, wie er sich in Deutschland zurechtfand, was er alles als Heimat empfindet und wie er lernte, deutschsprachige Literatur und die Alpen zu lieben.“"
+    }
+   ]
+  }
+ ]
+}

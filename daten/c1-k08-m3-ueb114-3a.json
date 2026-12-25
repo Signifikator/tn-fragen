@@ -1,0 +1,43 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 114, Aufgabe 3a",
+ "titel": "Trennbar oder nicht? – Welches Verb ist richtig?",
+ "hinweis": "Unterstreiche das richtige Verb. Achte darauf, ob das Verb trennbar oder untrennbar ist.",
+ "fragen": [
+  {
+   "frage": "In unserem Projekt gibt es im Moment leider viele Schwierigkeiten. – Und haben Sie schon einen Vorschlag, um die Schwierigkeiten …?",
+   "optionen": [
+    "umzugehen",
+    "zu umgehen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Unsere Meetings dauern immer viel zu lange. – Stimmt, statt irrelevante Themen … , wird zu lange darüber gesprochen.",
+   "optionen": [
+    "überzugehen",
+    "zu übergehen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Wie lange habt ihr euer neues Produkt eigentlich geplant? – Kann ich nicht genau sagen. Die Planung hat so viele Phasen … .",
+   "optionen": [
+    "durchlaufen",
+    "durchgelaufen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Wird die neue Autobahn jetzt neben eurem Stadtteil gebaut? – Leider. Aber für einen guten Lärmschutz ist geplant, das Viertel mit einer hohen Wand … .",
+   "optionen": [
+    "zu umbauen",
+    "umzubauen"
+   ],
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

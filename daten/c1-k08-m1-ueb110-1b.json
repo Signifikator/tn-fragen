@@ -1,0 +1,55 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 110, Aufgabe 1b",
+ "titel": "Welche Umschreibung oder welches Synonym passt?",
+ "hinweis": "Welche Umschreibung oder welches Synonym passt? Ordne zu. Das erste Beispiel (die Stabilität – F) ist im Buch schon gelöst und hier nicht dabei.",
+ "liste": [
+  "die Abfolge von Schritten",
+  "hier: die Entwicklung",
+  "alleiniger Anspruch auf etw., hier: auf die Meinungsbildung",
+  "geheimer Plan, mit dem man jdm. / etw. schaden will",
+  "an etw. beteiligt sein, mitwirken können",
+  "etw. besteht auf Dauer",
+  "journalistische Meldungen in den Medien"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "fragen": [
+  {
+   "frage": "die Berichterstattung",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "die Teilhabe an",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "der Ablauf",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "das Monopol",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "die Entfaltung",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "die Verschwörung",
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}

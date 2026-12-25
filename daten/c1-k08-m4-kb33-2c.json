@@ -1,0 +1,63 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 33 (117), Aufgabe 2c",
+ "titel": "Herkunft – Welche Umschreibung passt am besten?",
+ "hinweis": "Lies noch einmal den Auszug aus dem Roman „Herkunft“ (Kursbuch S. 32). Welche Umschreibung passt am besten zu den Aussagen im Text?",
+ "fragen": [
+  {
+   "frage": "1. Die Aussprache guckt immer raus, ganz egal, wie du die Sätze zusammenlegst. (Zeile 14–15)",
+   "optionen": [
+    "An der Aussprache merkt jeder sofort, dass Deutsch für dich eine Fremdsprache ist.",
+    "Die Aussprache ist nicht so wichtig wie der korrekte Satzbau."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Romanauszug:",
+     "text": "Z. 12–15: „… die Fälle geraten durcheinander und die ^Aussprache guckt immer raus^, ganz egal, wie du die Sätze zusammenlegst.“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Ein Land, dessen Sprache man versteht, ist nicht zwingend mehr dein Land, es ist aber weniger relativ. (Zeile 29–32)",
+   "optionen": [
+    "Es ist besonders wichtig, die Landessprache(n) zu lernen, um Kontakte knüpfen zu können.",
+    "Nur durch Sprachkenntnisse findet man keine neue Heimat, aber man kommt besser zurecht."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Romanauszug:",
+     "text": "Z. 29–32: „Ein Land, dessen Sprache man versteht, ist ^nicht zwingend mehr dein Land^, es ist aber ^weniger relativ^.“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Du nimmst nicht mehr wahr, dass da Ziehen steht. Etwas können ist das Beste. (Zeile 33–35)",
+   "optionen": [
+    "Man ignoriert Schilder und Aufschriften, weil man sie sowieso nicht versteht.",
+    "Man hat viel gelernt und nutzt sein Wissen ganz selbstverständlich, ohne darauf zu achten."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Romanauszug:",
+     "text": "Z. 33–35: „Du stehst wieder vor der Tür. ^Du nimmst nicht mehr wahr^, dass da Ziehen steht. ^Etwas können ist das Beste.^“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Der Koffer aus Sprache ist mit mehr Gepäck leichter geworden. (Zeile 35–37)",
+   "optionen": [
+    "Je mehr Wörter und Regeln man kennt, desto einfacher wird es, sich zu verständigen.",
+    "Es ist schwer, mehrere Sprachen zu lernen."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Romanauszug:",
+     "text": "Z. 35–37: „Der Koffer aus Sprache ist ^mit mehr Gepäck leichter geworden^. Die vielen Vokabeln und Regeln und Fertigkeiten schicken dich auf eine neue Reise …“"
+    }
+   ]
+  }
+ ]
+}

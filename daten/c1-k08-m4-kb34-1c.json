@@ -1,0 +1,149 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 34 (118), Aufgabe 1c",
+ "titel": "Informationen korrigieren – In welchem Gespräch kommt das Redemittel vor?",
+ "hinweis": "Hör noch einmal die Gespräche 1 bis 3 (Track 3.15) und lies die Redemittel. In welchem Gespräch kommt das Redemittel vor? Manche Redemittel kommen in keinem der Gespräche vor. Das Beispiel („Entschuldigung, darf ich das kurz richtigstellen?“ – Gespräch 1) ist im Buch schon gelöst und hier nicht dabei.",
+ "liste": [
+  "Gespräch 1",
+  "Gespräch 2",
+  "Gespräch 3",
+  "kommt nicht vor"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "–"
+ ],
+ "fragen": [
+  {
+   "frage": "Kann es sein, dass …?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "Dieses Redemittel kommt in den drei Gesprächen nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Ich glaube, da haben Sie sich vertan. Es müsste … lauten / heißen.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "„Ich glaube, da haben Sie sich vertan. Es müsste bis zum 15. des folgenden Monats heißen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Meiner Meinung nach hat sich da ein Fehler eingeschlichen / versteckt.",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "Dieses Redemittel kommt in den drei Gesprächen nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Mir scheint, das ist nicht ganz korrekt.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "„… der erste Duden 1872 erschienen ist. Mir scheint, das ist nicht ganz korrekt. Das offizielle erste Erscheinungsjahr war doch 1880.“"
+    }
+   ]
+  },
+  {
+   "frage": "Müsste es hier nicht … heißen?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "Dieses Redemittel kommt in den drei Gesprächen nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Sollte es korrekterweise nicht … sein / heißen?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "Dieses Redemittel kommt in den drei Gesprächen nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Entschuldigung, mir ist da ein Fehler unterlaufen.",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "Dieses Redemittel kommt in den drei Gesprächen nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Da habe ich mich geirrt. Eigentlich ist …",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "„Ahaa … Stimmt. Da habe ich mich geirrt. Eigentlich ist ja 1872 die Vorlage für den Duden erschienen, aber 1880 der Duden.“"
+    }
+   ]
+  },
+  {
+   "frage": "Da habe ich wohl etwas verwechselt / durcheinandergebracht.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "„Oh, da habe ich wohl etwas durcheinandergebracht.“"
+    }
+   ]
+  },
+  {
+   "frage": "Sie haben recht, das muss ich korrigieren.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "„Oh, da habe ich wohl etwas durcheinandergebracht. Sie haben recht, dass muss ich korrigieren.“"
+    }
+   ]
+  },
+  {
+   "frage": "Korrekt ist natürlich …",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "„… dass muss ich korrigieren. Korrekt ist natürlich 74 Kinos.“"
+    }
+   ]
+  },
+  {
+   "frage": "Verzeihung, ich meine natürlich …",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "„Verzeihung, ich meine natürlich auch den 15. des Folgemonats, ich hatte mir das leider gerade nicht genau notiert.“"
+    }
+   ]
+  },
+  {
+   "frage": "Danke, das korrigiere ich gleich noch.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext (Track 3.15):",
+     "text": "„Stimmt. Da habe ich mich geirrt. … 1880 der Duden. Danke, das korrigiere ich dann gleich noch.“"
+    }
+   ]
+  }
+ ]
+}

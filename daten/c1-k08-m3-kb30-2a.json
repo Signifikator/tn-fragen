@@ -1,0 +1,76 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 30 (114), Aufgabe 2a",
+ "titel": "Sprache ist Macht – Über welche Aspekte sprechen die Expertinnen und der Experte?",
+ "hinweis": "Hör den Radiobeitrag zum Thema „Sprache ist Macht“ (Track 3.13). Wird der Aspekt im Beitrag genannt?",
+ "liste": [
+  "wird genannt",
+  "wird nicht genannt"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Werbung",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 3.13:",
+     "text": "Keine Belegstelle – im Beitrag nicht erwähnt."
+    }
+   ]
+  },
+  {
+   "frage": "Ausgrenzung",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 3.13:",
+     "text": "„… weil sie gesellschaftliche Gruppen stärken oder unterdrücken kann. … In der Auseinandersetzung sollte immer wieder im Fokus stehen, wen wir durch unsere Sprache aktiv fördern oder ausgrenzen.“ (Deniz Malek)"
+    }
+   ]
+  },
+  {
+   "frage": "Höflichkeit",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 3.13:",
+     "text": "Keine Belegstelle – im Beitrag nicht erwähnt."
+    }
+   ]
+  },
+  {
+   "frage": "Manipulation",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 3.13:",
+     "text": "„… weil sie manipulative Kraft besitzt, der wir uns oft nicht bewusst sind. Den ganzen Tag sind wir von Sprache umgeben und nehmen sie oft nur nebenbei wahr.“ (Dr. Luisa Sadee)"
+    }
+   ]
+  },
+  {
+   "frage": "Sprache und Gehirn",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 3.13:",
+     "text": "„Unser Gehirn ist ein sehr komplexes System und muss unzählige Informationen verarbeiten. Positive Aussagen werden dabei bevorzugt aufgenommen, negative Aussagen werden dagegen überhört oder überlesen.“ (Prof. Celia Song)"
+    }
+   ]
+  },
+  {
+   "frage": "Herkunft",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 3.13:",
+     "text": "Keine Belegstelle – im Beitrag nicht erwähnt."
+    }
+   ]
+  }
+ ]
+}
