@@ -1,0 +1,61 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 137, Aufgabe 3",
+ "titel": "Welches Wort passt?",
+ "hinweis": "Welches Wort passt? Wähle das passende Wort.",
+ "fragen": [
+  {
+   "frage": "Ich brauch jetzt etwas Süßes zum …",
+   "optionen": [
+    "Naschen",
+    "Verzehren"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Sorry, die letzte Schokolade habe ich gestern … .",
+   "optionen": [
+    "abgebissen",
+    "aufgegessen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Haben wir noch irgendwas zu …?",
+   "optionen": [
+    "knacken",
+    "knabbern"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Die Chips sind alle. Ich kann dir belegte Brote … .",
+   "optionen": [
+    "beschmieren",
+    "anbieten"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Nach der Zahn-OP dürfen Sie einen Tag lang nichts Festes …",
+   "optionen": [
+    "zu sich nehmen",
+    "aufnehmen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Aber darf ich denn wenigstens eine Suppe … ?",
+   "optionen": [
+    "kauen",
+    "schlürfen"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 144, Aufgabe 1",
+ "titel": "Stefanie Sargnagel – Welcher Kommentar passt?",
+ "hinweis": "Hör den Ausschnitt aus dem Programm „Leben als Arbeiterkind“ von Stefanie Sargnagel noch einmal (Track 1.23). Welcher Kommentar passt? Kreuze an.",
+ "fragen": [
+  {
+   "frage": "Welcher Kommentar passt?",
+   "optionen": [
+    "Aus dem Arbeitermilieu stammend parodiert die Künstlerin gekonnt ihr bildungsbürgerliches Umfeld in Jugendjahren. Dabei spielt sie mit Erwartungen und kehrt Rollenbilder um: Auf dem Schulhof sind Schokolade und Popkulturkenntnisse mehr wert als eine schicke Wohnung.",
+    "Wer Stefanie Sargnagel kennt, weiß, dass sie eine Meisterin darin ist, durch Andeutungen auf Ungerechtigkeiten und den Zustand der Gesellschaft hinzuweisen. In diesem Programm zeigt sie anhand ihrer Kindheitserinnerungen, warum ein neuer Diskurs über das Bildungssystem notwendig ist."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Passt (Kommentar A):",
+     "text": "„Und war natürlich dadurch sehr weltgewandt, ich war ^wahnsinnig gebildet^, ich wusste, was abgeht, Planeten, ich ^kannte mich mit Popkultur top aus^, … Einfach voll arme Kinder.“"
+    },
+    {
+     "stelle": "Passt nicht (Kommentar B):",
+     "text": "Im Hörtext nicht belegt: Stefanie Sargnagel erzählt von ihrer Kindheit (Fernsehen, Pausenbrote), ^fordert aber keinen neuen Diskurs über das Bildungssystem^."
+    }
+   ]
+  }
+ ]
+}

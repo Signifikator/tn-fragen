@@ -1,0 +1,88 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 64, Aufgabe 2a",
+ "titel": "Besenwirtschaft – Welcher Stichpunkt passt zu welchem Thema?",
+ "hinweis": "Lies die Stichpunkte und ordne sie den zwei Themen zu. Manche passen zu beiden.",
+ "liste": [
+  "A Gastronomie / Besenwirtschaft",
+  "B Weinbau und Weinherstellung",
+  "passt zu beiden"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "A+B"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "einkehren",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Öffnungszeiten",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Reben",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "das Gericht",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "die Konzession",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "eine gute Lage",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "der / die Winzer/in",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "pressen",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Sitzplätze",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "das Weingut",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "die Gaststube",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "der Hochbetrieb",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Trauben",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "das Holzfass",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

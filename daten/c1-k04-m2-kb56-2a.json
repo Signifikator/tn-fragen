@@ -1,0 +1,22 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 56, Aufgabe 2a",
+ "titel": "Kunst am Gebäude – Um welches Kunstwerk geht es?",
+ "hinweis": "Hör das Gespräch über Kunst an einem Gebäude (Track 2.05). Um welches Kunstwerk aus 1b geht es?",
+ "fragen": [
+  {
+   "frage": "Um welches Kunstwerk aus 1b geht es?",
+   "optionen": [
+    "Foto A (roter Ring an einem Gebäude)",
+    "Foto B (Innenhof mit Bäumen)",
+    "Foto C (weiße Figur zwischen Häusern)"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.05:",
+     "text": "„Das da ist zum Beispiel der ^‚Ring des Seyns‘ von einem Künstler aus Japan^. Der Ring hat einen Durchmesser von 10 Metern, der ist echt groß!“"
+    }
+   ]
+  }
+ ]
+}

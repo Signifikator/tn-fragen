@@ -1,0 +1,63 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 146, Aufgabe 2a",
+ "titel": "Das Wort „ganz“ – Wie wird es verwendet?",
+ "hinweis": "Das Wort *ganz* – Wie wird *ganz* in den Gesprächen verwendet? Hör und kreuze an. (Pro Gespräch gehören zwei Kreuze: eine Wirkung und eine Betonung.)",
+ "fragen": [
+  {
+   "frage": "Gespräch 1",
+   "optionen": [
+    "verstärkend",
+    "abschwächend",
+    "eher betont",
+    "eher unbetont"
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Gespräch 2",
+   "optionen": [
+    "verstärkend",
+    "abschwächend",
+    "eher betont",
+    "eher unbetont"
+   ],
+   "richtig": [
+    1,
+    3
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Gespräch 3",
+   "optionen": [
+    "verstärkend",
+    "abschwächend",
+    "eher betont",
+    "eher unbetont"
+   ],
+   "richtig": [
+    1,
+    3
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Gespräch 4",
+   "optionen": [
+    "verstärkend",
+    "abschwächend",
+    "eher betont",
+    "eher unbetont"
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "belege": []
+  }
+ ]
+}

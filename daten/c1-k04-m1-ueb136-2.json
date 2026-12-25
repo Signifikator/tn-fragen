@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 136, Aufgabe 2",
+ "titel": "Zustand eines Gegenstands – Welche Beschreibung passt?",
+ "hinweis": "Welche Beschreibung passt zu welchem Zustand eines Gegenstands? Ordne zu.",
+ "liste": [
+  "neu",
+  "neuwertig",
+  "guter Zustand / leichte Gebrauchsspuren",
+  "generalüberholt",
+  "als Ersatzteil / defekt",
+  "in originaler Verpackung"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6"
+ ],
+ "fragen": [
+  {
+   "frage": "A: gebraucht, voll funktionsfähiger Artikel (z. B. Handy), geprüft und gereinigt",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "B: benutzter Gegenstand mit geringfügigen, nicht störenden Beschädigungen (z. B. kleine Kratzer oder Schrammen)",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "C: nicht voll funktionsfähiger Artikel, benötigt Reparatur oder Teile fehlen",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "D: benutzter Gegenstand, sieht aus wie neu",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "E: geöffneter Artikel in ursprünglicher Schachtel / Packung",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "F: ungebrauchter Gegenstand (z. B. ungelesenes Buch), makelloser Zustand",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

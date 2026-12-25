@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 54, Aufgabe 2a",
+ "titel": "Interview über Geschmack – Welche zwei Fragen werden nicht angesprochen?",
+ "hinweis": "Hör das Interview (Track 2.02). Welche zwei Fragen werden nicht angesprochen? Kreuze die zwei Fragen an.",
+ "fragen": [
+  {
+   "frage": "Welche zwei Fragen werden im Interview nicht angesprochen?",
+   "optionen": [
+    "Welche Geschmackssinne haben wir?",
+    "Welche Funktion haben die einzelnen Geschmackssinne?",
+    "Warum schmecken Menschen das gleiche Essen unterschiedlich?",
+    "Was essen alle Menschen gerne?",
+    "Wie verändert sich unser Geschmack im Laufe des Lebens?",
+    "Wie beurteilen wir Musik?",
+    "Wie hängen Geschmack und Umfeld zusammen?"
+   ],
+   "richtig": [
+    1,
+    3
+   ],
+   "belege": [
+    {
+     "stelle": "Nicht angesprochen (Frage 2):",
+     "text": "Im Interview nicht erwähnt: die ^Funktion^ der Geschmackssinne."
+    },
+    {
+     "stelle": "Nicht angesprochen (Frage 4):",
+     "text": "Im Interview nicht erwähnt: ^Speisen, die alle gerne essen^."
+    },
+    {
+     "stelle": "Angesprochen (Frage 1):",
+     "text": "„Lange hatte man nur von ^vier Geschmackssinnen^ gesprochen, nämlich süß wie Zucker, sauer wie Zitrone, salzig, na ja, wie Salzstangen und bitter …“"
+    },
+    {
+     "stelle": "Angesprochen (Frage 3):",
+     "text": "„Rund 30 Prozent der Menschen weltweit ^schmecken bestimmte Bitterstoffe nicht^. Wir unterscheiden uns also schon in der Wahrnehmung der Grundgeschmäcker.“"
+    },
+    {
+     "stelle": "Angesprochen (Frage 5):",
+     "text": "„Im Laufe unseres Lebens machen wir dann immer mehr Erfahrungen mit verschiedenen Geschmacksrichtungen und wir ^ändern auch unsere Vorlieben^.“"
+    },
+    {
+     "stelle": "Angesprochen (Frage 6):",
+     "text": "„Wenn wir Musik hören, dann nehmen wir sie erst mal ^kognitiv wahr^ und wenn wir damit Emotionen verbinden, … dann prägt das schon unser Urteil.“"
+    },
+    {
+     "stelle": "Angesprochen (Frage 7):",
+     "text": "„Ja, genau. Das zeigt sich am deutlichsten beim ^Thema Mode^, aber auch alle anderen Geschmacksfragen hängen damit zusammen, …“"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 142, Aufgabe 3",
+ "titel": "Wie ist es in der Glosse gemeint?",
+ "hinweis": "Lies die Textstellen im Kursbuch (Aufgabe 2a) und wähle die passende Variante. (Jede Zeile des Buches ist hier in einzelne Auswahlfragen aufgeteilt.)",
+ "fragen": [
+  {
+   "frage": "Zeile 19: Die Zahlen haben mich … .",
+   "optionen": [
+    "überrascht",
+    "überzeugt"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 28–31: Für … war es selbstverständlich / unverständlich, …",
+   "optionen": [
+    "meine Großmutter",
+    "meinen Großvater"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 28–31: … war es …",
+   "optionen": [
+    "selbstverständlich",
+    "unverständlich"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 28–31: … dass es mittags … gab.",
+   "optionen": [
+    "nur Beilagen",
+    "immer Kartoffeln"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 34–39: Weil die Bauern die Kartoffel nicht … , …",
+   "optionen": [
+    "kannten",
+    "mochten"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 34–39: … haben sie sie nicht … ",
+   "optionen": [
+    "gegessen",
+    "angebaut"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 34–39: … , … der König es befahl.",
+   "optionen": [
+    "obwohl",
+    "weil"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 41–48: Der König … die Kartoffel sehr wertvoll wäre.",
+   "optionen": [
+    "sagte, dass",
+    "tat so, als ob"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 41–48: Er positionierte … neben den Feldern.",
+   "optionen": [
+    "Soldaten",
+    "Bauern"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 41–48: Das führte dazu, dass die Bauern die Kartoffelpflanzen … .",
+   "optionen": [
+    "bewachten",
+    "stahlen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 59–64: In … habe ich … , dass man mit der Kartoffel noch viel mehr machen kann (Teil 1: Wo?).",
+   "optionen": [
+    "den sozialen Medien",
+    "einer Sendung"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 59–64: … habe ich … (Teil 2).",
+   "optionen": [
+    "erzählt",
+    "gelernt"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Zeilen 59–64: … dass man mit der Kartoffel … mehr machen kann, als typisch deutsche Gerichte zuzubereiten.",
+   "optionen": [
+    "noch viel",
+    "nur wenig"
+   ],
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

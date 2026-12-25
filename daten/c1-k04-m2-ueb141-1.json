@@ -1,0 +1,95 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 141, Aufgabe 1",
+ "titel": "Kunst am Bau – Welche Lösung passt in die Lücke?",
+ "hinweis": "Du liest in der Zeitung einen Artikel über ein Künstlerpaar (Text: „16 Tonnen schwere Botschaft“, Übungsbuch S. 141). Wähle für jede Lücke die richtige Lösung. (Lücke 0 „heraus“ ist als Beispiel vorgegeben.)",
+ "fragen": [
+  {
+   "frage": "Lücke (1)",
+   "optionen": [
+    "liegende",
+    "nahe",
+    "nahende",
+    "naheliegende"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Lücke (2)",
+   "optionen": [
+    "bewerben",
+    "halten",
+    "warnen",
+    "werben"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Lücke (3)",
+   "optionen": [
+    "befördert",
+    "erfordert",
+    "fördert",
+    "fordert"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Lücke (4)",
+   "optionen": [
+    "abgelaufen",
+    "gefallen",
+    "verlaufen",
+    "zerfallen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Lücke (5)",
+   "optionen": [
+    "Dahin",
+    "Deswegen",
+    "Dort",
+    "Soweit"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Lücke (6)",
+   "optionen": [
+    "abfällig",
+    "anfällig",
+    "auffällig",
+    "ausfällig"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Lücke (7)",
+   "optionen": [
+    "zu arbeiten",
+    "zu bearbeiten",
+    "zu erarbeiten",
+    "auszuarbeiten"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Lücke (8)",
+   "optionen": [
+    "auf dem Herzen",
+    "in der Seele",
+    "im Einklang",
+    "im Verständnis"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

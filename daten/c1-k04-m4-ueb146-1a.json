@@ -1,0 +1,76 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 146, Aufgabe 1a",
+ "titel": "Meinungsäußerungen mit Partikeln abstufen",
+ "hinweis": "Welche Partikeln verstärken das folgende Adjektiv (↗), welche schwächen es ab (↘)? Hör die Sätze und wähle ↗ oder ↘. (Nr. 1 „außergewöhnlich“ ist als Beispiel vorgegeben: ↗.)",
+ "liste": [
+  "↗ verstärkend",
+  "↘ abschwächend"
+ ],
+ "marken": [
+  "↗",
+  "↘"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "völlig",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "ziemlich",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "extrem",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "etwas",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "einigermaßen",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "total",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "absolut",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "halbwegs",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "recht",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "komplett",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "unglaublich",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "relativ",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

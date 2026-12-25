@@ -1,0 +1,88 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 54, Aufgabe 2c",
+ "titel": "Interview über Geschmack – Welche Aussagen sind richtig?",
+ "hinweis": "Lies die Aussagen und nutze deine Notizen aus 2b. Welche Aussagen sind richtig, welche falsch?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Laut Professor Osanna ist unser Geschmackssinn beim Thema Essen gut erforscht.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Wie Professor Osanna erklärt, haben wir sechs anerkannte Geschmackssinne.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Es gibt ^fünf^ anerkannte Geschmackssinne (süß, sauer, salzig, bitter und umami)."
+    },
+    {
+     "stelle": "Track 2.02:",
+     "text": "„Aber wir können noch mindestens einen weiteren Geschmack differenzieren: ^umami^. … Dieser fünfte Geschmackssinn ist inzwischen in der Wissenschaft voll anerkannt.“"
+    }
+   ]
+  },
+  {
+   "frage": "Forscher aus Dijon meinen, es gebe auch einen Geschmackssinn für *fettig*.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Gemäß Professor Osanna können 30 % der Bevölkerung nicht alle Bitterstoffe wahrnehmen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.02:",
+     "text": "„Rund ^30 Prozent der Menschen weltweit schmecken bestimmte Bitterstoffe nicht^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Forscherinnen und Forscher betonen, allen erfolgreichen Musikstücken sei gemeinsam, dass die Melodie anfangs überraschend, dann aber vorhersehbar sei.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Gute Musik hat eine ^Mischung aus Erwartbarem und Überraschung^: Man denkt, man weiß, wie die Melodie geht, dann kommt eine Überraschung, z. B. ein Bruch im Tempo."
+    },
+    {
+     "stelle": "Track 2.02:",
+     "text": "„… dass alle erfolgreichen Hits eines gemeinsam hätten: eine gute ^Mischung aus Erwartbarkeit und Überraschung^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Dem Professor zufolge hat das persönliche Umfeld keinen Einfluss auf den Geschmack.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Das persönliche ^Umfeld, die Kultur und die Sozialisation^ beeinflussen den Geschmack."
+    },
+    {
+     "stelle": "Track 2.02:",
+     "text": "„Genau diese Gewichtung hängt auch von unserer ^Kultur und unserer Sozialisation^ ab.“"
+    }
+   ]
+  },
+  {
+   "frage": "Inzwischen sind sämtliche Faktoren, die unsere Entscheidungen in Geschmacksfragen beeinflussen, sehr genau erforscht, so der Professor.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Viele Faktoren – z. B. die individuelle Gewichtung der Kriterien, das Alter, die Situation oder die Stimmung – sind ^noch nicht erforscht^."
+    }
+   ]
+  }
+ ]
+}

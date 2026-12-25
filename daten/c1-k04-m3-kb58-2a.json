@@ -1,0 +1,39 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 58, Aufgabe 2a",
+ "titel": "Glosse „Wie Kartoffel sind wir?“ – Welcher Absatz gehört zu welchem Foto?",
+ "hinweis": "Lies die Glosse und ordne die vier Absätze den Fotos zu. (Der Text der Glosse steht im Kursbuch S. 58.)",
+ "liste": [
+  "Foto A (Kartoffeln im Boden)",
+  "Foto B (Kartoffelsalat)",
+  "Foto C (Paar mit Kartoffelgericht)",
+  "Foto D (Kartoffelkuchen)"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "fragen": [
+  {
+   "frage": "Absatz 1",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Absatz 2",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Absatz 3",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Absatz 4",
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}

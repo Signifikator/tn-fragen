@@ -1,0 +1,108 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 62, Aufgabe 1c",
+ "titel": "Ablehnen – Welche Redemittel hört man in welchem Gespräch?",
+ "hinweis": "Hör noch einmal (Track 2.07). Welche Redemittel im Kasten hörst du in welchem Gespräch? Wähle A oder B. Ein Redemittel kommt nicht vor.",
+ "liste": [
+  "Gespräch A",
+  "Gespräch B",
+  "kommt nicht vor"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Das hört sich vielleicht komisch an, aber …",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.07:",
+     "text": "„Ja, also, das hört sich vielleicht komisch an. Aber die Filiale wäre ja in Gießen …“"
+    }
+   ]
+  },
+  {
+   "frage": "Also, ehrlich gesagt …",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.07:",
+     "text": "„Also ehrlich gesagt, hmmm, mir ist das eigentlich nicht so recht.“"
+    }
+   ]
+  },
+  {
+   "frage": "Könnte ich da kurz einhaken?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.07:",
+     "text": "„Hm, könnte ich da kurz einhaken?“"
+    }
+   ]
+  },
+  {
+   "frage": "Das ist mir eigentlich nicht so recht …",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.07:",
+     "text": "„Also ehrlich gesagt, hmmm, mir ist das eigentlich nicht so recht.“"
+    }
+   ]
+  },
+  {
+   "frage": "… kommt für mich erst mal nicht infrage …",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.07:",
+     "text": "„Aber die Filiale wäre ja in Gießen und ein Umzug ^kommt für mich erst mal nicht infrage^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Das passt mir im Moment nicht so gut …",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 2.07:",
+     "text": "Im Hörtext weder in Gespräch A noch in Gespräch B belegt."
+    }
+   ]
+  },
+  {
+   "frage": "Aus familiären / gesundheitlichen Gründen …",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.07:",
+     "text": "„^Aus familiären Gründen^ kann ich das Angebot leider wirklich nicht annehmen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Vielleicht kennen Sie / kennst du das ja, wenn …",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.07:",
+     "text": "„^Vielleicht kennst du das ja, wenn^ da ständig Nachrichten kommen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Ich hoffe, Sie können / du kannst das nachvollziehen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.07:",
+     "text": "„Aber ich hoffe, Sie können das nachvollziehen.“"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 144, Aufgabe 2",
+ "titel": "Interview mit Stefanie Sargnagel – richtig oder falsch?",
+ "hinweis": "Lies die Aussagen zum Interview im Kursbuch (Aufgabe 2b). Sind sie richtig oder falsch? Kreuze an.",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Häufig sind Tabus ein Mittel, um ungleiche Verhältnisse beizubehalten.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Die Autorin weiß, wie man sich in dem Milieu, in dem sie sich bewegt, angemessen ausdrückt.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Ein wachsendes Publikum hat die Inhalte der Arbeit der Autorin verändert.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Wegen ihrer großen Reichweite verzichtet die Autorin in der Öffentlichkeit auf politische Äußerungen.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Die Autorin rechnet damit, dass sie auch mal falsch verstanden wird.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

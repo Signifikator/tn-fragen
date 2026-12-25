@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 145, Aufgabe 4d",
+ "titel": "Was passt zusammen?",
+ "hinweis": "Was passt zusammen? Ordne zu.",
+ "liste": [
+  "ist wirklich unglaublich komisch.",
+  "finde ich das nicht lustig.",
+  "der zu platt und einfach ist.",
+  "wenn jemand Ironie klug einsetzen kann.",
+  "sind eine große Kunst.",
+  "könnte ich mich kaputtlachen."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "Besonders gut gefällt mir, …",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Bei guten Parodien …",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "Der trockene Humor der Künstlerin …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Die Wortspiele des Comedians …",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Wenn es nur um Provokation und Tabubruch geht, …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Ich mag Humor nicht, …",
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

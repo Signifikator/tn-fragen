@@ -1,0 +1,90 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 145, Aufgabe 4c",
+ "titel": "Umfrage zum Thema Humor – Was passt zu wem?",
+ "hinweis": "Hör die Umfrage (Track 1.24). Was passt zu wem? Wähle Person 1, 2 oder 3. Eine Aussage bleibt übrig.",
+ "liste": [
+  "Person 1",
+  "Person 2",
+  "Person 3",
+  "kommt nicht vor"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "… findet, dass es lustig sein kann, wenn Situationen peinlich sind.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 1.24:",
+     "text": "„Da sind die Situationen so peinlich, dass man eigentlich ^weggucken will^.“"
+    }
+   ]
+  },
+  {
+   "frage": "… findet die Realität schon sarkastisch genug.",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 1.24:",
+     "text": "Im Hörtext von keiner der drei Personen gesagt."
+    }
+   ]
+  },
+  {
+   "frage": "… findet, man kann über Humor auch wichtige Inhalte vermitteln.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.24:",
+     "text": "„Aber oft geht es dabei ja auch um mehr als die Menschen, es geht um Missstände und da ist ^Satire eine gute Form, ein größeres Publikum zu erreichen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "… kennt sich mit lustigen Filmen und Serien aus.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 1.24:",
+     "text": "„Ich mag ^Sitcoms oder Komödien^, … In Deutschland gibt es zum Beispiel Anke Engelke oder Bastian Pastewka.“"
+    }
+   ]
+  },
+  {
+   "frage": "… sieht sich viele lustige Inhalte auf Social Media an.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.24:",
+     "text": "„Ich liebe ^Memes oder Videos in sozialen Netzwerken^. Da scrolle ich ständig durch …“"
+    }
+   ]
+  },
+  {
+   "frage": "… mag es nicht, wenn man Witze über Schwächere macht.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.24:",
+     "text": "„Es ist halt einfach, bei Witzen ^nach unten auf vermeintlich Schwächere zu zielen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "… mag Imitationen von bekannten Personen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.24:",
+     "text": "„Genauso gern mag ich es, wenn jemand gut andere Menschen nachmachen kann, also ^Parodien auf prominente Leute^ …“"
+    }
+   ]
+  }
+ ]
+}

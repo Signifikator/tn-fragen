@@ -1,0 +1,27 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 137, Aufgabe 5",
+ "titel": "Quiz – Teste dein Wissen",
+ "hinweis": "Quiz „Teste dein Wissen“: Hier sind die Fragen 2 und 3 mit Auswahlantworten (Frage 1 mit den Abbildungen und Frage 4 zum Silbenrätsel stehen nur im Buch).",
+ "fragen": [
+  {
+   "frage": "Was ist eine Skulptur?",
+   "optionen": [
+    "Das Werk eines Malers oder einer Zeichnerin.",
+    "Eine Plastik aus künstlichen Materialien (PVC, Silikon o. Ä.).",
+    "Ein dreidimensionales Werk eines Bildhauers / einer Bildhauerin."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Was ist der öffentliche Raum?",
+   "optionen": [
+    "Ein Raum in einem Gebäude, der für alle frei zugänglich ist.",
+    "Straßen, Plätze und Gebäude, die allgemein zugänglich sind.",
+    "Eine Toilette, die man gegen Bezahlung nutzen kann."
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 60, Aufgabe 2a",
+ "titel": "Was bedeuten die Begriffe?",
+ "hinweis": "Was bedeuten die Begriffe? Ordne zu.",
+ "liste": [
+  "etwas, das seinen Sinn (nur) in sich selbst hat",
+  "das soziale Umfeld",
+  "jemanden verletzen oder provozieren",
+  "die Idee davon, wie etwas sein soll",
+  "sich ordinär verhalten",
+  "aus einer gebildeten Gesellschaftsschicht stammend",
+  "Thema, über das man nicht spricht"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g"
+ ],
+ "fragen": [
+  {
+   "frage": "das Tabu",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "das Milieu",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "die Normvorstellung",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "der Selbstzweck",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "bildungsbürgerlich",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "jemanden vor den Kopf stoßen",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "den Proll raushängen lassen",
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}

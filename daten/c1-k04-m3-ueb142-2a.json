@@ -1,0 +1,67 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 142, Aufgabe 2a",
+ "titel": "Was bedeuten die Wörter und Ausdrücke?",
+ "hinweis": "Was bedeuten die Wörter und Ausdrücke? Ordne zu.",
+ "liste": [
+  "der Teil eines Gerichts, der satt machen soll, z. B. Kartoffeln, Reis, Nudeln",
+  "das Gesamtwerk, das eine Person, meist ein Künstler / eine Künstlerin, geschaffen hat",
+  "etwas offiziell vorschreiben",
+  "ein Raum, der zum Wohnen und Essen genutzt wird (veralteter Ausdruck)",
+  "hier: kleine, in Essig eingelegte Gurke",
+  "Obst und Gemüse anpflanzen",
+  "etwas heimlich nehmen = klauen, stehlen",
+  "essbarer, unterirdischer Teil von Wurzelgemüse, z. B. der Kartoffelpflanze"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H"
+ ],
+ "fragen": [
+  {
+   "frage": "die gute Stube",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "verordnen",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "mopsen",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "die Knolle",
+   "richtig": 7,
+   "belege": []
+  },
+  {
+   "frage": "die Sättigungsbeilage",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "anbauen",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "das Œuvre",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "das Gürkchen",
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 64, Aufgabe 3a",
+ "titel": "Besenwirtschaft – Was wird mit den Adjektiven beschrieben?",
+ "hinweis": "Sieh Szene 3. Was wird mit den Adjektiven im Film beschrieben? Verbinde.",
+ "liste": [
+  "angebotene Speisen",
+  "Ambiente in der Besenwirtschaft",
+  "schwäbische Köstlichkeiten",
+  "Arbeit in der Küche",
+  "Stimmung in der Küche",
+  "Kartoffeln"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f"
+ ],
+ "fragen": [
+  {
+   "frage": "hektisch",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "heiter",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "gemütlich",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "einfach",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "regional",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "hausgemacht",
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}
