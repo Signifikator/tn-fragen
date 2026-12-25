@@ -1,0 +1,106 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 34, Aufgabe 1a",
+ "titel": "Ein Schreiben der Hausverwaltung – Zu welchem Gespräch passt das Redemittel?",
+ "hinweis": "Ein Bewohner eines Studierendenwohnheims hat ein Schreiben der Hausverwaltung erhalten und versteht einige Punkte nicht. Zu welcher Situation passt das Redemittel besser? A = informelles Gespräch mit Freunden, B = formelles Gespräch, z. B. mit der Hausverwaltung. (Kontrolle: Track 1.18)",
+ "liste": [
+  "A – informelles Gespräch mit Freunden",
+  "B – formelles Gespräch (Hausverwaltung)"
+ ],
+ "marken": [
+  "A",
+  "B"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Das ist völlig unverständlich formuliert, ich hab überhaupt nichts kapiert.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.18:",
+     "text": "„… Das ist völlig unverständlich formuliert, ich hab überhaupt nichts kapiert.“ (Gespräch unter Freunden)"
+    }
+   ]
+  },
+  {
+   "frage": "Mir ist da leider vieles unklar geblieben.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.18:",
+     "text": "„Ja, mir ist da leider vieles unklar geblieben. Sind denn die Maßnahmen jetzt für alle verpflichtend …?“ (Gespräch mit der Hausverwaltung)"
+    }
+   ]
+  },
+  {
+   "frage": "Ich muss ehrlich gesagt gestehen, dass ich das nicht ganz verstanden habe.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.18:",
+     "text": "„Ja, also ich habe da ein Schreiben erhalten und ich muss ehrlich gesagt gestehen, dass ich das nicht ganz verstanden habe.“ (Gespräch mit der Hausverwaltung)"
+    }
+   ]
+  },
+  {
+   "frage": "Ich blick das (auch) überhaupt nicht.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.18:",
+     "text": "„Aha, klingt ja gut. Aber ich blick das auch überhaupt nicht. Wer kümmert sich denn jetzt um die Lampen?“ (Gespräch unter Freunden)"
+    }
+   ]
+  },
+  {
+   "frage": "Es tut mir leid, aber ich kann da gar nicht folgen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.18:",
+     "text": "„Hier steht etwas von LED-Leuchten im Treppenhaus … Es tut mir leid, aber ich kann da gar nicht folgen, wer jetzt was machen muss.“ (Gespräch mit der Hausverwaltung)"
+    }
+   ]
+  },
+  {
+   "frage": "Ich check das einfach nicht.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.18:",
+     "text": "„Sag mal, hast du das Schreiben von der Hausverwaltung verstanden? Ich check das einfach nicht. Was sollen wir denn jetzt machen?“ (Gespräch unter Freunden)"
+    }
+   ]
+  },
+  {
+   "frage": "Ich hab gar keinen Plan, was ich jetzt tun soll.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.18:",
+     "text": "„Genau, ich hab gar keinen Plan, was ich jetzt tun soll. Beziehungsweise, müssen wir überhaupt irgendwas tun …?“ (Gespräch unter Freunden)"
+    }
+   ]
+  },
+  {
+   "frage": "Bedauerlicherweise bin ich mit dem Thema überhaupt nicht vertraut.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.18:",
+     "text": "„… Bedauerlicherweise bin ich mit dem Thema überhaupt nicht vertraut, aber ich kann Sie gerne verbinden …“ (Gespräch mit der Hausverwaltung)"
+    }
+   ]
+  },
+  {
+   "frage": "Da bin ich jetzt leider auch überfragt.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.18:",
+     "text": "„Tja, da bin ich jetzt leider auch überfragt. Das steht da ja so in einem Satz. …“ (Gespräch mit der Hausverwaltung)"
+    }
+   ]
+  }
+ ]
+}

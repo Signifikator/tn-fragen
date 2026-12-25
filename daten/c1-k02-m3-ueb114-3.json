@@ -1,0 +1,43 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 114, Aufgabe 3",
+ "titel": "Nominalstil – Welche verbale Formulierung gibt die Aussage korrekt wieder?",
+ "hinweis": "Lies die Aussagen im Nominalstil. Welche verbale Formulierung (a oder b) gibt die Aussage korrekt wieder? Kreuze an.",
+ "fragen": [
+  {
+   "frage": "Das Engagement für umweltfreundliches Verhalten ist groß in der Bevölkerung.",
+   "optionen": [
+    "Viele engagieren sich dafür, dass umweltfreundliches Verhalten von mehr Menschen akzeptiert wird.",
+    "Viele Menschen engagieren sich dafür, dass man sich umweltfreundlich verhält."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Wichtige Prozesse werden durch den Einfluss der Konsument*innen beschleunigt.",
+   "optionen": [
+    "Die Konsument*innen beeinflussen wichtige Prozesse.",
+    "Wichtige Prozesse werden schneller, weil die Konsument*innen sie beeinflussen."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Meiner Meinung nach ist auch die Vermeidung von Plastikmüll Aufgabe der Industrie.",
+   "optionen": [
+    "Ich denke, dass die Industrie auch die Aufgabe hat, Plastikmüll zu vermeiden.",
+    "Ich meine, dass wir alle und die Industrie Plastikmüll vermeiden sollen."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Der Ersatz von Plastikverpackungen durch andere Materialien ist eine Option.",
+   "optionen": [
+    "Man kann Verpackungen aus Plastik und aus anderen Materialien ersetzen.",
+    "Man kann Verpackungen statt aus Plastik aus anderem Material fertigen."
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

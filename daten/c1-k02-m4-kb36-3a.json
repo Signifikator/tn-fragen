@@ -1,0 +1,61 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 36, Aufgabe 3a",
+ "titel": "Energie aus Abfall – Arbeitsschritte in der richtigen Reihenfolge",
+ "hinweis": "Sieh Szene 3 und nummeriere die Arbeitsschritte in der richtigen Reihenfolge.",
+ "liste": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Weitertransport durch Bagger",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Abbau des Biomülls in einem Fermenter (Behälter, in dem Bakterien den Müll zersetzen)",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Verbrennung des Gases im Blockheizkraftwerk",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "Sieben des Mülls und Aussortieren großer Teile (Plastik und Metalle)",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Stromgewinnung durch Generator",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "Anlieferung des Biomülls",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Entstehung von Biogas (Methan)",
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}

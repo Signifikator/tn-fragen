@@ -1,0 +1,119 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 26, Aufgabe 2c",
+ "titel": "Erdwärme (Geothermie) – Wie lauten die Aussagen?",
+ "hinweis": "Hör den Ausschnitt noch einmal (Track 1.10). Wie lauten die Aussagen? Ordne die Satzteile A bis I zu.",
+ "liste": [
+  "das Interesse an alternativen Energieformen.",
+  "in die Häuser geleitet und nach Bedarf weiter erwärmt.",
+  "ein Anstieg der Temperaturen im Boden messen.",
+  "die Energiekosten für die Wärmepumpen.",
+  "Wärmepumpen möglich.",
+  "die Temperaturen deutlich höher.",
+  "nicht überall möglich und verursachen hohe Kosten.",
+  "Neubauten in Kombination mit Solaranlagen.",
+  "nach außen geführt."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I"
+ ],
+ "fragen": [
+  {
+   "frage": "Mit dem Anstieg der Preise wächst …",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Die Energiepreise steigen, alles wird teurer. Auch deswegen ^interessieren sich immer mehr Menschen für alternative oder erneuerbare Energien^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Bereits in geringen Tiefen lässt sich …",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Das Überraschende ist, dass man aber gar nicht so tief in die Erde bohren muss, um diesen ^Temperaturunterschied^ zu nutzen. Bereits in wenigen Metern Tiefe kann Wärme gewonnen werden …“"
+    }
+   ]
+  },
+  {
+   "frage": "Warme Luft wird durch Wärmepumpen …",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Wärmepumpen … funktionieren nach dem gleichen Prinzip, nur umgekehrt: Sie ^lassen die warme Luft hinein, heizen sie bei Bedarf weiter auf^ und führen die kalte Luft ab.“"
+    }
+   ]
+  },
+  {
+   "frage": "Die kalte Luft wird …",
+   "richtig": 8,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Sie lassen die warme Luft hinein, heizen sie bei Bedarf weiter auf und ^führen die kalte Luft ab^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Geothermie ist sinnvoll in …",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Diese Form der Energiegewinnung ist besonders geeignet für ^gut isolierte Neubauten^, bei denen sie von Anfang an eingeplant ist und wo man zusätzlich beispielsweise ^Solarenergie^ nutzt …“"
+    }
+   ]
+  },
+  {
+   "frage": "Der Strom aus Sonnenenergie reduziert dabei …",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„… und wo man zusätzlich beispielsweise Solarenergie nutzt…, ^um damit die Wärmepumpe zu betreiben^.“"
+    }
+   ]
+  },
+  {
+   "frage": "In über 400 Metern Tiefe sind …",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Je tiefer man in die Erde bohrt, ^desto wärmer werden die Erdschichten^ nämlich. Man kann sagen, dass die Temperatur jeweils um ungefähr 3 °C steigt pro 100 Meter, die man tiefer kommt.“"
+    }
+   ]
+  },
+  {
+   "frage": "In diesen Tiefen ist eine Nutzung der Erdwärme ohne …",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Ab einer Tiefe von 400 Metern ist die Temperatur dann so hoch, dass man sie direkt nutzen kann, also ^keine zusätzlichen Energiekosten für eine Wärmepumpe anfallen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "So tiefe Bohrungen sind jedoch …",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Allerdings sind solche tiefen Bohrungen ^sehr teuer und müssen genehmigt werden^. … je nachdem, wie der Boden beschaffen ist, ^ist es gar nicht immer möglich^, so weit ins Erdreich vorzudringen.“"
+    }
+   ]
+  }
+ ]
+}

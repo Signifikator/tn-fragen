@@ -1,0 +1,67 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 32, Aufgabe 1",
+ "titel": "Weltraumforschung – Was tut der Experte in der Textstelle?",
+ "hinweis": "Lies den Text und ordne die Textstellen (1–4) den Aussagen zu. Die Zahlen beziehen sich immer auf den nachfolgenden Satz. Für jede Textstelle gibt es genau eine richtige Lösung. Der Experte …",
+ "liste": [
+  "empfiehlt etwas",
+  "begrüßt etwas",
+  "bittet um etwas",
+  "bedauert etwas",
+  "erinnert an etwas",
+  "vermutet etwas",
+  "warnt vor etwas",
+  "zweifelt an etwas"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H"
+ ],
+ "fragen": [
+  {
+   "frage": "Textstelle [1]: „Das klingt zunächst plausibel, aber es ist doch schade, dass das Thema oftmals eher kurzsichtig betrachtet wird.“",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Das klingt zunächst plausibel, aber ^es ist doch schade^, dass das Thema oftmals eher kurzsichtig betrachtet wird.“"
+    }
+   ]
+  },
+  {
+   "frage": "Textstelle [2]: „Ich kann mir vorstellen, dass niemand auf diese technischen Errungenschaften verzichten möchte …“",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„^Ich kann mir vorstellen^, dass niemand auf diese technischen Errungenschaften verzichten möchte – ebenso wenig wie auf kratzfeste Brillengläser oder unsichtbare Zahnspangen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Textstelle [3]: „Aber natürlich sollte die Forschung nicht nur in die Ferne sehen. …“",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Aber natürlich ^sollte^ die Forschung nicht nur in die Ferne sehen. Sie muss sich ebenso ums Hier und Jetzt kümmern: um die Bevölkerung, die Gesundheit, die Umwelt und die Natur.“"
+    }
+   ]
+  },
+  {
+   "frage": "Textstelle [4]: „Wenn wir nur auf die Zukunft setzen, dann geht unser Planet zugrunde.“",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Wenn wir nur auf die Zukunft setzen, ^dann geht unser Planet zugrunde^.“"
+    }
+   ]
+  }
+ ]
+}

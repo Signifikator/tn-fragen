@@ -1,0 +1,83 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 30, Aufgabe 2a",
+ "titel": "Plastikalternative traceless – Welcher Stichpunkt passt zu welchem Absatz?",
+ "hinweis": "Lies den Artikel. Wo passen die Stichpunkte A bis F? Ordne zu. (Die Überschrift für den ganzen Artikel gehört nicht zum Quiz.)",
+ "liste": [
+  "Deutliche Reduktion der Emissionen",
+  "Ähnlichkeit mit klassischem Kunststoff",
+  "Interesse vieler Unternehmen an traceless",
+  "Investition in den Ausbau der Produktion",
+  "Entwicklung einer Plastikalternative",
+  "Ziel – Ersatz von Plastik"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "Absatz 1: „Die junge Firma traceless, gegründet von Dr. Anne Lamp und Johanna Baare, hat als Alternative zu Kunststoff …“",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Artikel:",
+     "text": "„… hat als Alternative zu Kunststoff ein ^nachhaltiges Produkt entwickelt^, das vollständig biologisch abbaubar ist und der Umwelt nicht schadet.“"
+    }
+   ]
+  },
+  {
+   "frage": "Absatz 2: „Und wie wird das Material produziert? Bei traceless filtert man aus den Abfällen der Agrarindustrie Polymere heraus …“",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Artikel:",
+     "text": "„… Daher ^interessieren sich schon viele Unternehmen^ der Verpackungsindustrie für traceless.“"
+    }
+   ]
+  },
+  {
+   "frage": "Absatz 3: „Dieses Granulat ähnelt in seinen Möglichkeiten klassischem Kunststoff ohne dessen Nachteile …“",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Artikel:",
+     "text": "„Dieses Granulat ^ähnelt in seinen Möglichkeiten klassischem Kunststoff^ ohne dessen Nachteile …“"
+    }
+   ]
+  },
+  {
+   "frage": "Absatz 4: „Das innovative Material bietet noch weitere Vorteile, denn bei der Produktion entsteht weniger CO₂ …“",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Artikel:",
+     "text": "„Das innovative Material bietet noch weitere Vorteile, denn bei der Produktion ^entsteht weniger CO₂^. …“"
+    }
+   ]
+  },
+  {
+   "frage": "Absatz 5: „Aktuell sind die Kosten für die Produktion von traceless-Materialien hoch. …“",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Artikel:",
+     "text": "„… Das ^klare Ziel der Firma ist es, Plastik langfristig zu ersetzen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Absatz 6: „Damit dieses Ziel umgesetzt werden kann, hat das Start-up schon zahlreiche Förderungen erhalten …“",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Artikel:",
+     "text": "„… und diese umgehend ^in den Ausbau der Produktion investiert^.“"
+    }
+   ]
+  }
+ ]
+}

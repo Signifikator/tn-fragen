@@ -1,0 +1,51 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 109, Aufgabe 3",
+ "titel": "Welche Kombination ist nicht möglich?",
+ "hinweis": "Welche Kombination ist nicht möglich? Wähle die Kombination, die es nicht gibt.",
+ "fragen": [
+  {
+   "frage": "Welche Kombination ist nicht möglich: umwelt- …",
+   "optionen": [
+    "umweltfreundlich",
+    "umweltfeindlich",
+    "umweltgefährlich",
+    "umweltschädlich"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Welche Kombination ist nicht möglich: energie- …",
+   "optionen": [
+    "energiesparend",
+    "energieschädlich",
+    "energiegeladen",
+    "energieeffizient"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Welche Kombination ist nicht möglich: natur- …",
+   "optionen": [
+    "naturnah",
+    "naturrein",
+    "naturweise",
+    "naturbelassen"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Welche Kombination ist nicht möglich: klima- …",
+   "optionen": [
+    "klimaarm",
+    "klimaneutral",
+    "klimaschonend",
+    "klimapolitisch"
+   ],
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

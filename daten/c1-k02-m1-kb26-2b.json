@@ -1,0 +1,96 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 26, Aufgabe 2b",
+ "titel": "Erdwärme (Geothermie) – In welcher Reihenfolge werden die Punkte angesprochen?",
+ "hinweis": "Sieh dir die Folien an und hör einen Ausschnitt des Vortrags (Track 1.10). In welcher Reihenfolge werden die Punkte auf den Folien angesprochen? Nummeriere.",
+ "liste": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "in geringen Tiefen → Unterstützung der Leistung durch Wärmepumpen",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Das Überraschende ist, dass man aber gar nicht so tief in die Erde bohren muss, … ^Bereits in wenigen Metern Tiefe kann Wärme gewonnen werden, allerdings muss diese dann mit einer Wärmepumpe verstärkt werden^.“"
+    }
+   ]
+  },
+  {
+   "frage": "ab 400 m (tiefe Geothermie) → direkte Nutzung ohne Wärmepumpen",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Ab einer Tiefe von 400 Metern ist die Temperatur dann so hoch, dass man sie direkt nutzen kann, also ^keine zusätzlichen Energiekosten für eine Wärmepumpe anfallen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Nutzung der Wärme im Boden → Beheizung von Wasser und Räumen",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Unsere Erde ist warm und ^diese Wärme können wir nutzen, um Räume zu beheizen oder Wasser zu erwärmen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Vorteil: Unabhängigkeit von Wetter und Tageszeit",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "Der große Vorteil der Geothermie ist, dass die Leistung – im Gegensatz zur Wind- oder Sonnenenergie – immer konstant ist und ^unabhängig vom Wetter oder von der Tageszeit^."
+    }
+   ]
+  },
+  {
+   "frage": "Vorteil: effizienter Einsatz von Erdwärme v. a. bei Neubauten",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Diese Form der Energiegewinnung ist ^besonders geeignet für gut isolierte Neubauten^, bei denen sie von Anfang an eingeplant ist …“"
+    }
+   ]
+  },
+  {
+   "frage": "Nachteil: bei tiefen Bohrungen strenge Auflagen und hohe Kosten",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "„Allerdings sind solche tiefen Bohrungen ^sehr teuer und müssen genehmigt werden^. Die ^Auflagen^ dafür sind sehr streng.“"
+    }
+   ]
+  },
+  {
+   "frage": "Nachteil: bei geringer Tiefe Stromverbrauch durch Wärmepumpen",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 1.10:",
+     "text": "Der Nachteil: ^Wärmepumpen benötigen zusätzlich Energie^ – ebenso wie unser Kühlschrank, der hängt ja auch an der Steckdose."
+    }
+   ]
+  }
+ ]
+}
