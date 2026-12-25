@@ -1,0 +1,96 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 140 (138), Aufgabe 1a",
+ "titel": "Unabhängig und frei? – Angestellt oder selbstständig?",
+ "hinweis": "Im Buch trägst du die Begriffe in zwei Wortigel ein. Hier ordnest du jeden Begriff zu: Passt er eher zu „angestellt“ oder zu „selbstständig“?",
+ "liste": [
+  "angestellt",
+  "selbstständig"
+ ],
+ "marken": [
+  "a",
+  "s"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "der / die Vorgesetzte",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "geregelte Arbeitszeiten",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "die gesetzliche Rentenversicherung",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "der Urlaubsanspruch",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "der Kollege / die Kollegin",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "das Gehalt",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "die Überstunden",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "der Gewinn",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "flexible Arbeitszeiten",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "der / die Auftraggeber/in",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "die Entscheidungsfreiheit",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "der Verlust",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "das unternehmerische Risiko",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "das Honorar",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "die private Vorsorge",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "die Akquise",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

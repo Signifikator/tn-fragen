@@ -1,0 +1,61 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 143 (141), Aufgabe 3b",
+ "titel": "Welche Redemittel äußern Bedenken, welche sehen einen Nutzen?",
+ "hinweis": "Die Sätze aus 3a sind hier vollständig. Im Buch notierst du die Nummern in einer Übersicht. Hier ordnest du jeden Satz zu: „Bedenken äußern / Risiken sehen“ oder „einen Nutzen / Vorteile sehen“.",
+ "liste": [
+  "Bedenken äußern / Risiken sehen",
+  "einen Nutzen / Vorteile sehen"
+ ],
+ "marken": [
+  "B",
+  "N"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Ein großer Vorteil von KI ist aus meiner Sicht die Geschwindigkeit.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Ja, aber ich finde es problematisch, dass wir die Informationen nicht überprüfen können.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Außerdem möchte ich auf das Risiko hinweisen, dass wir verlernen, Informationen zu recherchieren.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Ein zentrales Argument für den Einsatz von KI ist, dass sie keine Fehler macht.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Das überzeugt mich nicht, denn natürlich macht eine KI auch Fehler.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Außerdem habe ich bei diesem Punkt Bedenken, weil es unmöglich ist, alle Fehler zu finden.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "7. Aber ich halte es schon für sehr nützlich, dass ich mithilfe von KI z. B. schnell Antworten über einen ChatBot bekomme.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "8. Ja, das ist praktisch, aber ich sehe darin auch die Gefahr, dass wir bald nur noch mit Maschinen sprechen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "9. Ich finde aber an dem Vorschlag gut, dass man nicht mehr so lange in Warteschleifen hängt.",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

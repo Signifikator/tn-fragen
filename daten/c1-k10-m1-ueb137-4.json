@@ -1,0 +1,76 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 137 (135), Aufgabe 4",
+ "titel": "Was hat eine ähnliche Bedeutung, was bedeutet das Gegenteil?",
+ "hinweis": "Passt der Ausdruck zur Aussage davor? = bedeutet: ähnliche Bedeutung, ≠ bedeutet: das Gegenteil.",
+ "liste": [
+  "=  ähnliche Bedeutung",
+  "≠  Gegenteil"
+ ],
+ "marken": [
+  "=",
+  "≠"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "etwas ist eine Herausforderung: das ist ein Spaziergang",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "etwas ist eine Herausforderung: das ist kein Zuckerschlecken",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "etwas ist eine Herausforderung: das ist kraftraubend",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "etwas ist eine Herausforderung: das macht man mit links",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "etwas wurde sehr gut gemacht: da ist noch Entwicklungspotenzial",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "etwas wurde sehr gut gemacht: das ist eine beachtliche Leistung",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "etwas wurde sehr gut gemacht: das ist noch ausbaufähig",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "etwas wurde sehr gut gemacht: das war eine Meisterleistung",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "etwas schaffen: erreichen",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "etwas schaffen: scheitern",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "etwas schaffen: aufgeben",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "etwas schaffen: bewältigen",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

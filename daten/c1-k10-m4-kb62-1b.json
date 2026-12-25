@@ -1,0 +1,40 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 62 (146), Aufgabe 1b",
+ "titel": "Mit welchen Mitteln bringt die Moderatorin die Gruppe weiter?",
+ "hinweis": "Du hörst die Fortsetzung der Diskussion (Track 4.09). Mit welchen Mitteln bringt die Moderatorin die Gruppe dazu, sich weiter mit dem Thema zu beschäftigen? Wähle alle richtigen Antworten.",
+ "fragen": [
+  {
+   "frage": "Welche Mittel setzt die Moderatorin ein?",
+   "optionen": [
+    "neue Sichtweise",
+    "Humor",
+    "Konzentration auf Positives",
+    "Ermahnung",
+    "Lob"
+   ],
+   "richtig": [
+    0,
+    2,
+    4
+   ],
+   "belege": [
+    {
+     "stelle": "neue Sichtweise – kommt vor:",
+     "text": "„Wir sollten die Vorschläge einmal ^aus einer anderen Perspektive betrachten^.“"
+    },
+    {
+     "stelle": "Konzentration auf Positives – kommt vor:",
+     "text": "„Bisher haben wir eher Nachteile bei den Alternativen genannt. ^Sprechen wir doch einmal über die positiven Aspekte.^“"
+    },
+    {
+     "stelle": "Lob – kommt vor:",
+     "text": "„Ja! ^Gute Zusammenarbeit!^ … Gute Idee! ^Danke für Ihren konstruktiven Vorschlag.^“"
+    },
+    {
+     "stelle": "Humor / Ermahnung:",
+     "text": "Humor kommt nicht vor. Ermahnung kommt nicht vor."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 56 (140), Aufgabe 1b",
+ "titel": "Selbstständig auf dem Arbeitsmarkt – Welcher Begriff passt zu welchem Abschnitt?",
+ "hinweis": "Im Buch fasst du die Abschnitte A bis F des Artikels mit je einem Begriff zusammen. Hier siehst du zu jedem Abschnitt eine kurze Zusammenfassung (aus dem Übungsbuch, S. 140, Aufgabe 2). Welcher Begriff passt?",
+ "liste": [
+  "Arbeitszeiten",
+  "berufliche Fähigkeiten",
+  "Freiheiten",
+  "Unabhängigkeit",
+  "finanzielle Aspekte",
+  "Risikopotenzial"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "Abschnitt A: Viele Selbstständige schätzen es, unabhängig arbeiten zu können. Sie möchten ihre eigenen Entscheidungen treffen, statt nur Vorgaben von anderen umsetzen zu müssen.",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt B: Wer selbstständig arbeitet, hat viele Freiheiten, die eigene Arbeit zu gestalten. Außerdem haben Selbstständige auch insgesamt mehr Freiheiten als Angestellte.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt C: Die Einnahmen von Selbstständigen sind je nach Branche und Wirtschaftssituation unterschiedlich. Bei einer guten Auftragslage können Selbstständige mehr verdienen als Angestellte.",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt D: Das fachliche Wissen allein reicht nicht aus, um als Selbstständige/r erfolgreich zu sein.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt E: Selbstständige bestimmen oft selbst, wann und wie lange sie arbeiten, was aber auch bedeuten kann, dass sie manchmal sehr viel Arbeitszeit investieren und dann nur wenig Freizeit haben.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt F: Viele Firmen beauftragen gern Selbstständige, weil sie in manchen Bereichen weniger Kosten erzeugen als Angestellte.",
+   "richtig": 5,
+   "belege": []
+  }
+ ]
+}

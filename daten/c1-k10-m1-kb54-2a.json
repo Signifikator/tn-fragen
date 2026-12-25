@@ -1,0 +1,96 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 54 (138), Aufgabe 2a",
+ "titel": "Resilienz – Was wird im Vortrag gesagt?",
+ "hinweis": "Du hörst den ersten Teil eines Vortrags von Professor Schumann zum Thema Resilienz (Track 4.01). Richtig oder falsch?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Nach der Beobachtung verschiedener Entwicklungen bei kranken Kindern vermuteten Wissenschaftler/innen erstmals Unterschiede in der Resilienz.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.01:",
+     "text": "„Die Beobachtungen begannen damit, dass Wissenschaftlerinnen und Wissenschaftlern ^bei Kindern, die schwer erkrankt waren, auffiel, dass sich einige ganz normal entwickelten. Und andere eben nicht.^ … Was machte aber den Unterschied aus? ^Es musste etwas geben, was einige Kinder positiv beeinflusste^, sie also resilient machte.“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Vor der Durchführung der ersten Studien mit Erwachsenen in den 1970er-Jahren konzentrierten sich die Untersuchungen in der Regel auf Kinder.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.01:",
+     "text": "„Der Ursprung liegt in den 1970er-Jahren. … ^Ab den 1990er-Jahren kann man dann einen Wechsel in der Forschung hin zu den Erwachsenen beobachten.^“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Wenn man Resilienz messen will, untersucht man bis heute psychisch kranke Personen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.01:",
+     "text": "„Um Resilienz zu messen, stellen wir zwei Fragen: Erstens: ^Wie hat sich die psychische Gesundheit über längere Zeit entwickelt?^ Und zweitens: ^Welchen Belastungen hat die Person bereits gegenübergestanden?^“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Bis zum Start von Untersuchungen, welche Hirnregionen an der Resilienz konkret beteiligt sind, ist es noch ein langer Weg.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.01:",
+     "text": "„Bis man mit Untersuchungen genau nachweisen kann, welche speziellen Hirnregionen Resilienz ganz konkret entsteht, ^braucht es noch Zeit und zahlreiche Studien^. … Erhielten Versuchspersonen eine Belohnung und wurden dann einer Stresssituation ausgesetzt, ^zeigten sie in Studien deutlich geringere Stressreaktionen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Bei der Bewältigung von Stresssituationen halfen den Probanden und Probandinnen Belohnungen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.01:",
+     "text": "„Besonders der Bereich im Gehirn, der Belohnungen wahrnimmt, scheint Resilienz zu fördern. ^Erhielten Versuchspersonen eine Belohnung^ und wurden dann einer Stresssituation ausgesetzt, ^zeigten sie in Studien deutlich geringere Stressreaktionen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "6. Während der Erinnerung an etwas Positives empfinden wir keinen Stress.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.01:",
+     "text": "„In Untersuchungen reagierten Probandinnen und Probanden nämlich ^weniger auf Stress, wenn sie sich an etwas Schönes erinnerten^.“"
+    }
+   ]
+  },
+  {
+   "frage": "7. Größe und Vernetzung des Hippocampus’ geben Hinweise auf die Resilienz eines Menschen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.01:",
+     "text": "„Zudem wurde nachgewiesen, dass ^der Hippocampus^, also die Gehirnregion, die bei der Erinnerung aktiv ist, ^bei resilienten Erwachsenen größer ist und die Vernetzungen in andere Regionen stärker sind^.“"
+    }
+   ]
+  },
+  {
+   "frage": "8. Seit Beginn der Studien ist umstritten, ob Umwelt, Genetik und Biografie die Resilienz beeinflussen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.01:",
+     "text": "„^Sicher scheint jedoch zu sein^, dass sich bei der Resilienz genetische Voraussetzungen, unsere Umwelt und das, was eine Person erlebt und erfahren hat, ^gegenseitig beeinflussen^.“"
+    }
+   ]
+  }
+ ]
+}

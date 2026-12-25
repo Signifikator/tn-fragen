@@ -1,0 +1,77 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 141 (139), Aufgabe 3a",
+ "titel": "Selbstständig oder angestellt? – Wer sagt was?",
+ "hinweis": "Ein Radiosender hat Berufstätige um ihre Meinung gebeten. Du hörst drei Beiträge (Track 2.21). Wer sagt was?",
+ "liste": [
+  "Axel Sommer, Rechtsanwalt",
+  "Sören Behrends, Friseurmeister",
+  "Marlena Foss, Landwirtin"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3"
+ ],
+ "fragen": [
+  {
+   "frage": "A Selbstständige tragen die Verantwortung für ihren Betrieb.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.21:",
+     "text": "„Eine eigene Kanzlei hat mich nie gereizt. ^Ich müsste mich um mein Team kümmern, Kundinnen und Kunden gewinnen und täglich viele Entscheidungen treffen.^ Das wäre eher eine Belastung für mich.“"
+    }
+   ]
+  },
+  {
+   "frage": "B In anderen Ländern finden Selbstständige ähnliche berufliche Bedingungen vor.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 2.21:",
+     "text": "„Ich denke, dass es ^länderübergreifend bei meinen Kolleginnen und Kollegen ähnliche Vor- und Nachteile gibt^.“"
+    }
+   ]
+  },
+  {
+   "frage": "C In der Selbstständigkeit kann man die eigenen Vorstellungen umsetzen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.21:",
+     "text": "„Das lässt sich ganz leicht damit begründen, dass ich ^viele eigene Ideen hatte^, … Ich bin schnell begeistert und ^motiviert, Neues umzusetzen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "D Wer angestellt ist, kann besser planen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.21:",
+     "text": "„Ich möchte wissen, dass ich ^ein regelmäßiges Gehalt bekomme^. … Da kann ich ^meine Zukunft gut und abgesichert gestalten^.“"
+    }
+   ]
+  },
+  {
+   "frage": "E Selbstständige müssen auch wirtschaftliche Krisen meistern.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.21:",
+     "text": "„Wenn unsere Kundinnen und Kunden gerade finanziell schlechter gestellt sind, merken wir das sofort. Dafür brauche ich dann ^Rücklagen, um schlechte Zeiten überbrücken zu können^.“"
+    }
+   ]
+  },
+  {
+   "frage": "F In manchen Berufen gibt es nicht die Option, angestellt zu werden.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 2.21:",
+     "text": "„^Ich kann nur selbstständig arbeiten, denn mein Bauernhof ist mein eigenes Unternehmen^ mit Biogemüse und Geflügel.“"
+    }
+   ]
+  }
+ ]
+}

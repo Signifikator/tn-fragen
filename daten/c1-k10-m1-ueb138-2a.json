@@ -1,0 +1,62 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 138 (136), Aufgabe 2a",
+ "titel": "Welches Wort hat eine andere Bedeutung?",
+ "hinweis": "Drei der vier Wörter haben eine ähnliche Bedeutung. Wähle das Wort, das du markieren würdest.",
+ "fragen": [
+  {
+   "frage": "1. … durchführen",
+   "optionen": [
+    "einen Test",
+    "eine Untersuchung",
+    "ein Vorhaben",
+    "eine Studie"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "2. … überprüfen",
+   "optionen": [
+    "eine Annahme",
+    "eine Vermutung",
+    "eine Hypothese",
+    "ein Ergebnis"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "3. eine Emotion …",
+   "optionen": [
+    "zeigen",
+    "beobachten",
+    "wahrnehmen",
+    "bemerken"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. eine Krise …",
+   "optionen": [
+    "ignorieren",
+    "leugnen",
+    "verdrängen",
+    "bewältigen"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "5. Risikofaktoren …",
+   "optionen": [
+    "minimieren",
+    "regulieren",
+    "korrigieren",
+    "erkennen"
+   ],
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}

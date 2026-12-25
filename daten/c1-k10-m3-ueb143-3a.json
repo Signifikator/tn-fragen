@@ -1,0 +1,74 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 143 (141), Aufgabe 3a",
+ "titel": "Über Nutzen und Risiken diskutieren – Welche Fortsetzung passt?",
+ "hinweis": "Welche Fortsetzung passt zum Satzanfang? Ordne zu.",
+ "liste": [
+  "das Risiko hinweisen, dass wir verlernen, Informationen zu recherchieren.",
+  "denn natürlich macht eine KI auch Fehler.",
+  "Bedenken, weil es unmöglich ist, alle Fehler zu finden.",
+  "Gefahr, dass wir bald nur noch mit Maschinen sprechen.",
+  "aus meiner Sicht die Geschwindigkeit.",
+  "man nicht mehr so lange in Warteschleifen hängt.",
+  "für den Einsatz von KI ist, dass sie keine Fehler macht.",
+  "nützlich, dass ich mithilfe von KI z. B. schnell Antworten über einen ChatBot bekomme.",
+  "wir die Informationen nicht überprüfen können."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Ein großer Vorteil von KI ist …",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "2. Ja, aber ich finde es problematisch, dass …",
+   "richtig": 8,
+   "belege": []
+  },
+  {
+   "frage": "3. Außerdem möchte ich auf …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Ein zentrales Argument …",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "5. Das überzeugt mich nicht, …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. Außerdem habe ich bei diesem Punkt …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "7. Aber ich halte es schon für sehr …",
+   "richtig": 7,
+   "belege": []
+  },
+  {
+   "frage": "8. Ja, das ist praktisch, aber ich sehe darin auch die …",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "9. Ich finde aber an dem Vorschlag gut, dass …",
+   "richtig": 5,
+   "belege": []
+  }
+ ]
+}

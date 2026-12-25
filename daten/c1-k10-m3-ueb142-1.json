@@ -1,0 +1,72 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 142 (140), Aufgabe 1",
+ "titel": "So kann man es auch sagen – Welche beiden Sätze drücken das Gleiche aus?",
+ "hinweis": "Lies die Sätze 1 bis 5 aus dem Kursbuch (Aufgabe 1b). Welche beiden Sätze aus a bis c drücken das Gleiche aus? Wähle genau zwei.",
+ "fragen": [
+  {
+   "frage": "1. Wir gehen beim Lernen von einem Gesamteindruck aus und übertragen diesen dann auf etwas Ähnliches.",
+   "optionen": [
+    "Beim Lernen bilden wir Analogien, wenn wir etwas Vergleichbares sehen oder hören.",
+    "Beim Lernen versuchen wir den Gesamteindruck von einer Sache an andere Dinge anzupassen.",
+    "Beim Lernen vergleichen wir Ähnliches mit einem Gesamteindruck und ziehen daraus Schlüsse."
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "belege": []
+  },
+  {
+   "frage": "2. Die Hinweise häufen sich, dass KI-Programme fehlerhafter werden.",
+   "optionen": [
+    "Es wird immer öfter kritisiert, dass KI-Programme fehlerhafter werden.",
+    "Die Anzeichen dafür, dass KI-Programme fehlerhafter werden, nehmen zu.",
+    "Es gibt immer mehr Anhaltspunkte dafür, dass KI-Programme fehlerhafter werden."
+   ],
+   "richtig": [
+    1,
+    2
+   ],
+   "belege": []
+  },
+  {
+   "frage": "3. Man muss einen genaueren Blick darauf werfen, woher eine KI „weiß“, welches Wort als Nächstes passt.",
+   "optionen": [
+    "Man muss genau betrachten, woher eine KI „weiß“, welches Wort als Nächstes passt.",
+    "Man muss verstehen, woher eine KI „weiß“, welches Wort als Nächstes passt.",
+    "Man muss im Auge behalten, woher eine KI „weiß“, welches Wort als Nächstes passt."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "4. Bei Sarkasmus stößt KI an ihre Grenzen.",
+   "optionen": [
+    "Mit Sarkasmus ist KI überfordert.",
+    "KI kommt mit Sarkasmus nicht zurecht.",
+    "Mit Sarkasmus bekommt man KI nicht in den Griff."
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "5. Die Meinungsfreiheit ist ein hohes Gut.",
+   "optionen": [
+    "Die Meinungsfreiheit ist schwer zu erreichen.",
+    "Die Meinungsfreiheit ist eine wichtige Errungenschaft.",
+    "Die Meinungsfreiheit hat einen sehr hohen Wert."
+   ],
+   "richtig": [
+    1,
+    2
+   ],
+   "belege": []
+  }
+ ]
+}

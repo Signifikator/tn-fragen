@@ -1,0 +1,46 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 64 (148), Aufgabe 1b",
+ "titel": "Keine Angst und eine gute Nase – Wer sagt was?",
+ "hinweis": "Sieh Szene 1. Zu welcher Person passt die Aussage: M = Michael, G = Giulia? Manche Aussagen passen zu beiden Personen (dann wählst du beide).",
+ "fragen": [
+  {
+   "frage": "Die Familie züchtete Hunde.",
+   "optionen": [
+    "Michael",
+    "Giulia"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "… arbeitet für den Brand- und Katastrophenschutz und für den Rettungsdienst.",
+   "optionen": [
+    "Michael",
+    "Giulia"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "… hat schon viel Erfahrung im Hundesport.",
+   "optionen": [
+    "Michael",
+    "Giulia"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "… macht eine Ausbildung im Hotelfach.",
+   "optionen": [
+    "Michael",
+    "Giulia"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

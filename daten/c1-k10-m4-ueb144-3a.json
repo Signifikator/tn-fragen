@@ -1,0 +1,61 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 144 (142), Aufgabe 3a",
+ "titel": "Engagement gegen Desinformation – Welche Aussagen sind korrekt?",
+ "hinweis": "Du liest im Buch den Text zum Engagement gegen Desinformation und überprüfst die Aussagen. Welche sind korrekt („richtig“), welche nicht („falsch“)?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Am SID können Lehrkräfte an präsentischen Kursen teilnehmen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Lösung:",
+     "text": "Korrektur im Buch: Lehrkräfte können an regionalen Online-Veranstaltungen teilnehmen."
+    }
+   ]
+  },
+  {
+   "frage": "2. Die Mehrheit der Jugendlichen hält Fake News für eine Bedrohung der Allgemeinheit.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Durch Fake News wird man extremistischen Inhalten gegenüber kritischer.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Lösung:",
+     "text": "Korrektur im Buch: Fake News können anfälliger machen für extremistische Propaganda."
+    }
+   ]
+  },
+  {
+   "frage": "4. Laut eigener Angabe wurde ein Teil der Jugendlichen selbst schon Opfer von Fake News.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Für Jugendliche wäre eine Behandlung von Fake News im Unterricht wichtig, um diese besser zu erkennen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Manche Inhalte in sozialen Medien haben einen negativen Einfluss auf Minderjährige.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "7. Problematische Inhalte im Web fallen durch Emotionalität auf.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

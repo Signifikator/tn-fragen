@@ -1,0 +1,105 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 62 (146), Aufgabe 1c",
+ "titel": "Was wird im Gespräch gesagt?",
+ "hinweis": "Du hörst das Gespräch noch einmal (Track 4.09) und liest mit. Was wird gesagt? Wähle den Ausdruck, der im Gespräch vorkommt.",
+ "fragen": [
+  {
+   "frage": "Ich denke aber, dass wir …",
+   "optionen": [
+    "schon gute Ideen haben.",
+    "einen Kompromiss finden können."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.09:",
+     "text": "„Ich denke aber, dass wir ^einen Kompromiss finden können^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Wir sollten die Vorschläge einmal …",
+   "optionen": [
+    "genauer ansehen.",
+    "aus einer anderen Perspektive betrachten."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.09:",
+     "text": "„Wir sollten die Vorschläge einmal ^aus einer anderen Perspektive betrachten^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Bisher haben wir eher … bei den Alternativen genannt.",
+   "optionen": [
+    "Nachteile",
+    "Unterschiede"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.09:",
+     "text": "„Bisher haben wir eher ^Nachteile^ bei den Alternativen genannt.“"
+    }
+   ]
+  },
+  {
+   "frage": "Sprechen wir doch einmal über …",
+   "optionen": [
+    "die Vorteile.",
+    "die positiven Aspekte."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.09:",
+     "text": "„Sprechen wir doch einmal über ^die positiven Aspekte^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Welche … sprechen noch für den Vorschlag?",
+   "optionen": [
+    "weiteren Gründe",
+    "Fakten"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.09:",
+     "text": "„Welche ^weiteren Gründe^ sprechen noch für den Vorschlag?“"
+    }
+   ]
+  },
+  {
+   "frage": "Vielleicht könnten wir …",
+   "optionen": [
+    "uns jetzt darauf einigen,",
+    "jetzt gemeinsam überlegen,"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.09:",
+     "text": "„Vielleicht könnten wir ^uns jetzt darauf einigen^, wie wir den Vorschlag umsetzen können.“"
+    }
+   ]
+  },
+  {
+   "frage": "So kommen wir vielleicht …",
+   "optionen": [
+    "auf einen Nenner.",
+    "zu einer gemeinsamen Lösung."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.09:",
+     "text": "„So kommen wir vielleicht ^zu einer gemeinsamen Lösung^.“"
+    }
+   ]
+  }
+ ]
+}

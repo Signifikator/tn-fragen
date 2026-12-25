@@ -1,0 +1,74 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 144 (142), Aufgabe 1",
+ "titel": "Rund um Bilder – Wie heißen die gesuchten Wörter?",
+ "hinweis": "Ordne die Wörter den Umschreibungen zu.",
+ "liste": [
+  "die Authentizität",
+  "der Bildaufbau",
+  "das Detail",
+  "die Illusion",
+  "der Kontext",
+  "die Kontur",
+  "der Schatten",
+  "die Spiegelung",
+  "das Symbol"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Gegenteil von Licht",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "2. der Umriss",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "3. seitenverkehrtes Abbild",
+   "richtig": 7,
+   "belege": []
+  },
+  {
+   "frage": "4. Platzierung von Motiven in einem Foto",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. der Zusammenhang",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "6. das Sinnbild, Zeichen",
+   "richtig": 8,
+   "belege": []
+  },
+  {
+   "frage": "7. falsche Wahrnehmung, Fantasievorstellung",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "8. Echtheit, Glaubwürdigkeit einer Sache",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "9. die Einzelheit",
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}
