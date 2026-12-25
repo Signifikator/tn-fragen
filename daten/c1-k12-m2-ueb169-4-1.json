@@ -1,0 +1,107 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 169 (167), Aufgabe 4 (Prüfung), Teil 1",
+ "titel": "Emotionale Intelligenz – richtig, falsch oder nicht im Text?",
+ "hinweis": "Lies den Text im Übungsbuch (Aufgabe 4). Sind die Aussagen richtig, falsch oder gar nicht im Text enthalten?",
+ "liste": [
+  "richtig",
+  "falsch",
+  "nicht im Text"
+ ],
+ "marken": [
+  "r",
+  "f",
+  "n"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Wer emotional intelligent ist, kann eigene und fremde Gefühle richtig einschätzen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 12–15",
+     "text": "„… ^Fähigkeit, Gefühle richtig wahrzunehmen und zu verstehen. Das gilt nicht nur für die eigenen Gefühle, sondern auch für die anderer Menschen.^“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Emotionale Intelligenz ist das Gleiche wie Empathie.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 17–18",
+     "text": "„… ^ähnelt die emotionale Intelligenz der Empathie, allerdings geht der Begriff noch weiter.^“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Für den Schulerfolg ist kognitive Intelligenz wichtiger als emotionale Intelligenz.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 34–37",
+     "text": "„… ^Schüler und Schülerinnen, die über diese Kompetenz verfügen, schnitten besser ab als solche, die kognitiv sehr intelligent und fleißig waren.^“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Lernprogramme zu emotionaler Intelligenz werden von den Lehrkräften entwickelt.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Das wird im Text nicht erwähnt."
+    }
+   ]
+  },
+  {
+   "frage": "5. Effekte sozialer Lernprogramme sind nur unmittelbar danach feststellbar.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 54–57",
+     "text": "„^Langfristig zeigte sich, dass die teilnehmenden Kinder und Jugendlichen häufiger einen Hochschulabschluss erlangten^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "6. Forschende sind sich einig, dass man sich emotionale Intelligenz jederzeit aneignen kann.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Z. 59–60",
+     "text": "„^Andere Forschende lehnen die emotionale Intelligenz als eigenes Konzept ab.^“"
+    }
+   ]
+  },
+  {
+   "frage": "7. Tests zur emotionalen Intelligenz prüfen nur theoretisches Wissen ab.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 97–99",
+     "text": "„Ein Problem bei den Tests dazu ist allerdings, ^dass man dort hauptsächlich theoretische Fragen beantwortet^.“"
+    }
+   ]
+  },
+  {
+   "frage": "8. Anhand bestimmter Merkmale ist eine niedrige emotionale Intelligenz erkennbar.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Das wird im Text nicht erwähnt."
+    }
+   ]
+  },
+  {
+   "frage": "9. Emotionale Intelligenz kann auch dazu genutzt werden, Menschen zu manipulieren.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Z. 114–116",
+     "text": "„^Emotionale Intelligenz kann auch dazu genutzt werden, andere Menschen gezielt zu beeinflussen^ …“"
+    }
+   ]
+  }
+ ]
+}

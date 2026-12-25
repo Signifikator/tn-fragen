@@ -1,0 +1,77 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 88 (172), Aufgabe 2a",
+ "titel": "Ein Podcast über drei Sachbücher – Zu welchem Buch passt die Aussage?",
+ "hinweis": "Du hörst einen Podcast über drei Sachbücher (Track 4.24). Zu welchem Buch passt die Aussage? Das Beispiel (0 – Buch 1) ist im Buch schon gelöst und hier nicht dabei.",
+ "liste": [
+  "Buch 1 („Bunte Tierwelt“)",
+  "Buch 2 („Bitte mit Farbe“)",
+  "Buch 3 („Buch der Farben“)"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Passende Beispiele illustrieren historische Hintergründe.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.24:",
+     "text": "„… Die Autorin erläutert ^mithilfe von zahlreichen und hervorragend ausgewähltem Bildmaterial, wie sich das Verständnis der Farben seit Newtons Experimenten im 17. Jahrhundert bis heute entwickelt hat^ und wie unterschiedlich sie dabei eingesetzt wurden.“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Wer Farben im Alltag gezielt einsetzen möchte, erhält hier Anleitungen.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 4.24:",
+     "text": "„… Farben spielen in vielen Bereichen unseres Lebens eine Rolle, von der Mode über die Einrichtung bis hin zu unseren Hobbys. ^Wie wir Farben optimal nutzen können, das vermittelt dieses spannende Buch.^“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Es wird beleuchtet, welche Rolle Farben in der Kunst spielen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.24:",
+     "text": "„… ^Dem liegt die Frage zugrunde: Was ist eigentlich eine Farbe? Wie setzen Maler und Malerin sie ein und was versuchen sie damit zu bewirken?^“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Das Buch beschäftigt sich mit dem positiven Einfluss von Farben.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 4.24:",
+     "text": "„Meine dritte Empfehlung, das „Buch der Farben“ … Dank Farben können wir so Effekte erzielen wie ^die Steigerung der Kreativität oder Erhöhung der Konzentration^, und zwar ohne großen Aufwand, sondern zum Beispiel einfach dadurch, dass wir uns in einem farblich passend gestalteten Raum aufhalten.“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Man erfährt, wie die optische Wahrnehmung von Farben funktioniert.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.24:",
+     "text": "„… Außerdem wird dargelegt, ^wie wir dank unterschiedlicher elektromagnetischer Wellenlänge Farben sehen können und wie das Auge bei Tieren und bei Menschen funktioniert^.“"
+    }
+   ]
+  },
+  {
+   "frage": "6. Die Verwendung von Farben über Jahrhunderte hinweg wird dargelegt.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.24:",
+     "text": "„… Die Autorin erläutert … ^wie sich das Verständnis der Farben seit Newtons Experimenten im 17. Jahrhundert bis heute entwickelt hat und wie unterschiedlich sie dabei eingesetzt wurden^.“"
+    }
+   ]
+  }
+ ]
+}

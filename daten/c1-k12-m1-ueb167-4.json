@@ -1,0 +1,127 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 167 (165), Aufgabe 4",
+ "titel": "Wartebereiche gestalten – Was sagen die Expertinnen und Experten?",
+ "hinweis": "Du hörst Track 2.34. Wähle die richtige Antwort.",
+ "fragen": [
+  {
+   "frage": "1. Die Wahrnehmung einer Wartesituation wird positiv beeinflusst durch …",
+   "optionen": [
+    "eine geringe Zeitdauer.",
+    "die Anwesenheit von Freunden.",
+    "das Gefühl von Sicherheit."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 2.34:",
+     "text": "„… insbesondere im öffentlichen Raum ^sollte man sich geschützt fühlen^. …“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Lokale Elemente bei der Gestaltung von Wartebereichen zu nutzen …",
+   "optionen": [
+    "spielt für die Menschen eine wichtige Rolle.",
+    "entfaltet Wirkung, auch wenn sie unauffällig sind.",
+    "wird noch zu wenig berücksichtigt."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.34:",
+     "text": "„Das muss nicht gleich ins Auge springen, jedoch ^spüren und schätzen die Menschen das unbewusst^.“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Warum sollte man in Arztpraxen auf die Gestaltung des Wartezimmers Wert legen?",
+   "optionen": [
+    "Die Atmosphäre während der Untersuchung ist besser.",
+    "So können weitere Werbekosten eingespart werden.",
+    "Die Patientinnen und Patienten fühlen sich dadurch kompetenter betreut."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.34:",
+     "text": "„… ^die Patient*innen kommen entspannter aus dem Wartebereich in die Sprechstunde^. Davon profitieren dann alle und ^das Arzt-Patienten-Gespräch läuft harmonischer^.“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Was gilt es bei der Umgestaltung von Wartebereichen zu beachten?",
+   "optionen": [
+    "Den Wartenden sollte ein großzügiges Raumgefühl vermittelt werden.",
+    "Die Wartenden sollten sich bei einem Aufenthalt möglichst unbeobachtet fühlen.",
+    "Geschmacklich sollte es für möglichst viele ansprechend sein."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.34:",
+     "text": "„… um den anderen nicht so „auf der Pelle zu sitzen“ oder gar ^das Gefühl zu bekommen, dass man angestarrt wird^. …“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Bei Haltestellen der öffentlichen Verkehrsmittel …",
+   "optionen": [
+    "wird oft über die Verschmutzung geklagt.",
+    "wurde in den letzten Jahren viel optimiert.",
+    "werden nachhaltige Konzepte benötigt."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.34:",
+     "text": "„… es hat sich hier in unserer Stadt wirklich ^viel zum Positiven geändert seit mindestens 2010^.“"
+    }
+   ]
+  },
+  {
+   "frage": "6. Die Umsetzung von barrierefreien Haltestellen ist erschwert durch …",
+   "optionen": [
+    "die Einschränkung der Sicherheit anderer.",
+    "unterschiedliche Voraussetzungen in den Städten.",
+    "fehlende planerische Konzepte."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.34:",
+     "text": "„… denn es muss gewährleistet werden, dass bei der Umgestaltung ^keine andere Zielgruppe gefährdet wird^. …“"
+    }
+   ]
+  },
+  {
+   "frage": "7. Der Soziologe gibt zu bedenken, dass …",
+   "optionen": [
+    "die Bedürfnisse zu divers sind, um sie alle zu berücksichtigen.",
+    "die Stadtplanung die soziologischen Aspekte ignoriert.",
+    "zuerst noch weitere Untersuchungen notwendig sind."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 2.34:",
+     "text": "„… um die Räume entsprechend zu planen und zu gestalten, ^fehlt es noch an entsprechenden Studien^. … dies sollte man ^zuerst noch näher untersuchen^, um die richtigen Lösungen zu finden.“"
+    }
+   ]
+  },
+  {
+   "frage": "8. Um die Projekte umsetzen zu können, …",
+   "optionen": [
+    "müssen Spenden gesammelt werden.",
+    "sind bestimmte Verfahren einzuhalten.",
+    "genügen in der Regel öffentliche Gelder."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.34:",
+     "text": "„… ^müssen aufwändige Ausschreibungen gemacht werden, für die es strenge gesetzliche Vorschriften gibt^. …“"
+    }
+   ]
+  }
+ ]
+}

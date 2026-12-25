@@ -1,0 +1,106 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 172 (170), Aufgabe 3a",
+ "titel": "Präsentation über Essen und Farbe – Welche Redemittel kommen vor?",
+ "hinweis": "Du hörst einen Ausschnitt (Track 2.36). Welche Redemittel werden verwendet?",
+ "liste": [
+  "kommt vor",
+  "kommt nicht vor"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Einen weiteren Fokus möchte ich auf … legen. (etwas hervorheben)",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.36:",
+     "text": "„… ^Einen weiteren Fokus möchte ich auf die Verwendung von künstlichen Farbstoffen in der Lebensmittelindustrie legen.^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "Hervorzuheben ist hier, dass … (etwas hervorheben)",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.36:",
+     "text": "Dieses Redemittel kommt im Hörtext nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "In erster Linie ist hier … zu nennen. (etwas hervorheben)",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.36:",
+     "text": "„… ^In erster Linie ist hier die Farbe der Lebensmittel selbst zu nennen^, beispielsweise von Gemüse. …“"
+    }
+   ]
+  },
+  {
+   "frage": "Dabei ist zu betonen, dass … (etwas hervorheben)",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.36:",
+     "text": "„… ^Hier ist zu betonen, dass^ die Maßnahmen per se nicht verwerflich oder gar verboten sind, … “"
+    }
+   ]
+  },
+  {
+   "frage": "Im Vergleich zu … (etwas vergleichen)",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.36:",
+     "text": "Dieses Redemittel kommt im Hörtext nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "… ist vergleichbar mit … (etwas vergleichen)",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.36:",
+     "text": "„… ^Diese Methode ist vergleichbar mit^ anderen visuellen Marketingmaßnahmen wie die Bearbeitung von Fotos. …“"
+    }
+   ]
+  },
+  {
+   "frage": "Das lässt sich gut vergleichen mit … (etwas vergleichen)",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.36:",
+     "text": "Dieses Redemittel kommt im Hörtext nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Im Gegensatz dazu … (etwas vergleichen)",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.36:",
+     "text": "„… ^Im Gegensatz dazu^ müssen wir uns beispielsweise bei Tiefkühlware oder anderer verpackter Ware auf die Herstellerangaben verlassen …“"
+    }
+   ]
+  },
+  {
+   "frage": "Damit verhält es sich meist anders. (etwas vergleichen)",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.36:",
+     "text": "„… ^Damit verhält es sich meist anders^ – die Produkte wollen uns mit ihrer Farbintensität überzeugen, sind jedoch nicht gesünder oder frischer. …“"
+    }
+   ]
+  }
+ ]
+}

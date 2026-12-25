@@ -1,0 +1,51 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 92 (176), Aufgabe 2a",
+ "titel": "Tanzperformance L-Movement – Über welche Aspekte wird gesprochen?",
+ "hinweis": "Sieh Szene 2 im Film. Über welche Aspekte wird gesprochen?",
+ "liste": [
+  "genannt",
+  "nicht genannt"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "deutscher Humor",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Biografie von Yahi Nestor Gahe",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "kulturelle Unterschiede",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Angleichung des Lachverhaltens",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Tänzer*innen",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Körperbewegung",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Trainingsprogramm",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 87 (171), Aufgabe 2b",
+ "titel": "Ausklammerungen – Welche Sätze passen wo?",
+ "hinweis": "Manche Satzglieder stehen in der gesprochenen Sprache hinter der Satzklammer. Welcher Satz aus 2a gehört zu „Vergleich mit als und wie“, welcher zu „Angaben und Präpositionalergänzungen“?",
+ "liste": [
+  "Vergleich mit als und wie",
+  "Angaben und Präpositionalergänzungen"
+ ],
+ "marken": [
+  "V",
+  "A"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Das ist mir dann eingefallen früh morgens um 6.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Ausgeklammert:",
+     "text": "früh morgens um 6 = Temporalangabe (Angabe)"
+    }
+   ]
+  },
+  {
+   "frage": "2. Ich bin gerannt wie eine Verrückte.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Ausgeklammert:",
+     "text": "wie eine Verrückte = Vergleich mit „wie“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Sie hatte mir geholfen bei der Vorbereitung.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Ausgeklammert:",
+     "text": "bei der Vorbereitung = Präpositionalergänzung"
+    }
+   ]
+  },
+  {
+   "frage": "4. Meine Freundin hat in der Prüfung eine schlechtere Note bekommen als ich.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Ausgeklammert:",
+     "text": "als ich = Vergleich mit „als“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Er kam mit zu der Party.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Ausgeklammert:",
+     "text": "zu der Party = Präpositionalergänzung"
+    }
+   ]
+  }
+ ]
+}

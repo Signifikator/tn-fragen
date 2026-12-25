@@ -1,0 +1,32 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 92 (176), Aufgabe 3",
+ "titel": "Lachen alle über das Gleiche? – Was wird gesagt?",
+ "hinweis": "Sieh Szene 3 im Film. Was wird gesagt? Ordne die Satzanfänge den passenden Satzenden zu.",
+ "liste": [
+  "ist kulturell unterschiedlich.",
+  "hängt von den eigenen Erfahrungen ab.",
+  "ist genetisch bedingt."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Was man lustig findet, …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Wie wir lachen, …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "3. Wann Humor benutzt wird, …",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

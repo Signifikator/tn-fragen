@@ -1,0 +1,47 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 82 (166), Aufgabe 2a",
+ "titel": "Auf wen oder was warten die Personen? – Welcher Gedanke passt zu welchem Bild?",
+ "hinweis": "Im Buch siehst du drei Bilder (A, B, C). Zu jedem Bild passen zwei Gedanken. Welcher Gedanke passt zu welchem Bild?",
+ "liste": [
+  "Bild A (eine Frau sitzt am Laptop und plant etwas)",
+  "Bild B (ein Mann angelt in einem Boot auf einem See)",
+  "Bild C (eine Frau wartet am Bahnsteig, der Zug hat Verspätung)"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Heute Abend werde ich uns ein leckeres Fischgericht zubereiten.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Wenn ich um Mitternacht endlich angekommen bin, gehe ich gleich schlafen.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "3. In zwei Wochen werde ich hoffentlich wieder besser schlafen können.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Bis zur Dämmerung werde ich genug gefangen haben.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Wie doof – dann verpasse ich später auch noch meinen Anschlusszug.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "6. Am Wochenende fahre ich einfach zu meiner Schwester und übernachte bei ihr.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

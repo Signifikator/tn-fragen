@@ -1,0 +1,95 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 165 (163), Aufgabe 4",
+ "titel": "Wie entsteht Glück? – Welches Wort passt?",
+ "hinweis": "Welches Wort passt? Manchmal passen auch zwei Wörter: Dann wählst du beide.",
+ "fragen": [
+  {
+   "frage": "1a. Musik kann die … verändern und dadurch auch Gefühle beeinflussen.",
+   "optionen": [
+    "Bewusstmachung",
+    "Erkennung",
+    "Wahrnehmung"
+   ],
+   "richtig": [
+    2
+   ],
+   "belege": []
+  },
+  {
+   "frage": "1b. Es gibt sogar Musik, die nicht nur Freude … , sondern uns auch hilft, …",
+   "optionen": [
+    "bewirkt",
+    "erstellt",
+    "erzeugt"
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "belege": []
+  },
+  {
+   "frage": "1c. … Glück in den Gesichtern von anderen zu … .",
+   "optionen": [
+    "bemerken",
+    "erkennen",
+    "merken"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "2a. Einer der Aspekte, die zum Glück beitragen, sind neue … , die wir im Laufe des Lebens sammeln.",
+   "optionen": [
+    "Erfahrungen",
+    "Erkenntnisse",
+    "Vorstellungen"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "2b. Der zweite Aspekt betrifft die Fähigkeit, das zu … , was man hat.",
+   "optionen": [
+    "bestimmen",
+    "schätzen",
+    "werten"
+   ],
+   "richtig": [
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "3. Einen negativen Einfluss auf das Glücksgefühl hat ein zu hoher Medienkonsum, wie eine Studie … hat.",
+   "optionen": [
+    "ermittelt",
+    "geforscht",
+    "herausgefunden"
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "belege": []
+  },
+  {
+   "frage": "4. Daraus kann man die … ziehen, dass man sich mit glücklichen Menschen umgeben sollte.",
+   "optionen": [
+    "Auswirkung",
+    "Folge",
+    "Schlussfolgerung"
+   ],
+   "richtig": [
+    2
+   ],
+   "belege": []
+  }
+ ]
+}

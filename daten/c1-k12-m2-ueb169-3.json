@@ -1,0 +1,54 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 169 (167), Aufgabe 3",
+ "titel": "Welches Redemittel passt zu welchem Punkt der Prüfungsaufgabe?",
+ "hinweis": "Im Kursbuch (Aufgabe 4) bearbeitest du eine Prüfungsaufgabe mit vier Punkten (A–D). Welches Redemittel passt zu welchem Punkt?",
+ "liste": [
+  "Eröffnen Sie Ihr Schreiben, indem Sie die Situation sachlich schildern.",
+  "Erklären Sie, warum Sie die Situation als ungerecht empfinden.",
+  "Beschreiben Sie, was Sie sich unter Teamarbeit vorstellen.",
+  "Machen Sie einen Kompromissvorschlag."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Wie wäre es, wenn wir in Zukunft …",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "2. Mir ist in letzter Zeit aufgefallen, dass …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Für mich ist die Situation nicht befriedigend, …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Unter gelungener Teamarbeit verstehe ich …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "5. Was halten Sie von folgendem Vorschlag: …",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "6. Ich empfinde das als nicht ganz fair, …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "7. Eine gute Zusammenarbeit bedeutet für mich …",
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 166 (164), Aufgabe 2b",
+ "titel": "Futur – Zukünftiges oder Vermutung?",
+ "hinweis": "Drücken die Sätze etwas Zukünftiges (Z) oder eine Vermutung (V) aus?",
+ "liste": [
+  "Zukünftiges",
+  "Vermutung"
+ ],
+ "marken": [
+  "Z",
+  "V"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Sie wird ein Erasmus-Semester in Hamburg verbringen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Er wird noch im Büro sein.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Bis zum Herbst wirst du sicher eine günstige Wohnung gefunden haben.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Meinst du wirklich? Mit Semesterbeginn wird es noch schwieriger sein.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Wann wird die Renovierung endlich fertig sein?",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Keine Ahnung, sie werden uns hoffentlich rechtzeitig darüber informieren.",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

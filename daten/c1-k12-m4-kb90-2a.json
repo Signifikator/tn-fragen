@@ -1,0 +1,136 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 90 (174), Aufgabe 2a",
+ "titel": "Überraschung äußern – Welche Redemittel kommen vor?",
+ "hinweis": "Du hörst noch einmal die Gespräche A–D aus Aufgabe 1 (Track 4.26). Welche Redemittel verwenden die Personen?",
+ "liste": [
+  "kommt vor",
+  "kommt nicht vor"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Das darf doch nicht wahr sein!",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Dieses Redemittel kommt in den Gesprächen nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Du machst / Sie machen Witze!",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Dieses Redemittel kommt in den Gesprächen nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Mir verschlägt es wirklich die Sprache!",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Dieses Redemittel kommt in den Gesprächen nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Das ist ja Wahnsinn!",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Gespräch D: „… Was? ^Das ist ja Wahnsinn!^“"
+    }
+   ]
+  },
+  {
+   "frage": "Ich kann das gar nicht glauben!",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Gespräch C: „… Ja, natürlich! ^Ich kann das gar nicht glauben.^ Damit habe ich ja überhaupt nicht gerechnet. …“"
+    }
+   ]
+  },
+  {
+   "frage": "Das ist ja ein starkes Stück!",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Gespräch D: „… Das ist ja Wahnsinn! – ^Das ist ja ein starkes Stück!^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "Das glaube ich einfach nicht.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Dieses Redemittel kommt in den Gesprächen nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Mir fehlen die Worte!",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Gespräch A: „… Schau, wir haben auch einen Geburtstagskuchen und Kaffee! – ^Mir fehlen die Worte!^ Ich freue mich wirklich sehr! …“"
+    }
+   ]
+  },
+  {
+   "frage": "Was soll man da noch sagen?",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Gespräch B: „… Und das Ganze soll schon in zwei Monaten passieren. – ^Was soll man da noch sagen?^ So ein Mist.“"
+    }
+   ]
+  },
+  {
+   "frage": "Das kann ja wohl nicht wahr sein!",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Gespräch B: „… Was? ^Das kann ja wohl nicht wahr sein!^ Dann brauche ich ja ewig zur Arbeit! …“"
+    }
+   ]
+  },
+  {
+   "frage": "Ist das dein / Ihr Ernst?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Dieses Redemittel kommt in den Gesprächen nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Ich bin echt sprachlos!",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.26:",
+     "text": "Gespräch C: „… Ja, in Ordnung. ^Ich bin echt sprachlos.^ – Freuen Sie sich jetzt erst mal, Herr Molani. …“"
+    }
+   ]
+  }
+ ]
+}

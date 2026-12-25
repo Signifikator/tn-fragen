@@ -1,0 +1,46 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 168 (166), Aufgabe 3a",
+ "titel": "Was bedeuten die markierten Aussagen?",
+ "hinweis": "Ordne die markierten Aussagen ihrer Bedeutung zu.",
+ "liste": [
+  "etwas Schlimmes befürchten",
+  "mit etwas sehr einfühlsam und sorgfältig umgehen",
+  "etwas intuitiv spüren",
+  "nicht nur Freude, sondern auch Sorge / Unbehagen empfinden",
+  "das Äußerste, was möglich ist"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Irgendetwas wird passieren. *Ich habe das im Gefühl.*",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "2. Ich sehe dieser Reise *mit gemischten Gefühlen* entgegen.",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "3. Wir können das Budget noch um fünf Prozent aufstocken. *Das ist aber das Höchste der Gefühle!*",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "4. *Mich beschleicht* bei dieser Entscheidung *ein ungutes Gefühl.*",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Das ist nicht so einfach. *Dafür braucht man viel Fingerspitzengefühl.*",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

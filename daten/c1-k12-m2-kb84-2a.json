@@ -1,0 +1,59 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 84 (168), Aufgabe 2a",
+ "titel": "Vorlesung „Was sind Emotionen?“ – In welcher Reihenfolge?",
+ "hinweis": "Du hörst die Vorlesung (Track 4.20). In welcher Reihenfolge werden die Themenbereiche angesprochen? Ordne jedem Themenbereich seine Position zu.",
+ "liste": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "fragen": [
+  {
+   "frage": "A Bedeutung von Emotionen für die Kommunikation",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 4.20, 4. Stelle:",
+     "text": "„… ^Emotionen haben auch für das soziale Miteinander eine zentrale Funktion. Ein Großteil unserer Kommunikation passiert durch die Übertragung von Emotionen, also über Mimik, Gestik oder Stimmlage.^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "B Emotionen in der Forschung",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.20, 1. Stelle:",
+     "text": "„… Trotzdem sind ^Emotionen für Forschende schwer zu fassen^. Denn sie sind einfach so komplex. Emotionen für die Wissenschaft kontrolliert zu erzeugen, ist schwierig … ^Trotzdem hat sich in den letzten Jahren viel getan im Bereich der Emotionsforschung.^“"
+    }
+   ]
+  },
+  {
+   "frage": "C Körperliche Reaktionen auf Emotionen",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.20, 2. Stelle:",
+     "text": "„… Ja, ^was passiert im Körper bei bestimmten Emotionen? Das ist der nächste Punkt der heutigen Vorlesung.^ Im Bereich der Emotionen ist die Angst am intensivsten untersucht …“"
+    }
+   ]
+  },
+  {
+   "frage": "D Der Einfluss von Emotionen auf Handlungen",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 4.20, 3. Stelle:",
+     "text": "„… ^Emotionen sind also ein mächtiges System, um Situationen zu bewerten und Handlungen zu initiieren.^ Und vor allem sind emotionale Reaktionen schnell und oft schon erfolgt, bevor wir uns einer Sache überhaupt bewusst sind … “"
+    }
+   ]
+  }
+ ]
+}

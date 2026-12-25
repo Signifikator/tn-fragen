@@ -1,0 +1,60 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 86 (170), Aufgabe 1b",
+ "titel": "Was uns nachts durch den Kopf geht – Welche Frage passt zu welchem Abschnitt?",
+ "hinweis": "Im Buch liest du den Artikel „Was uns nachts durch den Kopf geht“ (Abschnitte 1–7) und schreibst die Fragen A–G über die Abschnitte. Hier ordnest du jedem Abschnitt die passende Frage zu.",
+ "liste": [
+  "Wieso wiederholen sich manche Träume?",
+  "Warum träumen wir?",
+  "Was ist ein Traum?",
+  "Wie verändern sich Träume im Laufe des Lebens?",
+  "Kann man Träume deuten? (einen Traum deuten = versuchen, die Bedeutung des Traums zu verstehen)",
+  "Wovon träumen wir?",
+  "Wie oft träumen wir und weshalb können wir uns so selten daran erinnern?"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "fragen": [
+  {
+   "frage": "Abschnitt 1",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt 2",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt 3",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt 4",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt 5",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt 6",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Abschnitt 7",
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}

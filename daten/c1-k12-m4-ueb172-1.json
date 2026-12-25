@@ -1,0 +1,56 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 172 (170), Aufgabe 1",
+ "titel": "Welche Wirkung können Farben haben? – richtig oder falsch?",
+ "hinweis": "Lies die Texte im Übungsbuch (Unsere bunte Welt). Sind die Aussagen richtig oder falsch?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Tiere können sich schützen, indem sie mithilfe ihrer Farbe andere warnen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… die mit auffälligen Farben ^ihre Giftigkeit signalisieren^ und so ^Fressfeinde von einem Angriff abhalten^.“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Die Farbe von Geschirr löst unterschiedliche Geschmacksempfindungen bei Menschen aus.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„^Rote Teller wirken appetitanregend, ein Dessert von einem weißen Teller schmeckt süßer als von einem schwarzen.^“"
+    }
+   ]
+  },
+  {
+   "frage": "3. In bestimmten Therapien wird Farbe zur Erhöhung der Heilungschancen genutzt.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Durch farbliche Umgestaltung der Räume kann sogar ^der Medikamentenverbrauch im Krankenhaus reduziert werden^.“ – Von höheren Heilungschancen steht nichts im Text."
+    }
+   ]
+  },
+  {
+   "frage": "4. Die Rezeption von Farben über verschiedene Kanäle kann positive Gefühle wecken.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Farben werden ^nicht nur optisch wahrgenommen, sondern auch über lichtempfindliche Hautsensoren^. … Das hat eine Steigerung von Motivation und Emotionen wie ^Lebensfreude^ zur Folge.“"
+    }
+   ]
+  }
+ ]
+}

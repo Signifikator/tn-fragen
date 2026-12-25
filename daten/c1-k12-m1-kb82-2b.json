@@ -1,0 +1,47 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 82 (166), Aufgabe 2b",
+ "titel": "In der Zukunft – Welche Form passt zu welchem Satz?",
+ "hinweis": "Lies die Regeln im Grammatikkasten. Im Buch notierst du die Satznummern. Hier ordnest du jeden Satz aus 2a der passenden Form zu. Satz 2 hat zwar „gehe“ (Präsens) im Hauptsatz, drückt aber mit „angekommen bin“ aus, dass etwas bis zu einem Zeitpunkt abgeschlossen sein wird, und wird im Buch bei Futur II gelöst.",
+ "liste": [
+  "Präsens mit einer Zeitangabe",
+  "Futur I",
+  "Futur II"
+ ],
+ "marken": [
+  "P",
+  "I",
+  "II"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Heute Abend werde ich uns ein leckeres Fischgericht zubereiten.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Wenn ich um Mitternacht endlich angekommen bin, gehe ich gleich schlafen.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "3. In zwei Wochen werde ich hoffentlich wieder besser schlafen können.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Bis zur Dämmerung werde ich genug gefangen haben.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "5. Wie doof – dann verpasse ich später auch noch meinen Anschlusszug.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Am Wochenende fahre ich einfach zu meiner Schwester und übernachte bei ihr.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}
