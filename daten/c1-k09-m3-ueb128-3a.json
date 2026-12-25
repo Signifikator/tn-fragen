@@ -1,0 +1,61 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 128, Aufgabe 3a",
+ "titel": "Präpositionen mit Genitiv – Welche Präposition passt?",
+ "hinweis": "Welche Präposition passt? Wähle die richtige Präposition mit Genitiv.",
+ "fragen": [
+  {
+   "frage": "1. … des herrschenden Fachkräftemangels sollten Unternehmen die Mitarbeiterbindung erhöhen.",
+   "optionen": [
+    "Angesichts",
+    "Anhand"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. … der Unternehmen besteht ein großes Interesse, keine Angestellten an die Konkurrenz zu verlieren.",
+   "optionen": [
+    "Anstelle",
+    "Seitens"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. … attraktiver Angebote und einer guten Arbeitsatmosphäre kann man Mitarbeitende besser halten.",
+   "optionen": [
+    "Zwecks",
+    "Mittels"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Viele Beschäftigte wollen … einer besseren Work-Life-Balance nicht Vollzeit arbeiten.",
+   "optionen": [
+    "zugunsten",
+    "dank"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Immer mehr Arbeitnehmende wünschen sich … starrer und festgelegter Zeiten im Büro flexible Arbeitszeiten.",
+   "optionen": [
+    "mangels",
+    "anstelle"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. Wie sich die Belegschaft ein motivierendes und angenehmes Arbeitsumfeld vorstellt, kann man … regelmäßiger Befragungen herausfinden.",
+   "optionen": [
+    "mithilfe",
+    "zwecks"
+   ],
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

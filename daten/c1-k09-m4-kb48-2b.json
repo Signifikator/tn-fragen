@@ -1,0 +1,59 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 48 (132), Aufgabe 2b",
+ "titel": "Typisch für den Elevator-Pitch – In welcher Reihenfolge?",
+ "hinweis": "Hör den Elevator-Pitch (Track 3.24). In welcher Reihenfolge werden die Elemente im Pitch genutzt? Ordne jedem Element seine Position zu.",
+ "liste": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "fragen": [
+  {
+   "frage": "Interest: In diesem Teil erklären Sie, worum es geht. Sie wecken das Interesse.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 3.24:",
+     "text": "„Aber das muss nicht sein, ^dank unserer neuen Heimwerker-Hütten, die wir in Wohngebieten aufstellen^. In den Hütten findet man alle notwendigen Werkzeuge …“"
+    }
+   ]
+  },
+  {
+   "frage": "Action: Sie fordern zur Handlung auf, also zuzugreifen oder einen Termin zu vereinbaren.",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 3.24:",
+     "text": "„Hier ist meine Karte. ^Darf ich Sie dazu nächste Woche noch mal anrufen?^“"
+    }
+   ]
+  },
+  {
+   "frage": "Awareness: Aufmerksamkeit kann man gut über unerwartete Fragen erzeugen. Es eignen sich auch ein Vergleich oder kurze Geschichten.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 3.24:",
+     "text": "„Haben Sie eine Bohrmaschine? ^Wussten Sie, dass eine durchschnittliche Bohrmaschine nur etwa 12–15 Minuten im Einsatz ist?^ Und zwar ihre ganze Lebensdauer lang?“"
+    }
+   ]
+  },
+  {
+   "frage": "Desire: Sie sollen beim Gegenüber das Verlangen auslösen, sich an dem Projekt zu beteiligen. Wie profitiert er / sie davon, Sie zu unterstützen?",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 3.24:",
+     "text": "„Wir wissen, dass die Nachfrage besteht und ^als Investor können Sie davon direkt profitieren und an unserem Erfolg teilhaben!^“"
+    }
+   ]
+  }
+ ]
+}

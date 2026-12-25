@@ -1,0 +1,73 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 132, Aufgabe 1a",
+ "titel": "Aufmerksamkeit gewinnen – Welche Strategie passt zu welchem Anfang?",
+ "hinweis": "Hör die Anfänge von Vorträgen und Präsentationen (Track 2.16). Welche Strategie benutzen die Vortragenden, um Aufmerksamkeit zu gewinnen? Das Beispiel (eine rhetorische Frage stellen – Anfang A) ist im Buch schon gelöst und hier nicht dabei.",
+ "liste": [
+  "Anfang A",
+  "Anfang B",
+  "Anfang C",
+  "Anfang D",
+  "Anfang E",
+  "Anfang F"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "ein Versprechen geben",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„Wenn ich mit meinem Vortrag fertig bin, ^werden Sie mindestens zwei Apps auf Ihrem Smartphone löschen wollen und Ihr Online-Shopping-Verhalten grundlegend ändern!^“"
+    }
+   ]
+  },
+  {
+   "frage": "mit dem Fazit des Vortrags beginnen",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„Ich werde Ihnen in den nächsten 15 Minuten ^zeigen, dass die Förderung von kleinen Unternehmen einen Mehrwert für alle hat^ und wie ich zu diesem Ergebnis gekommen bin.“"
+    }
+   ]
+  },
+  {
+   "frage": "Bezug auf aktuelle Ereignisse nehmen",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„In den Wäldern rund um Berlin hat die Polizei ^in den letzten Tagen eine Löwin gesucht^ – haben Sie das mitbekommen? …“"
+    }
+   ]
+  },
+  {
+   "frage": "eine persönliche Geschichte erzählen",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„^Lassen Sie mich mit einer Erinnerung beginnen: Als Kind war ich mit meinen Eltern jedes Jahr in einem kleinen Dorf im Süden von Italien im Urlaub.^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "einen überraschenden Fakt nennen",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„^Drei olympische Schwimmbecken voll^ – diese Menge an Gold wurde bis heute abgebaut. Weltweit!“"
+    }
+   ]
+  }
+ ]
+}

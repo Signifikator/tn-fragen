@@ -1,0 +1,57 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 50 (134), Aufgabe 1b",
+ "titel": "Solidarische Landwirtschaft – Wer sagt was?",
+ "hinweis": "Sieh Szene 1. Wer sagt was? V = Verena, L = Lukas, M = Mark.",
+ "liste": [
+  "Verena",
+  "Lukas",
+  "Mark"
+ ],
+ "marken": [
+  "V",
+  "L",
+  "M"
+ ],
+ "fragen": [
+  {
+   "frage": "Zusage für ein Jahr geben",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "bei Hofeinsatz Leute kennenlernen und sich austauschen",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "feste Abnahme für Gemüse haben",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "sich für einen Hofeinsatz anmelden",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Planungssicherheit haben",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Mitgliedsbeitrag beisteuern",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "verschiedene Haushalte solidarisieren sich mit einem Hof",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Sauerkraut produzieren",
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

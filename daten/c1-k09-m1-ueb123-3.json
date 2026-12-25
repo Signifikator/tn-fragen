@@ -1,0 +1,74 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 123, Aufgabe 3",
+ "titel": "Welche Wörter haben die gleiche oder eine ähnliche Bedeutung?",
+ "hinweis": "Bilde Paare: Zu jedem Begriff gibt es genau ein Wort mit gleicher oder ähnlicher Bedeutung.",
+ "liste": [
+  "Handel",
+  "Einfuhr",
+  "Verbraucher / Verbraucherin",
+  "Wirtschaftskrise",
+  "rentabel",
+  "Konjunktur",
+  "Neuheit",
+  "vergünstigt",
+  "Wirtschaftszweig"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I"
+ ],
+ "fragen": [
+  {
+   "frage": "der Konsument / die Konsumentin",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "die Innovation",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "gewinnbringend",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "der Import",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "die Branche",
+   "richtig": 8,
+   "belege": []
+  },
+  {
+   "frage": "die Wirtschaftslage",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "das Geschäft",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "reduziert",
+   "richtig": 7,
+   "belege": []
+  },
+  {
+   "frage": "die Rezession",
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}

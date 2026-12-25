@@ -1,0 +1,73 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 122, Aufgabe 2a",
+ "titel": "Welches Verb passt nicht?",
+ "hinweis": "Welches Verb passt nicht zum Nomen? Wähle das Verb, das du markieren würdest.",
+ "fragen": [
+  {
+   "frage": "eine Idee: Welches Verb passt nicht?",
+   "optionen": [
+    "umsetzen",
+    "fallen lassen",
+    "verwirklichen",
+    "stagnieren"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Personal: Welches Verb passt nicht?",
+   "optionen": [
+    "agieren",
+    "anwerben",
+    "einstellen",
+    "entlassen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "ein Unternehmen: Welches Verb passt nicht?",
+   "optionen": [
+    "gründen",
+    "spekulieren",
+    "schließen",
+    "aufbauen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Gewinne: Welches Verb passt nicht?",
+   "optionen": [
+    "erzielen",
+    "profitieren",
+    "erwirtschaften",
+    "versteuern"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Geld: Welches Verb passt nicht?",
+   "optionen": [
+    "anlegen",
+    "investieren",
+    "einnehmen",
+    "verdrängen"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "eine Rechnung: Welches Verb passt nicht?",
+   "optionen": [
+    "begleichen",
+    "stiften",
+    "ausstellen",
+    "bezahlen"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

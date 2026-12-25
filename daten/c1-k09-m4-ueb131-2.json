@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 131, Aufgabe 2",
+ "titel": "Über Verlauf und Ergebnis einer Diskussion berichten – Was passt zusammen?",
+ "hinweis": "Ordne zu: Welches Satzende passt zum Satzanfang?",
+ "liste": [
+  "hat sich gezeigt, dass …",
+  "der Meinung, dass …",
+  "folgende Meinung vorherrschend: …",
+  "wurde besonders oft genannt: …",
+  "den Standpunkt, dass …",
+  "einig, dass …"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Zunächst war in unserer Gruppe …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "2. Im Laufe der Diskussion …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Folgendes Argument …",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "4. Wir waren uns am Ende …",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "5. Letztendlich sind fast alle Personen …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. Einige Personen vertreten …",
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 40 (124), Aufgabe 1b",
+ "titel": "Soziale Effekte – Welche Bezeichnung passt zu welcher Situation?",
+ "hinweis": "Welche wissenschaftliche Bezeichnung passt zu den Situationen in 1a? Ordne zu (Hörtext Track 3.17).",
+ "liste": [
+  "Situation A: Gespräch über die Wohnungssuche",
+  "Situation B: Müll im Hof"
+ ],
+ "marken": [
+  "A",
+  "B"
+ ],
+ "fragen": [
+  {
+   "frage": "Broken-Windows-Effekt",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 3.17:",
+     "text": "„Nach dem Broken-Windows-Effekt werden also beispielsweise ^leerstehende Häuser eher zerstört, wenn bereits ein Fenster kaputt ist^. Oder – in unserem Alltag: ^Wo schon Müll liegt, werfe ich meinen eher noch dazu.^“"
+    }
+   ]
+  },
+  {
+   "frage": "Clooney-Effekt",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 3.17:",
+     "text": "„Dazu haben wir den Clooney-Effekt gesehen, der beschreibt, wie ^der Zuzug eines prominenten Menschen die Immobilienpreise in der Gegend steigen lassen kann^. Der Name kommt daher, dass, als sich der Schauspieler George Clooney ein Haus am Comer See in Italien kaufte, eben dieser Effekt eintrat.“"
+    }
+   ]
+  }
+ ]
+}

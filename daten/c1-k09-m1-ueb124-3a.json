@@ -1,0 +1,41 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 124, Aufgabe 3a",
+ "titel": "Irreale Konsekutivsätze – Welche Folge passt?",
+ "hinweis": "Ordne die Sätze zu (zu …, um … zu + Infinitiv). Das Beispiel (1 – B) ist im Buch schon gelöst und hier nicht dabei; Satz B steht trotzdem in der Auswahl.",
+ "liste": [
+  "Man kann sich nicht auf sie beziehen.",
+  "Man kann sie als Laie nicht sofort verstehen.",
+  "Man bekommt sie nicht finanziert.",
+  "Man macht es nicht ein Leben lang.",
+  "Man veröffentlicht es nicht."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "fragen": [
+  {
+   "frage": "2. Das Manuskript beinhaltet viele Fehler.",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "3. Intensivere Forschung ist teuer.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "4. Die Daten sind alt.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Forschen ist für manche ernüchternd.",
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}

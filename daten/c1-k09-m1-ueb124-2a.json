@@ -1,0 +1,51 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 124, Aufgabe 2a",
+ "titel": "Kaufen oder nicht? – Was bedeuten die Aussagen?",
+ "hinweis": "Was bedeuten die Aussagen? Ordne zu: Wird gekauft („Kaufen!“) oder nicht („Nicht kaufen!“)?",
+ "liste": [
+  "Kaufen!",
+  "Nicht kaufen!"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "A: So eine große Anschaffung kann ich mir im Moment nicht leisten.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "B: Dem Angebot kann ich nicht widerstehen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "C: Den Rabatt kann ich mir nicht entgehen lassen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "D: Ich bin zwar echt angetan, werde aber doch drauf verzichten.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "E: Bei dem Preis muss ich einfach zuschlagen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "F: Das Angebot ist verlockend, aber darauf falle ich nicht rein.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "G: Das gönne ich mir jetzt.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 126, Aufgabe 2",
+ "titel": "Rezension zu „Wirtschaft für Uninteressierte“ – Welcher Ausdruck passt?",
+ "hinweis": "Im Buch siehst du links den Entwurf und rechts die überarbeitete Rezension. Welcher Ausdruck passt, damit die Bedeutung ungefähr gleichbleibt? Der Entwurf steht unter „Entwurf“.",
+ "fragen": [
+  {
+   "frage": "(1) Frau Dejan und Herr Schuster finden es … , dass die Menschen sich immer weniger für Wirtschaftsthemen interessieren.",
+   "optionen": [
+    "bedauernswert",
+    "bemerkenswert"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Entwurf:",
+     "text": "Frau Dejan und Herr Schuster ^beklagen^ in ihrem Buch das fortschreitende Desinteresse der Menschen an Wirtschaftsthemen."
+    }
+   ]
+  },
+  {
+   "frage": "(2) … dass die Menschen sich immer … für Wirtschaftsthemen interessieren.",
+   "optionen": [
+    "häufiger",
+    "weniger"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Entwurf:",
+     "text": "… das ^fortschreitende Desinteresse^ der Menschen an Wirtschaftsthemen."
+    }
+   ]
+  },
+  {
+   "frage": "(3) Auf diese für die beiden zwar verständliche Tendenz … sie mit dem vorliegenden Buch.",
+   "optionen": [
+    "reagieren",
+    "bestehen"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Entwurf:",
+     "text": "Obwohl sie diesen Trend nachvollziehen können, möchten sie ihm ^entgegenwirken^ – und zwar mit diesem Buch."
+    }
+   ]
+  },
+  {
+   "frage": "(4) Weil man die Fachausdrücke aus dem Bereich Finanzen oft … , findet man am Ende des Buches eine ausführliche Wortliste.",
+   "optionen": [
+    "leicht übersieht",
+    "schwer versteht"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Entwurf:",
+     "text": "Da man vor allem bei Begrifflichkeiten der Finanzwelt als Laie oft ^überfordert^ ist, wird das Buch durch ein umfangreiches Glossar ergänzt."
+    }
+   ]
+  },
+  {
+   "frage": "(5) Auch wenn einen das Lesen nicht zum Experten oder zur Expertin macht, so wird hier doch ein wirtschaftliches Grundlagenwissen in … Worten geboten.",
+   "optionen": [
+    "einfachen",
+    "unterhaltsamen"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Entwurf:",
+     "text": "… so bekommt man doch ein ^Minimum an notwendigem Wissen^ für Laien angemessen aufbereitet."
+    }
+   ]
+  },
+  {
+   "frage": "(6) Dank des Buches wird man in manchen Lebenslagen voraussichtlich … Entscheidungen treffen können.",
+   "optionen": [
+    "informierter",
+    "einfacher"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Entwurf:",
+     "text": "Dies wird einem vermutlich zu ^aufgeklärterem^ Handeln in Entschlusssituationen verhelfen."
+    }
+   ]
+  },
+  {
+   "frage": "(7) Viel Neues erfährt man über die Arbeit der Werbebranche und auf welche Marketing-Tricks Konsumentinnen und Konsumenten am häufigsten … .",
+   "optionen": [
+    "reagieren",
+    "reinfallen"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Entwurf:",
+     "text": "… wie sehr er oder sie beim Konsum strategisch manipuliert und erfolgreich ^in Fallen gelockt^ wird."
+    }
+   ]
+  }
+ ]
+}

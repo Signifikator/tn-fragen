@@ -1,0 +1,35 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 125, Aufgabe 4",
+ "titel": "Verhaltensökonomie vs. Homo Oeconomicus – Was ist richtig?",
+ "hinweis": "Lies den Text und die Aussagen. Was ist richtig?",
+ "fragen": [
+  {
+   "frage": "Laut Text agieren die meisten Menschen finanziell nicht vernünftig, weil …",
+   "optionen": [
+    "sie nicht wissen können, was jeweils die beste Entscheidung ist.",
+    "für jeden Menschen andere wirtschaftliche Voraussetzungen bestehen."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Außerdem ist der Mensch ^nicht in der Lage, jede Situation immer allumfassend wahrzunehmen und zu beurteilen^, wie es ein allwissender Homo Oeconomicus könnte …“"
+    }
+   ]
+  },
+  {
+   "frage": "Laut Text führt intuitives und natürliches Handeln im ökonomischen Kontext …",
+   "optionen": [
+    "zu ethisch bedenklichen Entscheidungsfindungen.",
+    "eher nicht zum rational angemessensten Handeln."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„So übernimmt die Intuition, wenn eine Entscheidung zu komplex ist, um sie ^kognitiv und rational zu fällen^.“"
+    }
+   ]
+  }
+ ]
+}

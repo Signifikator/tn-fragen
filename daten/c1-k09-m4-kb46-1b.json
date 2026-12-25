@@ -1,0 +1,54 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 46 (130), Aufgabe 1b",
+ "titel": "Bedingungsloses Grundeinkommen – Wer äußert das?",
+ "hinweis": "Du liest in einer Fachzeitschrift Beiträge von Wissenschaftlerinnen und Wissenschaftlern. Wähle bei jeder Aussage: Wer äußert das? Zwei Aussagen passen nicht (im Buch schreibst du dann 0). Das Beispiel 0 ist hier nicht dabei.",
+ "liste": [
+  "Asya Cetin (Soziologin)",
+  "Leopold Huber (Wirtschaftsberater)",
+  "Mara Lorusso (Institut für Wirtschaftsforschung)",
+  "niemand – die Aussage passt zu keinem Beitrag"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "0"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Die wirtschaftliche Lage der Menschen spielt beim bedingungslosen Grundeinkommen keine Rolle.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Möglicherweise sinkt durch das Grundeinkommen die Arbeitsmoral.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "3. Stigmatisierung von Personen fällt durch das Grundeinkommen weg.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Durch ein bedingungsloses Grundeinkommen würde die Inflation steigen.",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "5. Die finanzielle Unterstützung würde den Menschen mehr Freiheiten geben.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "6. Die Umsetzung hätte massive Steuererhöhungen zur Folge.",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "7. Die Finanzierung des Grundeinkommens ist nicht geklärt.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

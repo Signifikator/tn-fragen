@@ -1,0 +1,66 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 43 (127), Aufgabe 2e",
+ "titel": "Ein Anrufer in der Radiosendung – Was sagt er?",
+ "hinweis": "Hör einen Anrufer zur Radiosendung (Track 3.23). Stimmt die Aussage über das, was der Anrufer meint?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Der Anrufer meint, dass man auch ohne Wirtschaftswissen eine Meinung zur Politik haben kann.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 3.23:",
+     "text": "„Ich finde es zum einen anmaßend, zu behaupten, dass man ^nicht dazu fähig sein soll, politisch mitzuentscheiden^, nur weil man vielleicht die Zinspolitik der EU nicht versteht. Jeder und jede hat eben Spezialgebiete.“"
+    }
+   ]
+  },
+  {
+   "frage": "Der Anrufer meint, dass es am wichtigsten ist, dass die Entscheidungsträger Bescheid wissen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 3.23:",
+     "text": "„Nicht mal die Profis in Berlin könnten Ihnen da alles erklären. ^Fragen Sie doch mal den Minister – der hat dafür seine Mitarbeitenden.^“"
+    }
+   ]
+  },
+  {
+   "frage": "Der Anrufer meint, dass Kulturpolitik eine größere Rolle spielen sollte.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 3.23:",
+     "text": "„Wenn man sich also mehr für Literatur oder Musik interessiert, ^dann wählt man eben danach, wer die beste Kulturpolitik macht^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Der Anrufer meint, dass Jugendliche kein Interesse am Thema Steuer haben.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 3.23:",
+     "text": "„Wer interessiert sich denn ^mit 16 Jahren dafür^? … Wenn ich etwas lernen soll, ^was mich nicht interessiert, dann lerne ich es auch nicht!^“"
+    }
+   ]
+  },
+  {
+   "frage": "Der Anrufer meint, dass es sehr schwer ist, eine Steuererklärung zu machen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 3.23:",
+     "text": "„Wenn es ^nicht so kompliziert wäre, das Steuersystem zu verstehen und eine korrekte Steuererklärung abzugeben^, wäre allen sicher mehr geholfen.“"
+    }
+   ]
+  }
+ ]
+}

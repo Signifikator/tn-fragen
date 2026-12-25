@@ -1,0 +1,39 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 40 (124), Aufgabe 1d",
+ "titel": "Welcher Effekt wird beschrieben?",
+ "hinweis": "Lies die Beschreibungen und ordne die Effekte aus 1c zu.",
+ "liste": [
+  "Reaktanz-Effekt",
+  "Veblen-Effekt",
+  "Zero-Price-Effekt",
+  "Lippenstift-Effekt"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "fragen": [
+  {
+   "frage": "A: Dieser Konsumeffekt scheint auf den ersten Blick widersprüchlich: Der Preis eines Produkts steigt und trotzdem steigt auch die Nachfrage. Der Grund: Gerade der hohe Preis macht das Objekt zu verlockend, als dass man darauf verzichten wollte – wenn man es sich leisten kann.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "B: In wirtschaftlich unsicheren Zeiten sind die meisten Menschen zu sparsam, um große Anschaffungen zu machen. Trotzdem möchte man sich ab und noch etwas gönnen, was den Absatz kleinerer „Luxusgüter“ antreibt.",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "C: Käufer/innen schlagen eher zu, wenn sie noch etwas umsonst dazubekommen. Dadurch wird oft mehr konsumiert als geplant oder ein teureres (oder schlechteres) Produkt gekauft, um an den „Bonus“ zu kommen. Häufig ist man beim Kauf zu angetan vom Angebot, als dass man es sich entgehen lassen würde.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "D: Der Mensch will selbst entscheiden, was er mag und braucht. Wenn wir gesagt bekommen, dass wir etwas Bestimmtes kaufen sollen, reagieren wir oft mit Trotz und kaufen erst recht nichts. Wir denken zumindest, dass wir zu individuell sind, um auf Werbung hereinfallen zu können.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}
