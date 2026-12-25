@@ -1,0 +1,78 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 169, Aufgabe 3b",
+ "titel": "Ärztemangel? – Richtig oder falsch?",
+ "hinweis": "Lies den Text noch einmal. Welche Aussagen sind richtig, welche falsch? (Die richtige Aussage steht bei den falschen unter „Richtig wäre“.)",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Ältere Menschen haben zunehmend Mühe, eine neue Hausarztpraxis zu finden.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Nicht nur ältere Menschen: ^Immer mehr Bürgerinnen und Bürger^ haben Schwierigkeiten, eine neue Hausarztpraxis zu finden, wenn die vertraute Praxis aus Altersgründen aufgegeben wurde."
+    },
+    {
+     "stelle": "Text, Z. 3–8:",
+     "text": "„Immer mehr Bürgerinnen und Bürger müssen lange auf einen Termin warten oder stehen vor der Schwierigkeit, bei einer neuen Hausarztpraxis unterzukommen, wenn die vertraute Praxis aus Altersgründen aufgegeben wurde.“"
+    }
+   ]
+  },
+  {
+   "frage": "Angesichts der Ärzte-Gesamtzahl kann man von einem Ärztemangel sprechen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Die Gesamtzahl der Ärzte ist ^nicht gesunken^; das Problem ist die ungleiche Verteilung."
+    },
+    {
+     "stelle": "Text, Z. 17–21:",
+     "text": "„… dass in Deutschland entgegen dem ersten Eindruck heute insgesamt ^nicht weniger Ärzte und Ärztinnen tätig sind^. Allerdings besteht ein deutliches Verteilungsungleichgewicht.“"
+    }
+   ]
+  },
+  {
+   "frage": "Ein Problem ist, dass den Studierenden eine Spezialisierung oft attraktiver erscheint.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text, Z. 22–26:",
+     "text": "„Unter Medizinstudierenden geht der Trend deutlich zur ^fachlichen Spezialisierung^ … Die Allgemeinmedizin hingegen ^verliert an Beliebtheit^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "Die Landarztprogramme wollen junge Ärztinnen und Ärzte motivieren, in Bundesländer mit wenig Städten zu kommen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Die Programme wollen den Nachwuchs ^aus städtischen Regionen mit hoher Arztdichte^ in strukturschwache Gebiete locken."
+    },
+    {
+     "stelle": "Text, Z. 31–35:",
+     "text": "„Mit speziellen Landarzt-Programmen … versuchen die Bundesländer daher aktiv Anreize zu setzen, um den Nachwuchs aus ^städtischen Regionen mit hoher Arztdichte wegzulocken^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Beschäftigungsformen mit weniger unternehmerischem Druck werden bei Ärztinnen und Ärzten beliebter.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text, Z. 37–44:",
+     "text": "„Lange Arbeitstage, ökonomische Risiken und zeitfressende Bürokratie schrecken viele von einer eigenen Praxis ab – so zumindest lässt sich der ^Zuwachs an Angestelltenverhältnissen und an familienfreundlicher Teilzeitarbeit^ im Arztberuf interpretieren.“"
+    }
+   ]
+  }
+ ]
+}

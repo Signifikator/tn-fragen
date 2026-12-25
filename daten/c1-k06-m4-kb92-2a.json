@@ -1,0 +1,29 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 92, Aufgabe 2a",
+ "titel": "Kickboxen: Kampfsport mit Köpfchen – Welche Begriffe werden genannt?",
+ "hinweis": "Sieh Szene 2 des Films. Welche Begriffe werden im Film genannt? Kreuze an (mehrere Antworten sind richtig).",
+ "fragen": [
+  {
+   "frage": "Welche Begriffe werden in Szene 2 genannt?",
+   "optionen": [
+    "Disziplin",
+    "Leidenschaft",
+    "Leistungsgrenzen",
+    "Regeln",
+    "Respekt",
+    "Routine",
+    "Selbstbewusstsein",
+    "soziale Kompetenz"
+   ],
+   "richtig": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "belege": []
+  }
+ ]
+}

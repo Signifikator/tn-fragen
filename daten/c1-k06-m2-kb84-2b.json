@@ -1,0 +1,80 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 84, Aufgabe 2b",
+ "titel": "Videosprechstunden – Wer sagt das?",
+ "hinweis": "Hör die Diskussion (Track 2.17) und wähle: Zu wem passt die Aussage? Es gibt jeweils nur eine richtige Lösung.",
+ "liste": [
+  "Frau Dr. Toller",
+  "Herr Nau",
+  "beide",
+  "keiner"
+ ],
+ "marken": [
+  "T",
+  "N",
+  "B",
+  "K"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Es sollten mehr Videosprechstunden für körperlich eingeschränkte Personen eingerichtet werden.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.17:",
+     "text": "Herr Nau: „Ich sehe unser Gesundheitssystem daher in der Pflicht, ^speziell für kranke, alte oder wenig mobile Menschen rascher solche digitalen Behandlungswege zur Verfügung zu stellen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Videosprechstunden sind kostengünstiger als normale Sprechstunden.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.17:",
+     "text": "Herr Nau: „So können durch digitalisierte bürokratische Abläufe Informationen schneller und effizienter fließen, zum Beispiel zwischen Krankenkassen und Kliniken. Und dadurch können ^Kosten gesenkt werden^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Die meisten Menschen haben Probleme mit der benötigten Technik.",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 2.17:",
+     "text": "Frau Dr. Toller: „In der Realität sind doch oft gerade ^die älteren Personen^ nicht gut vertraut mit digitalen Tools und Plattformen.“ – Es geht nur um ältere Personen, nicht um „die meisten Menschen“."
+    }
+   ]
+  },
+  {
+   "frage": "Der Vorteil von Videosprechstunden wird sich besonders in den nächsten Jahren zeigen.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 2.17:",
+     "text": "Herr Nau: „^Längerfristig^ können Videosprechstunden aber viel für das Gesundheitssystem leisten.“ – Frau Dr. Toller: „Digitale Sprechstunden werden bei dieser Entwicklung ^ein Ausweg sein können^, das sehe ich auch.“"
+    }
+   ]
+  },
+  {
+   "frage": "Eine verlässliche Diagnose braucht die persönliche Begegnung und Untersuchung in der Praxis.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 2.17:",
+     "text": "Herr Nau: „Falls es den kleinsten Zweifel an der Diagnose gibt, ^muss man die Patienten zusätzlich in die Praxis kommen lassen^.“ – Frau Dr. Toller: „Als Ärztin möchte ich mit Patienten nicht nur sprechen, sondern auch einen Gesamteindruck bekommen. ^Das geht aber nicht auf dem Monitor.^“"
+    }
+   ]
+  },
+  {
+   "frage": "In der ärztlichen Sprechstunde geht es um mehr als nur die Diagnose.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.17:",
+     "text": "Frau Dr. Toller: „Der Arzt, die Ärztin ist für viele ältere Patienten auch ^eine wichtige Kontaktperson^. Daher ist es gut, wenn wir Mediziner ^eine persönliche Verbindung zu unseren Patienten herstellen^.“"
+    }
+   ]
+  }
+ ]
+}

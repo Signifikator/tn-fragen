@@ -1,0 +1,52 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 170, Aufgabe 1",
+ "titel": "Über Serien sprechen – Welcher Ausdruck passt?",
+ "hinweis": "Welcher Ausdruck passt? Wähle den passenden Ausdruck.",
+ "fragen": [
+  {
+   "frage": "1. Im Mittelpunkt der Handlung … eine Praxis auf dem Land.",
+   "optionen": [
+    "präsentiert sich",
+    "steht"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Der Schauplatz der Serie … den Eindruck einer friedlichen Idylle.",
+   "optionen": [
+    "vermittelt",
+    "thematisiert"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Die Figuren sind … durch Einsatzbereitschaft und Ehrgeiz.",
+   "optionen": [
+    "dargestellt",
+    "charakterisiert"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Eine sehr spannende Folge … um eine missglückte OP.",
+   "optionen": [
+    "dreht sich",
+    "handelt"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Der Erfolg der Serie … ein Zuschauerinteresse an realitätsnahen Themen.",
+   "optionen": [
+    "betont",
+    "offenbart"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

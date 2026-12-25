@@ -1,0 +1,88 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 169, Aufgabe 3a",
+ "titel": "Ärztemangel? Ein widersprüchliches Bild – Welches Wort passt?",
+ "hinweis": "Lies den Artikel „Ärztemangel? Ein widersprüchliches Bild“ (Übungsbuch S. 169). Welches Wort passt?",
+ "fragen": [
+  {
+   "frage": "(1) In der Diskussion ist der Ärztemangel in Deutschland ein Grund zur … .",
+   "optionen": [
+    "Besorgnis",
+    "Vorsorge"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "(2) Hausärztinnen und Hausärzte müssen infolge des Ärztemangels mehr Patienten und Patientinnen … .",
+   "optionen": [
+    "bevorzugen",
+    "betreuen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "(3) Die Beliebtheit des Medizinstudiums und des Arztberufs hat keineswegs … , im Gegenteil.",
+   "optionen": [
+    "abgenommen",
+    "zugenommen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "(4) Die Zahlen zeigen, dass in Deutschland … dem ersten Eindruck heute insgesamt nicht weniger Ärzte und Ärztinnen tätig sind.",
+   "optionen": [
+    "entsprechend",
+    "entgegen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "(5) Unter Medizinstudierenden geht der Trend deutlich zur … Spezialisierung.",
+   "optionen": [
+    "fachlichen",
+    "sachlichen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "(6) Bei den jungen Allgemeinmedizinern gibt es eine klare Vorliebe für eine … Umgebung – kaum jemand möchte noch eine Praxis in strukturschwachen Gebieten übernehmen.",
+   "optionen": [
+    "urbane",
+    "dörfliche"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "(7) Ein weiterer … scheint die in Hausarztpraxen übliche Arbeitsbelastung zu sein.",
+   "optionen": [
+    "Ansatz",
+    "Faktor"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "(8) So zumindest lässt sich der … an Angestelltenverhältnissen und an familienfreundlicher Teilzeitarbeit im Arztberuf interpretieren.",
+   "optionen": [
+    "Rückgang",
+    "Zuwachs"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "(9) Die Gesundheitspolitik muss handeln, um die medizinische … zumindest auf dem bestehenden Niveau zu sichern.",
+   "optionen": [
+    "Verfügbarkeit",
+    "Versorgung"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

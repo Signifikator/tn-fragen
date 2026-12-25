@@ -1,0 +1,107 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 80/81, Aufgabe 1b",
+ "titel": "Körperteile in Redewendungen – Welche Bedeutung passt?",
+ "hinweis": "Ordne die Redewendungen (A–H) den Bedeutungen zu. Hör dann das Radiofeature (Track 2.16) und kontrolliere deine Zuordnung.",
+ "liste": [
+  "Gift und Galle spucken",
+  "den Kopf in den Sand stecken",
+  "sich die Haare raufen",
+  "einen dicken Hals haben",
+  "kein Blatt vor den Mund nehmen",
+  "auf den Zahn fühlen",
+  "den Kopf waschen",
+  "kalte Füße bekommen"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H"
+ ],
+ "fragen": [
+  {
+   "frage": "Bedeutung: jemanden genau befragen, um etwas herauszufinden",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„Bei dem Namen unserer Sendung fängt es ja schon an – ^auf den Zahn gefühlt^. Die Bedeutung kennen Sie sicher: ^eine Sache gründlich untersuchen oder jemanden überprüfen^, so wie eben ein Zahnarzt einen Zahn untersucht und überprüft.“"
+    }
+   ]
+  },
+  {
+   "frage": "Bedeutung: Bedenken bekommen, eine Situation als unangenehm empfinden",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„Was kann man sagen, wenn jemand Bedenken bekommt und eine heikle oder unangenehme Situation vermeiden möchte? Genau, man bekommt ^kalte Füße^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Bedeutung: jemanden scharf kritisieren",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„… seine Frau hätte ihm ^den Kopf gewaschen^ – und zwar nicht mit Shampoo und warmem Wasser, sondern im Sinne der Redewendung: ^Sie hätte ihn scharf kritisiert und geschimpft.^“"
+    }
+   ]
+  },
+  {
+   "frage": "Bedeutung: sich ärgern, wütend sein",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„Die Redewendung, die man gern verwendet, wenn man beschreiben will, dass man sich ärgert und sehr wütend ist: ‚Ich habe so einen Hals!‘ oder ‚ich habe echt ^einen dicken Hals^!‘“"
+    }
+   ]
+  },
+  {
+   "frage": "Bedeutung: heftig schimpfen, rumschreien, cholerisch sein",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„Wenn man aus Wut heftig schimpft und rumschreit, dann spuckt man ^Gift und Galle^. Die bittere Galle wurde bis ins Mittelalter mit cholerischem Zorn assoziiert.“"
+    }
+   ]
+  },
+  {
+   "frage": "Bedeutung: verzweifelt / ratlos sein",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„… Da sagen wir gern ^‚sich die Haare raufen‘^. Heute verwenden wir das nur für Verzweiflung und wenn wir ratlos sind.“"
+    }
+   ]
+  },
+  {
+   "frage": "Bedeutung: die Augen vor der Realität oder einer Gefahr verschließen",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„… würde man manchmal am liebsten ^‚den Kopf in den Sand stecken‘^, damit man die traurige Realität nicht sehen muss.“"
+    }
+   ]
+  },
+  {
+   "frage": "Bedeutung: jemandem offen und ohne Rücksicht die eigene Meinung sagen",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Track 2.16:",
+     "text": "„Und was meinen wir mit ^‚kein Blatt vor den Mund nehmen‘^? Da sagt man einer anderen Person gegenüber offen und ohne Rücksicht die eigene Meinung, auch wenn es peinlich oder verletzend ist.“"
+    }
+   ]
+  }
+ ]
+}

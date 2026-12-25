@@ -1,0 +1,79 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 165, Aufgabe 2b",
+ "titel": "Welches Adjektiv passt nicht?",
+ "hinweis": "Welches Adjektiv passt nicht zum Nomen? Wähle das Adjektiv, das nicht passt.",
+ "fragen": [
+  {
+   "frage": "1. die Entzündung: welches Adjektiv passt nicht?",
+   "optionen": [
+    "bakteriell",
+    "bewusstlos",
+    "chronisch",
+    "eitrig",
+    "leicht"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. der Ausschlag: welches Adjektiv passt nicht?",
+   "optionen": [
+    "bohrend",
+    "fleckig",
+    "juckend",
+    "nässend",
+    "schmerzhaft"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. die Krankheit: welches Adjektiv passt nicht?",
+   "optionen": [
+    "akut",
+    "ansteckend",
+    "behandelbar",
+    "schwindelig",
+    "unheilbar"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "4. die Verletzung: welches Adjektiv passt nicht?",
+   "optionen": [
+    "äußere",
+    "innere",
+    "lebensbedrohlich",
+    "oberflächlich",
+    "viral"
+   ],
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "5. die Operation: welches Adjektiv passt nicht?",
+   "optionen": [
+    "harmlos",
+    "infektiös",
+    "kompliziert",
+    "kosmetisch",
+    "lebensrettend"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. die Behandlung: welches Adjektiv passt nicht?",
+   "optionen": [
+    "ambulant",
+    "medikamentös",
+    "stationär",
+    "therapeutisch",
+    "übertragbar"
+   ],
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}

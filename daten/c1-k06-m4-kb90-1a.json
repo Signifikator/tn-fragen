@@ -1,0 +1,46 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 90, Aufgabe 1a",
+ "titel": "Gespräch im Büro – Was ist dein Eindruck?",
+ "hinweis": "Hör das Gespräch in einem Büro (Track 2.21). Was ist dein Eindruck von diesem Gespräch? Trifft die Aussage zu oder nicht?",
+ "liste": [
+  "trifft zu",
+  "trifft nicht zu"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Frau Walker ist wegen des Gesundheitszustands ihres Kollegen besorgt und mitfühlend.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.21:",
+     "text": "„Sie Armer. Letzte Woche waren Sie ja auch schon beim Arzt. … ^Ist es wieder das Herz?^ … Mein Vater hatte ja auch Herzprobleme, ich kenne das. ^Es ist nicht so einfach, wenn man nicht immer voll belastbar ist^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "Für Herrn Stauding ist das Gespräch in dieser Situation etwas unangenehm.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.21:",
+     "text": "„Hm. … ^Danke, es ist schon okay.^ … Äh nein, ^es ist alles in Ordnung.^ Also dann bis spätestens morgen, Frau Walker. Tschüs.“"
+    }
+   ]
+  },
+  {
+   "frage": "Herr Stauding verhält sich unfreundlich.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.21:",
+     "text": "Herr Stauding bedankt sich und verabschiedet sich höflich: „Danke, es ist schon okay. … ^Also dann bis spätestens morgen, Frau Walker. Tschüs.^“ – Er ist zurückhaltend, aber nicht unfreundlich."
+    }
+   ]
+  }
+ ]
+}

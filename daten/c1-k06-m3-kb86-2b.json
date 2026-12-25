@@ -1,0 +1,71 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 86/87, Aufgabe 2b",
+ "titel": "Serienfieber – Interview: Welche Frage passt zu welcher Antwort?",
+ "hinweis": "Lies die Antworten aus dem Interview mit der Medienexpertin Pia Lutz (Kursbuch S. 87) und ordne die Fragen aus 2a (A–E) zu. Der Interviewtext steht im Kursbuch.",
+ "liste": [
+  "Wie realistisch ist die Darstellung von medizinischem Personal und Kliniken?",
+  "In den letzten Jahrzehnten hat sich der Arztberuf verändert. Sieht man das in den Serien?",
+  "In einigen Szenen wird eine medizinische Fachsprache benutzt, der man als Laie nicht folgen kann. Wie gehen die Fans damit um?",
+  "Sie haben sich wissenschaftlich damit befasst, welches Bild von Ärztinnen und Ärzten in Serien vermittelt wird. Warum sind Arztserien so beliebt?",
+  "Prägt es unser Bild von Ärzten und Kliniken, wenn man häufig solche Serien sieht?"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "fragen": [
+  {
+   "frage": "Antwort 1 (Z. 1–11)",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Interview:",
+     "text": "„Arztserien bieten einfach alles, was gute Unterhaltung braucht. Sie zielen darauf ab, dass in den Begegnungen zwischen Ärzten und Patienten … Dramatik und Konflikte entstehen … Außerdem erfüllen diese Serien unser ^Bedürfnis nach Personen, die man bewundern kann^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "Antwort 2 (Z. 12–21)",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Interview:",
+     "text": "„Je nachdem, ob die Serie als Komödie oder als gefühlsbetonte Unterhaltung angelegt ist oder ob es sich um ein ^wirklichkeitsnäheres Format^ handelt, ist das ganz unterschiedlich. Generell kann man sagen, dass reale Probleme wie Stress und Überlastung … gezeigt werden, aber ^nicht die medizinische Routine^ … Unterhaltung ist in der Serienproduktion am Ende doch wichtiger, als den Berufsalltag realistisch zu präsentieren.“"
+    }
+   ]
+  },
+  {
+   "frage": "Antwort 3 (Z. 22–40)",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Interview:",
+     "text": "„Ja, es gibt zum Beispiel eine Untersuchung des Mediziners Kai Witzel, die zeigt, dass ^Patienten mit einem hohen Konsum an Arztserien mehr Angst vor einer Operation haben^ als andere … So können ^falsche Vorstellungen entstehen^, denn die Patienten mit hohem Serienkonsum glauben häufig, im Fernsehen realistische Eindrücke bekommen zu haben.“"
+    }
+   ]
+  },
+  {
+   "frage": "Antwort 4 (Z. 41–47)",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Interview:",
+     "text": "„Das ist ein bewusst eingesetztes Mittel, durch das die Filmszenen authentischer wirken. Gut gemachte Serien holen sich dafür ^professionelle medizinische Fachberatung^. Als Zuschauer hat man dann das Gefühl, in diese spezielle medizinische Welt einzutauchen. Danach meint man vielleicht sogar, etwas gelernt zu haben. ^Das erhöht den Reiz.^“"
+    }
+   ]
+  },
+  {
+   "frage": "Antwort 5 (Z. 48–58)",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Interview:",
+     "text": "„Ja, und das ist wirklich interessant. Auf den ersten Blick sieht man zum Beispiel, dass heute viel mehr ^Ärztinnen wichtige Rollen^ spielen. ^Der Beruf ist weiblicher geworden^ … Früher ging es außerdem darum, den Arzt als Autorität oder Vaterfigur in Szene zu setzen. Das wird mittlerweile stark in Frage gestellt.“"
+    }
+   ]
+  }
+ ]
+}

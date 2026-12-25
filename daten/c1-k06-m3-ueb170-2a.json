@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 170, Aufgabe 2a",
+ "titel": "Adjektive mit -iv und -ös – Welche Erklärung passt?",
+ "hinweis": "Adjektive mit den Endungen -iv und -ös: Ordne die passende Erklärung zu. (Beispiele wie „präventiv“ gehören zum medizinischen Wortschatz.)",
+ "liste": [
+  "eindringend",
+  "ansteckend",
+  "empfindlich",
+  "vorbeugend",
+  "von Karies befallen",
+  "in eine Vene hinein"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "präventiv",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "kariös",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "sensitiv",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "infektiös",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "intravenös",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "invasiv",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

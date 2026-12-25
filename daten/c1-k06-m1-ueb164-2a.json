@@ -1,0 +1,77 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 164, Aufgabe 2a",
+ "titel": "Beipackzettel – Welches Wort passt?",
+ "hinweis": "Lies die Abschnitte aus dem Beipackzettel und wähle das passende Wort.",
+ "fragen": [
+  {
+   "frage": "(1) Omnimitrin darf nicht eingenommen werden, wenn Sie gegen einen der Bestandteile allergisch sind oder wenn Sie unter Bluthochdruck … .",
+   "optionen": [
+    "erkranken",
+    "leiden",
+    "quälen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "(2) Nehmen Sie dieses Arzneimittel immer genau wie in dieser Packungsbeilage beschrieben bzw. genau nach … Ihres Arztes / Ihrer Ärztin ein.",
+   "optionen": [
+    "Ansage",
+    "Anweisung",
+    "Befehl"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "(3) Die empfohlene … beträgt 3-mal täglich 1 Filmtablette.",
+   "optionen": [
+    "Dosis",
+    "Portion",
+    "Ration"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "(4) Bei einer … Überdosis ist nicht mit schweren Problemen zu rechnen.",
+   "optionen": [
+    "unachtsamen",
+    "vergessenen",
+    "versehentlichen"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "(5) Wie alle Arzneimittel kann auch dieses Arzneimittel Nebenwirkungen haben, die aber nicht bei jeder Person … müssen.",
+   "optionen": [
+    "auftreten",
+    "entstehen",
+    "erscheinen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "(6) Besprechen Sie das bitte mit Ihrem Arzt / Ihrer Ärztin, der / die dann festlegt, wie weiter zu … ist.",
+   "optionen": [
+    "befolgen",
+    "verfahren",
+    "verhandeln"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "(7) Bewahren Sie dieses Arzneimittel für Kinder … auf.",
+   "optionen": [
+    "unantastbar",
+    "unnahbar",
+    "unzugänglich"
+   ],
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}
