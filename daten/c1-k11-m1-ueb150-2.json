@@ -1,0 +1,60 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 150 (148), Aufgabe 2",
+ "titel": "An der Uni – Was passt zusammen?",
+ "hinweis": "Welches Verb passt zu welchem Ausdruck? Ordne zu.",
+ "liste": [
+  "überweisen",
+  "erfüllen",
+  "beantragen",
+  "immatrikulieren / einschreiben",
+  "abgeben",
+  "besuchen",
+  "setzen lassen"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "fragen": [
+  {
+   "frage": "1. die Zulassungsvoraussetzungen",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. sich an einer Uni",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "3. den Semesterbeitrag",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. eine Förderung",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "5. sich auf die Warteliste",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "6. eine Vorlesung",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "7. eine Hausarbeit",
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}

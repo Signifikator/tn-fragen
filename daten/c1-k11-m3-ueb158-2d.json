@@ -1,0 +1,60 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 158 (156), Aufgabe 2d",
+ "titel": "Überschriften den Abschnitten zuordnen",
+ "hinweis": "Ordne die Überschriften den passenden Abschnitten des Textes im Buch (S. 157) zu.",
+ "liste": [
+  "Abschnitt 1",
+  "Abschnitt 2",
+  "Abschnitt 3",
+  "Abschnitt 4",
+  "Abschnitt 5",
+  "Abschnitt 6",
+  "Abschnitt 7"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "fragen": [
+  {
+   "frage": "A Das Gedankenexperiment Silicon Brain",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "B Bedeutung des Zwillingsparadoxons in der Relativitätstheorie",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "C Gedankenexperimente als Denkhilfe bei ethischen Aspekten",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "D Ein Gedankenexperiment zum Aspekt Zeit",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "E Entwicklung eines künstlichen Netzwerks",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "F Nutzen von Gedankenspielen",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "G Das menschliche Gehirn verstehen",
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}

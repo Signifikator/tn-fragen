@@ -1,0 +1,76 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 74 (158), Aufgabe 2d",
+ "titel": "Welche neuen Aspekte sprechen die Studierenden an?",
+ "hinweis": "Du hörst Teil 3 der Gesprächsrunde (Track 4.17). Welche Aspekte kommen vor, welche nicht?",
+ "liste": [
+  "kommt vor",
+  "kommt nicht vor"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "eigene Stellungnahmen",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.17:",
+     "text": "„Ich habe beobachtet, dass man hier in den Diskussionen ^immer eine eigene Meinung haben muss^. Aber ist das wirklich nötig?“"
+    }
+   ]
+  },
+  {
+   "frage": "Gruppenarbeit",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.17:",
+     "text": "Dieser Aspekt kommt im Hörtext nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "Nutzen von Diskussionen an der Uni",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.17:",
+     "text": "„Ich frage mich, ob ^das Diskutieren wirklich immer der beste Weg ist, um zu lernen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Direktheit und Kritik in Diskussionen",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.17:",
+     "text": "„… die Deutschen ^diskutieren manchmal hart^, die sagen zum Beispiel: ‚Entschuldigung, da muss ich direkt widersprechen!‘“"
+    }
+   ]
+  },
+  {
+   "frage": "Probleme beim wissenschaftlichen Schreiben",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 4.17:",
+     "text": "Dieser Aspekt kommt im Hörtext nicht vor."
+    }
+   ]
+  },
+  {
+   "frage": "unterschiedliche Lehr- und Lerntraditionen",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 4.17:",
+     "text": "„… in den unterschiedlichen Bildungssystemen gibt es ^unterschiedliche Lernkulturen und Lehrkulturen^. Das sind alles unterschiedliche Wege zum gleichen Ziel.“"
+    }
+   ]
+  }
+ ]
+}

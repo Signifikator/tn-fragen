@@ -1,0 +1,61 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 151 (149), Aufgabe 5b",
+ "titel": "Welches Wort passt?",
+ "hinweis": "Lies die Gespräche. Welches Wort passt? Im Buch unterstreichst du es.",
+ "fragen": [
+  {
+   "frage": "1. Haben Sie die Befragung schon … ?",
+   "optionen": [
+    "bewiesen",
+    "ausgewertet"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Ja, aber die Ergebnisse scheinen unsere These nicht zu … .",
+   "optionen": [
+    "belegen",
+    "erkennen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Ich halte die … Quelle nicht für vertrauenswürdig.",
+   "optionen": [
+    "angegebene",
+    "angewandte"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Die hat aber bisher noch niemand … .",
+   "optionen": [
+    "befragt",
+    "angezweifelt"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Das Experiment müssen wir noch einmal … .",
+   "optionen": [
+    "aufstellen",
+    "durchführen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. Warum? Wir sind doch nach den international geltenden Standards … .",
+   "optionen": [
+    "durchgegangen",
+    "vorgegangen"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

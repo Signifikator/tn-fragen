@@ -1,0 +1,60 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 78 (162), Aufgabe 2a",
+ "titel": "Einbruch ins Museum – In welcher Reihenfolge?",
+ "hinweis": "Sieh Szene 2 aus „Die Geheimnisse des Trierer Goldschatzes“. In welcher Reihenfolge kommen die Stichpunkte im Film vor? Ordne jedem Stichpunkt seine Position zu.",
+ "liste": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "fragen": [
+  {
+   "frage": "mit Vorschlaghammer auf Panzervitrine schlagen",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "zielstrebig zum Münzkabinett gehen",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Spuren hinterlassen",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "ein Fenster aufbrechen",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "nach vier Minuten flüchten",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "hinter Gittern sitzen",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "über Gerüst ins Museum einsteigen",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

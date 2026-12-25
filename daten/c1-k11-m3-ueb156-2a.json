@@ -1,0 +1,61 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 156 (154), Aufgabe 2a",
+ "titel": "Aktivische und passivische Nomen-Verb-Verbindungen – Welcher Satz gibt die Bedeutung korrekt wieder?",
+ "hinweis": "Markiere im Buch die Nomen-Verb-Verbindungen. Welcher Satz, a oder b, gibt die Bedeutung korrekt wieder?",
+ "fragen": [
+  {
+   "frage": "1. Bei dieser Studie sind die lokalen Akteure weitgehend aus dem Blickfeld geraten.",
+   "optionen": [
+    "Laut der Studie hatten die lokalen Akteure keinen Überblick.",
+    "Die lokalen Akteure sind in der Studie vernachlässigt worden."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Ja, ich habe das Tagungsprogramm zur Kenntnis genommen, aber ich nehme nicht teil.",
+   "optionen": [
+    "Ich habe mir das Tagungsprogramm angesehen, aber ich nehme nicht teil.",
+    "Das Tagungsprogramm wurde jetzt bekannt gegeben, aber ich nehme nicht teil."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Mit ihrem Diskussionspapier ist die Arbeitsgruppe auf Unverständnis gestoßen.",
+   "optionen": [
+    "Das Diskussionspapier der Arbeitsgruppe wurde nicht positiv aufgenommen.",
+    "Die Arbeitsgruppe hat das Diskussionspapier nicht richtig verstanden."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Mit meiner Arbeit möchte ich einen Beitrag zur Beantwortung dieser Frage leisten.",
+   "optionen": [
+    "Ich möchte erreichen, dass diese Frage beantwortet wird.",
+    "Ich möchte daran mitarbeiten, diese Frage zu beantworten."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Die Umweltpolitik der Regierung steht stark in der Kritik.",
+   "optionen": [
+    "Die Umweltpolitik reagiert sehr kritisch auf bestimmte Tendenzen.",
+    "Die Umweltpolitik wird nachdrücklich bemängelt."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. Für solche Untersuchungen müssten größere Ressourcen zur Verfügung stehen.",
+   "optionen": [
+    "Für solche Untersuchungen werden größere Ressourcen bereitgestellt.",
+    "Es wäre wünschenswert, wenn dafür mehr Ressourcen vorhanden wären."
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

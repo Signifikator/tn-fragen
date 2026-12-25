@@ -1,0 +1,46 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 155 (153), Aufgabe 3a",
+ "titel": "Der Hauptteil eines Vortrags – Zu welcher Kategorie passt das Redemittel?",
+ "hinweis": "Ordne die Redemittel den Kategorien zu. Im Buch ergänzt du dann zu jeder Kategorie ein eigenes Redemittel.",
+ "liste": [
+  "Ein Beispiel geben",
+  "Alternativen oder Lösungen vorschlagen"
+ ],
+ "marken": [
+  "B",
+  "A"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Exemplarisch kann ich hier … nennen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Als Ansatzpunkt könnte man … ins Auge fassen.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Als Beispiel für … möchte ich … anführen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Mein Vorschlag ist daher, zukünftig …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Vielleicht wäre zur Kompromissfindung … möglich.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Natürlich fällt einem bei dem Thema … sofort … ein.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

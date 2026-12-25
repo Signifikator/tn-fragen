@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 154 (152), Aufgabe 1",
+ "titel": "Archäologische Arbeit – Was bedeuten die Wörter?",
+ "hinweis": "Ordne zu. Zwei Erklärungen sind Fotos im Buch (E und F).",
+ "liste": [
+  "Reste eines Bauwerks",
+  "Gruppe von Häusern oder Hütten",
+  "das Zeitalter, die Ära, z. B. die Antike, das Mittelalter",
+  "hier: Oberbegriff für Völker oder Ethnien, z. B. die Kelten, die Römer",
+  "Bild E: eine kleine Schaufel",
+  "Bild F: ein Mann sucht mit einem Metalldetektor am Strand"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "1. der Metalldetektor",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "2. die Ruine",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. die Epoche",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "4. die Kultur",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "5. die Siedlung",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. die Schaufel",
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}

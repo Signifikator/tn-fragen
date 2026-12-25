@@ -1,0 +1,60 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 159 (157), Aufgabe 2",
+ "titel": "Logisch argumentieren – Welche Fortsetzung passt?",
+ "hinweis": "Ordne die Redemittel zu.",
+ "liste": [
+  "dass der Grund dafür in der Lerntechnik liegt.",
+  "zwischen akademischen Diskussionen hier und in anderen Ländern?",
+  "weil sie etwas zu pauschal ist.",
+  "vom Aspekt des selbstständigen Denkens?",
+  "dass man das Diskutieren hier oft in der Schule übt?",
+  "was der Grund für dieses Verhalten sein könnte?",
+  "für das Verhalten der Lehrenden an der Uni?"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Habt ihr eine Idee, …",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "2. Ich finde diese Aussage problematisch, …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "3. Ist dieses Beispiel wirklich typisch …",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "4. Ich vermute, …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Müsste man den Aspekt des Wissens vielleicht trennen …",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "6. Seht ihr einen Unterschied …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "7. Könnte das daran liegen, …",
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}

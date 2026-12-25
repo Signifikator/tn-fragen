@@ -1,0 +1,74 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 76 (160), Aufgabe 2c",
+ "titel": "Nach einer Präsentation Fragen stellen und auf Fragen reagieren – Welche Kategorie passt?",
+ "hinweis": "Lies die Redemittel. Im Buch ergänzt du die Kategorien über den vier Kästen. Hier ordnest du jedes Redemittel seiner Kategorie zu.",
+ "liste": [
+  "reagieren, ohne die Antwort zu wissen",
+  "Nachfragen, um Verständnis zu sichern",
+  "kritisch nachfragen",
+  "Zeit zum Nachdenken gewinnen"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "fragen": [
+  {
+   "frage": "Könnten Sie kurz genauer erläutern, wie …?",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Ich finde diesen Punkt nämlich sehr spannend.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Ich würde gern den Punkt … aufgreifen und fragen, ob / wie / warum …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Habe ich Ihre Frage richtig verstanden: Sie zielen darauf ab, dass …?",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Mir ging es vor allem darum, zu zeigen, dass … Aber konkret zu Ihrer Frage: …",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Ich fand Ihre These zu … zwar spannend, bin mir aber nicht sicher, ob … Könnten Sie dazu mehr sagen?",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Zum Punkt … gibt es in der Fachliteratur ja auch andere Ansichten. Könnten Sie erläutern, warum Sie …?",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Ich habe mich bei … gefragt, ob man das auch anders interpretieren kann. Wie sehen Sie das?",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Es hätte hier zu weit geführt, wenn ich … Haben Sie selbst eine Einschätzung dazu?",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Danke für den Hinweis. Eine eindeutige Antwort ist hier schwierig, weil …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Mit … konnte ich mich hier nicht beschäftigen, aber es klingt interessant. Kann jemand dazu etwas beitragen?",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

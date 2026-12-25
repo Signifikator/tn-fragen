@@ -1,0 +1,36 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 158 (156), Aufgabe 2c",
+ "titel": "Gehirnforschung in Jülich – Richtig oder falsch?",
+ "hinweis": "Lies die Aussagen zur Gehirnforschung des Jülicher Teams um Markus Diesmann (Text im Buch, S. 157). Sind sie richtig oder falsch?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Die Idee von Silicon Brain geht über die realen Möglichkeiten der Forschung hinaus.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Die Verbindung von Netzwerken steht im Zentrum des Experiments.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Den Forschenden ist es gelungen, hunderttausend Gehirnzellen herzustellen.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Die Aspekte Bewusstsein und Identität spielen bei der konkreten Forschungsarbeit vorerst keine Rolle.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

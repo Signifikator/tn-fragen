@@ -1,0 +1,86 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 73 (157), Aufgabe 3b",
+ "titel": "Nomen-Verb-Verbindungen – aktivisch oder passivisch?",
+ "hinweis": "Lies die Regeln im Grammatikkasten. Im Buch kreuzt du an und trägst die Satznummern aus 3a ein. Hier wählst du die richtige Information. Die Sätze 1 bis 5 stehen in 3a, die Nomen-Verb-Verbindungen dazu sind ihre Lösung.",
+ "fragen": [
+  {
+   "frage": "Die Bedeutung einer Nomen-Verb-Verbindung ergibt sich aus …",
+   "optionen": [
+    "dem Verb",
+    "dem Nomen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Satz 1: Wir Forschende konkurrieren oft um Forschungsgelder und Forschungsstellen.",
+   "optionen": [
+    "aktivisch",
+    "passivisch"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Nomen-Verb-Verbindung aus 3a:",
+     "text": "in Konkurrenz stehen um"
+    }
+   ]
+  },
+  {
+   "frage": "Satz 2: Welche Themen werden besonders beachtet?",
+   "optionen": [
+    "aktivisch",
+    "passivisch"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Nomen-Verb-Verbindung aus 3a:",
+     "text": "besondere Beachtung finden"
+    }
+   ]
+  },
+  {
+   "frage": "Satz 3: Es muss klarer thematisiert werden, dass das Ideal der Forschungsfreiheit … beschädigt wird.",
+   "optionen": [
+    "aktivisch",
+    "passivisch"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Nomen-Verb-Verbindung aus 3a:",
+     "text": "zur Sprache kommen"
+    }
+   ]
+  },
+  {
+   "frage": "Satz 4: Sie kommen schnell und werden auch schnell wieder vergessen.",
+   "optionen": [
+    "aktivisch",
+    "passivisch"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Nomen-Verb-Verbindung aus 3a:",
+     "text": "in Vergessenheit geraten"
+    }
+   ]
+  },
+  {
+   "frage": "Satz 5: Man hätte dann vielleicht ein topaktuelles Projekt begonnen …",
+   "optionen": [
+    "aktivisch",
+    "passivisch"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Nomen-Verb-Verbindung aus 3a:",
+     "text": "in Angriff nehmen"
+    }
+   ]
+  }
+ ]
+}
