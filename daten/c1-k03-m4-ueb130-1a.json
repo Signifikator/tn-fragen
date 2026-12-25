@@ -1,0 +1,86 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 130, Aufgabe 1a",
+ "titel": "Gender Pay Gap – Wie könnt ihr die markierten Wörter ersetzen?",
+ "hinweis": "Lies die Sätze aus dem Text im Kursbuch (Aufgabe 2a). Wie könntest du die markierten Wörter ersetzen, ohne die Bedeutung zu verändern? Kreuze an. Manchmal passen zwei Möglichkeiten.",
+ "fragen": [
+  {
+   "frage": "Gleichberechtigung ist heute in vielen Bereichen *eine Selbstverständlichkeit*.",
+   "optionen": [
+    "bedingungslos",
+    "logisch",
+    "normal"
+   ],
+   "richtig": [
+    2
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Das Gehalt von Männern und Frauen in Deutschland unterscheidet sich *erheblich*.",
+   "optionen": [
+    "beachtlich",
+    "immens",
+    "erstaunlich"
+   ],
+   "richtig": [
+    0,
+    1
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Und wer nicht Vollzeit arbeitet, hat *in der Regel* auch weniger Aufstiegschancen.",
+   "optionen": [
+    "normalerweise",
+    "insbesondere",
+    "ausnahmslos"
+   ],
+   "richtig": [
+    0
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Auch in der Wissenschaft sind Frauen immer noch *unterrepräsentiert*.",
+   "optionen": [
+    "unverhältnismäßig wenig",
+    "benachteiligt",
+    "weniger vertreten"
+   ],
+   "richtig": [
+    0,
+    2
+   ],
+   "belege": []
+  },
+  {
+   "frage": "So können Betroffene sich in Gehaltsverhandlungen besser *durchsetzen* oder auch gegen ihren Arbeitgeber *klagen*.",
+   "optionen": [
+    "sich behaupten",
+    "etwas erreichen",
+    "sich etablieren",
+    "jammern",
+    "sich beschweren",
+    "prozessieren"
+   ],
+   "richtig": [
+    0,
+    1,
+    5
+   ],
+   "belege": []
+  },
+  {
+   "frage": "Und eine mögliche Ganztagesbetreuung von Kindern sollte heutzutage für alle *zugänglich* sein.",
+   "optionen": [
+    "brauchbar",
+    "geeignet",
+    "verfügbar"
+   ],
+   "richtig": [
+    2
+   ],
+   "belege": []
+  }
+ ]
+}

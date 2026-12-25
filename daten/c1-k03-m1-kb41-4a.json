@@ -1,0 +1,23 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 41, Aufgabe 4a",
+ "titel": "sollen und wollen – In welchen Sätzen vermittelt das Modalverb einen Zweifel?",
+ "hinweis": "Subjektive Bedeutung der Modalverben sollen und wollen: In welchen Sätzen vermittelt das Modalverb einen Zweifel, ob die Aussage wirklich stimmt? Kreuze an.",
+ "fragen": [
+  {
+   "frage": "In welchen Sätzen vermittelt das Modalverb einen Zweifel, ob die Aussage wirklich stimmt?",
+   "optionen": [
+    "Jeder kennt solche Klischees über Berufe: Juristen sollen oft übergenau sein.",
+    "Sie fand mein Verhalten ganz schlimm und meinte, ich sollte es genauso wie sie machen.",
+    "Ich habe mit meiner Tochter viele Gespräche geführt. Man will ja ein guter Vater sein.",
+    "Laut einem Fachbericht sollen sich viele Führungskräfte im Lauf ihrer Karriere charakterlich verändert haben.",
+    "Manchmal sieht man Fälle von sehr berufstypischem Verhalten. Viele wollen dafür schon Beispiele beobachtet haben."
+   ],
+   "richtig": [
+    0,
+    3,
+    4
+   ],
+   "belege": []
+  }
+ ]
+}

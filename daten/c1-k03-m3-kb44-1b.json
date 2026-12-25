@@ -1,0 +1,47 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 44, Aufgabe 1b",
+ "titel": "Wie werde ich glücklich in meinem Job? – Welche These passt zu welchem Abschnitt?",
+ "hinweis": "Lies den Text „Wie werde ich glücklich in meinem Job?“. Welche These aus 1a passt zu welchem Abschnitt? Ordne zu.",
+ "liste": [
+  "Abschnitt A",
+  "Abschnitt B",
+  "Abschnitt C",
+  "Abschnitt D",
+  "Abschnitt E"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "These 1: Wenn man etwas mit großem Engagement macht, verdient man in der Regel auch gut.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "These 2: Du kannst alles werden, wenn du nur willst!",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "These 3: Am Anfang eines erfolgreichen Berufslebens sollte ein konkreter Berufswunsch stehen.",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "These 4: Nur wer Beruf und Berufung verbindet, kann glücklich werden.",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "These 5: Man kann sich jederzeit für einen anderen Beruf entscheiden!",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

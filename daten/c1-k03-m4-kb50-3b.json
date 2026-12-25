@@ -1,0 +1,16 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 50, Aufgabe 3b",
+ "titel": "Schule für Clowns – Was sagt Robert über seine berufliche Entwicklung?",
+ "hinweis": "Sieh Szene 3. Welcher Satz fasst zusammen, was Robert über seine berufliche Entwicklung sagt?",
+ "fragen": [
+  {
+   "frage": "Welcher Satz fasst zusammen, was Robert über seine berufliche Entwicklung sagt?",
+   "optionen": [
+    "Er ist bereits ausgebildeter Zirkusclown und hat in der Schweiz für Kinder gespielt.",
+    "Seit seiner Ausbildung zum Zirkuspädagogen ist er vom Clownspielen fasziniert."
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

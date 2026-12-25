@@ -1,0 +1,68 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 124, Aufgabe 1a",
+ "titel": "Welche Wörter haben eine ähnliche Bedeutung?",
+ "hinweis": "Welche Wörter haben eine ähnliche Bedeutung? Ordne zu. Vier Wörter passen nicht. (Nr. 1 „sorgfältig = präzise“ ist als Beispiel vorgegeben.)",
+ "liste": [
+  "angestrengt",
+  "die Belastbarkeit",
+  "die Charaktereigenschaften",
+  "vielschichtig",
+  "die Formung",
+  "das Handlungsschema",
+  "die Reserve",
+  "das Temperament",
+  "unbemerkt",
+  "uninteressant",
+  "die Zuverlässigkeit"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K"
+ ],
+ "fragen": [
+  {
+   "frage": "unauffällig",
+   "richtig": 8,
+   "belege": []
+  },
+  {
+   "frage": "die Prägung",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "der Vorrat",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "das Verhaltensmuster",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "die Persönlichkeitsmerkmale",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "die Verlässlichkeit",
+   "richtig": 10,
+   "belege": []
+  },
+  {
+   "frage": "komplex",
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}

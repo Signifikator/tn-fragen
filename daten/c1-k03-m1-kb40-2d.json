@@ -1,0 +1,49 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 40, Aufgabe 2d",
+ "titel": "Radiofeature, zweiter Teil – Welche Lösung ist richtig?",
+ "hinweis": "Lies die Aufgaben. Hör dann den zweiten Teil des Features (Track 1.20) und kreuze die richtige Lösung an.",
+ "fragen": [
+  {
+   "frage": "Wie lassen sich Martins Schwierigkeiten erklären, auf die Probleme seiner Tochter angemessen zu reagieren?",
+   "optionen": [
+    "Sein Beruf führt zu mangelnder Flexibilität in unterschiedlichen Lebensbereichen.",
+    "Aufgrund seines Berufs und vermutlich auch aufgrund seiner Persönlichkeit ist Führungsverhalten bei ihm sehr ausgeprägt."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.20:",
+     "text": "„Weil er immer schon gern ein ^Entscheider und Planer^ war, hatte er die Motivation, eine Führungsposition zu erreichen? … Nach einigen Jahren Berufsleben können sich diese Merkmale dann noch etwas verstärken.“"
+    }
+   ]
+  },
+  {
+   "frage": "Vor welchen Herausforderungen steht man, wenn man berufsbedingte Persönlichkeitsveränderungen beweisen möchte?",
+   "optionen": [
+    "Dafür sind aufwändige und langwierige Studien nötig.",
+    "Solche Untersuchungen wären nicht wissenschaftlich fundiert."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.20:",
+     "text": "„Doch wissenschaftlich nachweisen lässt sich diese Prägung nicht leicht. ^Es bräuchte komplexe Untersuchungen über einen Zeitraum von vielen Jahren^, um die berufsbedingte Veränderung einer Person zu erfassen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Warum glaubt Anne nicht, dass ihr Beruf einen besonders starken Einfluss auf sie hat?",
+   "optionen": [
+    "Weil sie eine typische Vertreterin ihrer Berufsgruppe ist.",
+    "Weil sie sich mit vielen Dingen beschäftigt, bei denen ein ganz anderes Verhalten nötig ist."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.20:",
+     "text": "„Und ich mache auch noch so viel andere Sachen, ich bin zum Beispiel Saxophonistin in einer Jazzband. … ^Ich bin sicher nicht nur ein Produkt meines Berufs!^“"
+    }
+   ]
+  }
+ ]
+}

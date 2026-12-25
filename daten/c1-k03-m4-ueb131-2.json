@@ -1,0 +1,83 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 131, Aufgabe 2",
+ "titel": "Redemittel für die Diskussion – Zu welcher Frage passt das Redemittel?",
+ "hinweis": "Welche Redemittel passen zu welcher Frage? Wähle A, B oder C.",
+ "liste": [
+  "A – Was haben Sie Neues zum Thema erfahren?",
+  "B – Wie ist die Situation bei Ihnen?",
+  "C – Welche Lösungen sehen Sie?"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Mir war nicht klar, dass …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Eine Möglichkeit wäre …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Eine mögliche Lösung wäre eventuell …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Bei uns ist die Lage ähnlich, und zwar …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Abhilfe schaffen könnte …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Im Gegensatz zu der im Text beschriebenen Situation ist bei uns …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Als zwingend notwendig sehe ich …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Verglichen mit Deutschland …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Für mich war völlig neu, dass …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Ich wusste bisher nicht, dass …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Man könnte überlegen, ob …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Die momentane Situation ist bei uns …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Überrascht hat mich …",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

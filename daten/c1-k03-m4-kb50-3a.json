@@ -1,0 +1,25 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 50, Aufgabe 3a",
+ "titel": "Schule für Clowns – Was sagt Michael Stuhlmiller über die Grundideen seines Kurses?",
+ "hinweis": "Sieh Szene 2. Was sagt Michael Stuhlmiller über die Grundideen seines Kurses? Kreuze die richtigen Aussagen an.",
+ "fragen": [
+  {
+   "frage": "Was sagt Michael Stuhlmiller über die Grundideen seines Kurses?",
+   "optionen": [
+    "Er möchte seinen Schülern und Schülerinnen Vertrauen in ihre Fähigkeiten vermitteln.",
+    "Jeder bringt genug Fantasie mit, um Clownszenen verwirklichen zu können.",
+    "Es ist sicherlich ein Vorteil, wenn man über besonders viel Fantasie verfügt.",
+    "Flexibilität und Offenheit für andere Rollen und Perspektiven sind ihm wichtig.",
+    "Seine Schülerinnen und Schüler scheitern oft.",
+    "Er findet, dass Misserfolg produktiv sein kann, wenn man nicht aufgibt."
+   ],
+   "richtig": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 131, Aufgabe 4",
+ "titel": "Radio-Interview zum Gender Pay Gap – Stimmt die Aussage?",
+ "hinweis": "Du hörst ein Radio-Interview mit einer Persönlichkeit aus der Wissenschaft (Track 1.17). Wähle bei jeder Aufgabe die richtige Lösung.",
+ "liste": [
+  "stimmt",
+  "stimmt nicht",
+  "dazu wird nichts gesagt"
+ ],
+ "marken": [
+  "s",
+  "n",
+  "x"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Die unterschiedlichen Berechnungen zum Gender Pay Gap kommen zu einem ähnlichen Ergebnis.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.17:",
+     "text": "„Beim bereinigten Gender Pay Gap … Da kommt man dann auch auf ^ganz andere Zahlen^ und die Situation ist nicht mehr so dramatisch.“"
+    }
+   ]
+  },
+  {
+   "frage": "Frau Arslan findet, Schweden und Finnland könnten Deutschland als gute Beispiele dienen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.17:",
+     "text": "„Es gibt natürlich Länder wie Schweden oder Finnland, die schon weiter sind als Deutschland, … Da ^könnte sich Deutschland einiges abschauen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "In vielen EU-Ländern gibt es Gleichstellungsgesetze.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Track 1.17:",
+     "text": "„Ein direkter Vergleich ist aber schwierig, … Länder wie Schweden oder Finnland, … weil sie früher entsprechende Maßnahmen umgesetzt haben.“ – Von Gleichstellungsgesetzen ist nicht die Rede."
+    }
+   ]
+  },
+  {
+   "frage": "Das Entgelttransparenzgesetz sollte laut Professorin Arslan verändert werden.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.17:",
+     "text": "„Bei diesem Gesetz ^muss dringendst nachgebessert werden^, denn sehr viele Frauen arbeiten in kleineren oder mittleren Unternehmen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Frau Arslan hat ihre Erwerbstätigkeit auch schon unterbrochen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.17:",
+     "text": "„Allerdings habe ich aus familiären Gründen auch ^eine Pause in meiner Berufstätigkeit eingelegt^ und war dann zeitweise in Teilzeit beschäftigt.“"
+    }
+   ]
+  },
+  {
+   "frage": "Mehr Männer als Frauen haben einen höheren Abschluss.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.17:",
+     "text": "„Frauen sind heute ^viel besser ausgebildet^ als noch vor zwanzig, dreißig Jahren. … Das sind zwei Prozent mehr als bei den Männern.“"
+    }
+   ]
+  },
+  {
+   "frage": "In besonders stark nachgefragten Berufen ist die Gehaltslücke im Schnitt kleiner.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.17:",
+     "text": "„Man kann sagen, dass die Gehaltsschere ^deutlich weniger in Berufen auseinandergeht, wo es einen besonders hohen Fachkräftemangel gibt^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Der Ausbau der Kinderbetreuung wird wie geplant umgesetzt.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.17:",
+     "text": "„Und dass es nicht genug Erzieher und Erzieherinnen gibt, ist natürlich besonders fatal. Denn so ^kann der von der Bundesregierung beschlossene Ausbau der Kinderbetreuung nicht realisiert werden^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Frau Arslan betont, wie wichtig die Hinterfragung gängiger Rollenklischees ist.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.17:",
+     "text": "„Generell finde ich es aber sehr wichtig, sich wirklich intensiv mit ^festgefahrenen Vorstellungen auseinanderzusetzen^.“"
+    }
+   ]
+  }
+ ]
+}

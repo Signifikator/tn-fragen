@@ -1,0 +1,77 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 123, Aufgabe 4a",
+ "titel": "Welches Verb passt nicht?",
+ "hinweis": "Welches Verb passt nicht zum Nomen? Wähle das Verb, das nicht passt.",
+ "fragen": [
+  {
+   "frage": "Welches Verb passt nicht zu: Chancen?",
+   "optionen": [
+    "ergreifen",
+    "erbringen",
+    "erkennen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: eine Aufgabe?",
+   "optionen": [
+    "übernehmen",
+    "erledigen",
+    "gewährleisten"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: Prozesse?",
+   "optionen": [
+    "errichten",
+    "optimieren",
+    "planen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: ein Berufsziel?",
+   "optionen": [
+    "verfolgen",
+    "bearbeiten",
+    "erreichen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: Entwicklungen?",
+   "optionen": [
+    "unterstützen",
+    "planen",
+    "erledigen"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: ein Projekt?",
+   "optionen": [
+    "feststellen",
+    "abschließen",
+    "starten"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Welches Verb passt nicht zu: Verantwortung?",
+   "optionen": [
+    "tragen",
+    "übernehmen",
+    "finden"
+   ],
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

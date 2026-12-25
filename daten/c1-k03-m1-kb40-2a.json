@@ -1,0 +1,30 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 40, Aufgabe 2a",
+ "titel": "Radiofeature – Welche Zusammenfassung passt am besten?",
+ "hinweis": "Hör den ersten Teil eines Radiofeatures (Track 1.19). Welche Zusammenfassung passt am besten? Kreuze an.",
+ "fragen": [
+  {
+   "frage": "Welche Zusammenfassung passt am besten?",
+   "optionen": [
+    "Im Feature erfährt man, wie bei Routinearbeiten im Berufsalltag immer mehr Sorgfalt entsteht.",
+    "Es geht um die Frage, ob berufliche Verhaltensweisen auch im privaten Bereich übernommen werden.",
+    "Die Sendung zeigt, dass in Klischees über Berufe tiefere Wahrheiten stecken."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Zu 2 (richtig):",
+     "text": "„Die Jahre im Beruf hinterlassen Spuren in unserer Persönlichkeit. … Ist es da nicht naheliegend, dass sich daraus im Laufe der Jahre ^generelle Perspektiven und Verhaltensweisen entwickeln, die sich auch im Privatleben zeigen^?“"
+    },
+    {
+     "stelle": "Zu 1 (falsch):",
+     "text": "„Ich arbeite heute korrekter und sorgfältiger als noch im Studium oder in der Schule.“ – Das ist nur die Aussage einer Person, nicht das Thema des Features."
+    },
+    {
+     "stelle": "Zu 3 (falsch):",
+     "text": "„Steckt ein wahrer Kern in diesen amüsanten Klischees und Anekdoten?“ – Das Feature stellt die ^Frage^, es zeigt keine Antwort."
+    }
+   ]
+  }
+ ]
+}

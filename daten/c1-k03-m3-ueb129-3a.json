@@ -1,0 +1,60 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 129, Aufgabe 3a",
+ "titel": "Kausale und modale Zusammenhänge – Was passt zusammen?",
+ "hinweis": "Kausale und modale Zusammenhänge – Was passt zusammen? Ordne zu.",
+ "liste": [
+  "kann ich mir meinen Arbeitstag frei einteilen.",
+  "indem sie mir Ratschläge und konstruktives Feedback geben.",
+  "weil er mich fordert und erfüllt.",
+  "stehe ich auch immer wieder vor neuen Herausforderungen.",
+  "würde ich aber gern mal in andere Berufe reinschnuppern.",
+  "versuche ich beruflich noch weiterzukommen.",
+  "gibt es selten Konflikte."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "fragen": [
+  {
+   "frage": "Ich arbeite gerne in meinem Beruf, …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Aufgrund meiner flexiblen Arbeitszeiten …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Wegen der guten Atmosphäre unter den Mitarbeitenden …",
+   "richtig": 6,
+   "belege": []
+  },
+  {
+   "frage": "Dadurch, dass ich immer verschiedene Projekte betreue, …",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Meine Vorgesetzten unterstützen mich, …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Durch den Besuch interessanter Fortbildungen …",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "Aus Neugier …",
+   "richtig": 4,
+   "belege": []
+  }
+ ]
+}
