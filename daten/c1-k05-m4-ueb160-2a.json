@@ -1,0 +1,36 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 160, Aufgabe 2a",
+ "titel": "Links- und Rechtsherausstellung – Wozu dient die Information?",
+ "hinweis": "Hör die Beispiele A bis C. Wozu werden die Informationen ganz nach links (L) oder rechts (R) gestellt? Wähle L oder R bei den Aussagen 1 bis 4.",
+ "liste": [
+  "L – ganz nach links gestellt",
+  "R – ganz nach rechts gestellt"
+ ],
+ "marken": [
+  "L",
+  "R"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Um etwas noch einmal präzise zu nennen.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Um etwas besonders zu betonen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Um Missverständnisse zu vermeiden.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Um sofort darüber zu informieren, was das Thema ist.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 155, Aufgabe 2a",
+ "titel": "Eine Stellungnahme schreiben – Welche Funktion haben die Redemittel?",
+ "hinweis": "Welche Funktion haben die Redemittel? Eine Stellungnahme einleiten (E), eine Stellungnahme abschließen (A) oder Argumente verbinden (V)? (Nr. 1 „Am Ende möchte ich als Resümee festhalten, dass …“ = A ist als Beispiel vorgegeben.)",
+ "liste": [
+  "Stellungnahme einleiten (E)",
+  "Stellungnahme abschließen (A)",
+  "Argumente verbinden (V)"
+ ],
+ "marken": [
+  "E",
+  "A",
+  "V"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Derzeit gibt es kontroverse Diskussionen um die Frage: … Daher möchte ich …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Als ersten / weiteren Vorteil / Nachteil kann man … nennen.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Zusammengefasst sprechen die genannten Argumente also eindeutig für / gegen …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Ein wichtigerer / darüber hinausgehender Aspekt ist …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Was mich aber am meisten überzeugt, ist …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Im Folgenden möchte ich zum Thema … Stellung nehmen, weil …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Von allen Argumenten / Gründen halte ich … für besonders wichtig, denn …",
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

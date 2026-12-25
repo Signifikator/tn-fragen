@@ -1,0 +1,63 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 156, Aufgabe 1a",
+ "titel": "Verhalten in Gesprächen – Was macht die Person?",
+ "hinweis": "Hör die Gesprächsausschnitte (Track 1.31). Was macht die Person? Kreuze an.",
+ "fragen": [
+  {
+   "frage": "Gespräch 1: Die Person …",
+   "optionen": [
+    "bleibt stur.",
+    "lenkt ein."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.31:",
+     "text": "„Okay, ich kann deine Perspektive auch nachvollziehen. ^Vielleicht ist die Situation doch nicht ganz so, wie ich zuvor dachte.^“"
+    }
+   ]
+  },
+  {
+   "frage": "Gespräch 2: Die Person …",
+   "optionen": [
+    "pocht auf ihr Recht.",
+    "gibt nach."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.31:",
+     "text": "„Also, ich sehe das überhaupt nicht ein! ^Es steht mir ja nun wirklich zu^, diesen Parkplatz zu nutzen, egal wer hier noch herkommt!“"
+    }
+   ]
+  },
+  {
+   "frage": "Gespräch 3: Die Person …",
+   "optionen": [
+    "möchte etwas auf sich beruhen lassen.",
+    "bleibt beharrlich."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 1.31:",
+     "text": "„Es ist doch auch völlig in Ordnung, unterschiedlicher Meinung zu sein. ^Vielleicht sollten wir das jetzt hier abschließen^ und uns lieber einem anderen Thema zuwenden.“"
+    }
+   ]
+  },
+  {
+   "frage": "Gespräch 4: Die Person …",
+   "optionen": [
+    "ist entgegenkommend.",
+    "will sich durchsetzen."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 1.31:",
+     "text": "„Ich finde trotzdem, ^wir sollten es so machen, wie ich das vorhin schon gesagt habe^. Ich verstehe nicht, was dagegenspricht.“"
+    }
+   ]
+  }
+ ]
+}

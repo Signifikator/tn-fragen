@@ -1,0 +1,95 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 152, Aufgabe 1a",
+ "titel": "Welcher Ausdruck passt nicht in die Reihe?",
+ "hinweis": "Welcher Ausdruck passt nicht in die Reihe? Wähle den Ausdruck, der nicht passt.",
+ "fragen": [
+  {
+   "frage": "Reihe 1: welcher Ausdruck passt nicht?",
+   "optionen": [
+    "laut werden",
+    "ausfallend werden",
+    "sich im Ton vergreifen",
+    "rufen"
+   ],
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 2: welcher Ausdruck passt nicht?",
+   "optionen": [
+    "dienstlich",
+    "beruflich",
+    "persönlich",
+    "geschäftlich"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 3: welcher Ausdruck passt nicht?",
+   "optionen": [
+    "erlauben",
+    "beantragen",
+    "genehmigen",
+    "befürworten"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 4: welcher Ausdruck passt nicht?",
+   "optionen": [
+    "kontrollieren",
+    "überprüfen",
+    "informieren",
+    "überwachen"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 5: welcher Ausdruck passt nicht?",
+   "optionen": [
+    "kündigen",
+    "anmelden",
+    "sich trennen",
+    "entlassen"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 6: welcher Ausdruck passt nicht?",
+   "optionen": [
+    "juristisch",
+    "rechtlich",
+    "unternehmerisch",
+    "gesetzlich"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 7: welcher Ausdruck passt nicht?",
+   "optionen": [
+    "die Überstunden (Pl.)",
+    "die Mehrarbeit",
+    "die Fehlzeiten (Pl.)",
+    "die Sonderschicht"
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Reihe 8: welcher Ausdruck passt nicht?",
+   "optionen": [
+    "der Betriebsrat",
+    "die Gewerkschaft",
+    "das Betriebsklima",
+    "das Arbeitsrecht"
+   ],
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 71, Aufgabe 2a",
+ "titel": "Einführung Tempolimit 130 – Wer sagt was?",
+ "hinweis": "Du hörst die Meinungen von acht Personen zur Einführung eines Tempolimits von 130 (Track 2.11). Welche Aussage (a–j) passt zu welcher Person (Sprecherin / Sprecher 1–8)? Zwei Aussagen passen nicht.",
+ "liste": [
+  "Tempolimits sind ein aktiver Beitrag zum Umweltschutz.",
+  "Das hohe Verkehrsaufkommen sorgt für geringe Geschwindigkeiten.",
+  "Meine vielen Kundenbesuche kann ich mit Tempo 130 kaum erfüllen.",
+  "Tempolimits wurden schon immer und überall überschritten.",
+  "Viele werden zum Rasen ermuntert, wenn es keine Tempolimits gibt.",
+  "Geschwindigkeit bedeutet Fahrspaß und Freude an der Technik.",
+  "Tempo zu reduzieren verringert schwere Unfälle.",
+  "Man sollte in Eigenverantwortung entscheiden können, wie schnell man fährt.",
+  "Tempolimits sorgen für einen flüssigen Verkehr.",
+  "Mit Tempolimits wollen Städte und Länder nur Geld verdienen."
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j"
+ ],
+ "fragen": [
+  {
+   "frage": "Sprecher/in 1",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Track 2.11:",
+     "text": "„Aber aus meiner Erfahrung kann ich sagen, dass ^sich die Leute schon in der Stadt nicht immer an die vorgeschriebene Geschwindigkeit halten^. Viele fahren auch in Ortschaften, sogar in Tempo-30-Zonen, viel zu schnell.“"
+    }
+   ]
+  },
+  {
+   "frage": "Sprecher/in 2",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Track 2.11:",
+     "text": "„Wir lesen doch nun jeden Tag irgendwelche Meldungen von ^schweren Zusammenstößen oder Verkehrsunfällen^ auf den Autobahnen, … Um sich und andere zu schützen, hilft meiner Meinung nach ^nur ein Tempolimit^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Sprecher/in 3",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Track 2.11:",
+     "text": "„Für solche Leute brauchen wir das Tempolimit, … Wenn man denen keine Grenze steckt, dann ist das quasi für die ^wie eine Aufforderung, das Gaspedal voll durchzutreten^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Sprecher/in 4",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Track 2.11:",
+     "text": "„Es gibt ja auch viele Leute wie mich, ^die sportlich fahren wollen und einfach Lust haben, auch mal richtig Gas zu geben^. …“"
+    }
+   ]
+  },
+  {
+   "frage": "Sprecher/in 5",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Track 2.11:",
+     "text": "„Ehrlich gesagt verstehe ich nicht, warum man nicht ^auf das Verantwortungsbewusstsein der Autofahrer vertrauen kann^. … Das sollte man doch selbst wissen, wie schnell oder langsam man fährt.“"
+    }
+   ]
+  },
+  {
+   "frage": "Sprecher/in 6",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.11:",
+     "text": "„Wer schnell fährt, der verbraucht auch viel Benzin oder Diesel und ^erzeugt zudem auch noch viele Schadstoffe^. … dann muss der Staat regeln, dass Geschwindigkeitsbegrenzungen für einen möglichst geringen Spritverbrauch sorgen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Sprecher/in 7",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Track 2.11:",
+     "text": "„… ^Es sind einfach zu viele Autos und LKWs unterwegs.^ Da kann man doch gar nicht mehr richtig aufs Gas treten. … Ich glaube, dass ^die Masse an Fahrzeugen das Tempo schon ganz von alleine nach unten reguliert^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Sprecher/in 8",
+   "richtig": 8,
+   "belege": [
+    {
+     "stelle": "Track 2.11:",
+     "text": "„Es gibt sogar wissenschaftliche Untersuchungen, dass man ^bei Tempo 120 auf Autobahnen am schnellsten vorwärtskommt, weil es weniger Staus gibt^. …“"
+    }
+   ]
+  }
+ ]
+}

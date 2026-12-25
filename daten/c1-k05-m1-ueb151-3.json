@@ -1,0 +1,61 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 151, Aufgabe 3",
+ "titel": "Welches Verb passt?",
+ "hinweis": "Welches Verb passt? Wähle das passende Verb.",
+ "fragen": [
+  {
+   "frage": "Wer eine Straftat …, muss zur Verantwortung gezogen werden.",
+   "optionen": [
+    "begeht",
+    "macht"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Wer gegen das Gesetz …, muss zur Verantwortung gezogen werden.",
+   "optionen": [
+    "verstößt",
+    "missachtet"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Wird man Opfer einer Straftat, sollte man sofort Anzeige …",
+   "optionen": [
+    "erstatten",
+    "melden"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Besteht ein hinreichender Tatverdacht, wird Anklage gegen eine Person … .",
+   "optionen": [
+    "beschuldigt",
+    "erhoben"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Ein Verfahren wird …, wenn es nicht genügend Beweise für eine Straftat gibt.",
+   "optionen": [
+    "eingestellt",
+    "zurückgezogen"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Bei Unsicherheiten in Rechtsfragen sollte man immer einen Anwalt oder eine Anwältin …",
+   "optionen": [
+    "beraten",
+    "konsultieren"
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

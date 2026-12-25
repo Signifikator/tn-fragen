@@ -1,0 +1,47 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 158, Aufgabe 3",
+ "titel": "Bring die Textabschnitte in die richtige Reihenfolge",
+ "hinweis": "Bring die Textabschnitte in die richtige Reihenfolge. Als Wievieltes steht jeder Abschnitt im Text?",
+ "liste": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "marken": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "A: Ein Grund dafür ist sicherlich, dass man darüber nachdenkt, ob man vielleicht auch selbst zum Täter hätte werden können, …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "B: Vergessen darf man bei dem ganzen Hype aber nicht, dass hier Straftätern eine Bühne geboten wird. …",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "C: Das Geschäft mit den dunklen Abgründen der Menschheit floriert. True-Crime-Formate in Wort, Bild und Ton erzielen hohe Auflagen …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "D: Ein weiterer Grund kann auch das Bedürfnis nach Echtheit und Authentizität sein, …",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "E: Sogar Live-Shows gibt es, in denen dann nette, höfliche, gut ausgebildete Menschen sitzen, …",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

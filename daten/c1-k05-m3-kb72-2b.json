@@ -1,0 +1,46 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 72, Aufgabe 2b",
+ "titel": "„Der Klügere gibt nach“ – Wer sagt das?",
+ "hinweis": "Lies die fünf Meinungen im Text „Der Klügere gibt nach“. Wer sagt das? Wähle den Namen.",
+ "liste": [
+  "Cem (Text A)",
+  "Anna (Text B)",
+  "George (Text C)",
+  "Mara (Text D)",
+  "Anton (Text E)"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "fragen": [
+  {
+   "frage": "Wer sagt, dass andere auch kompromissbereiter sind, wenn man selbst nachgibt?",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Wer sagt, dass man durch Nachgeben Gespräche abkürzen kann, die zu nichts führen?",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Wer sagt, dass man Streit unter Freunden vermeiden sollte?",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Wer sagt, dass es manchmal besser ist, Dinge auf sich beruhen zu lassen?",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Wer sagt, dass man im Beruf nur Erfolg hat, wenn man sich auch durchsetzen kann?",
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}

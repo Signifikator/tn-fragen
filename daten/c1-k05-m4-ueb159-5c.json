@@ -1,0 +1,98 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 159, Aufgabe 5c",
+ "titel": "Redemittel für Rezensionen – positiv oder negativ?",
+ "hinweis": "Welche Redemittel drücken eine positive Kritik aus, welche eine negative? Wähle ++ (sehr positiv), + (positiv) oder – (negativ).",
+ "liste": [
+  "++ sehr positiv",
+  "+ positiv",
+  "– negativ"
+ ],
+ "marken": [
+  "++",
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "… ist beeindruckend.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "… ist nur bedingt logisch.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Überzeugt hat mich …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "… bemüht zu viele Klischees.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Zu viele Verallgemeinerungen tragen leider dazu bei, …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Es gelingt … hervorragend, … darzustellen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "… ist eher durchschnittlich.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "… ist auf jeden Fall sehenswert / lesenswert / hörenswert.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "… ist ein Muss für jeden …-Fan.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "… wird langatmig geschildert.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "… ist streckenweise nicht nachvollziehbar.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Die Handlung steuert rasant einem furiosen Finale entgegen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "… hat mich nur mäßig gefesselt.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "… geht unter die Haut.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "… finde ich sehr ansprechend.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Spannung kommt erst spät auf.",
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 156, Aufgabe 3a",
+ "titel": "Folgen ausdrücken – Was passt zusammen?",
+ "hinweis": "Folgen ausdrücken – Was passt zusammen? Ordne zu.",
+ "liste": [
+  "sehen wir uns fast jeden Tag.",
+  "wäre ich frustriert.",
+  "kommt es häufig zu Streit zwischen uns.",
+  "hätten wir im Team auch Probleme.",
+  "bin ich dann schnell gestresst und schlage sofort einen Kompromiss vor."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E"
+ ],
+ "fragen": [
+  {
+   "frage": "Eine Freundin von mir will immer recht haben, folglich …",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Allerdings bin ich ziemlich harmoniebedürftig, also …",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Aber der Kompromiss muss für mich auch passen, andernfalls …",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "Meine Freundin und ich arbeiten auch zusammen, somit …",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "In der Firma verhält sie sich aber ganz anders, sonst …",
+   "richtig": 3,
+   "belege": []
+  }
+ ]
+}

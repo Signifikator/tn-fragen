@@ -1,0 +1,53 @@
+{
+ "quelle": "Kontext C1, Übungsbuch S. 158, Aufgabe 2a",
+ "titel": "Was bedeuten die Ausdrücke?",
+ "hinweis": "Was bedeuten die Ausdrücke? Ordne zu.",
+ "liste": [
+  "in etwas einbezogen sein, Teil von etwas sein",
+  "so tun, als wäre man eine andere Person",
+  "etwas als gerechtfertigt empfinden",
+  "über etwas nachdenken",
+  "innerhalb von kurzer Zeit in großer Menge entstehen",
+  "etwas genau verstehen wollen"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "fragen": [
+  {
+   "frage": "wie Pilze aus dem Boden schießen",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "einer Sache auf den Grund gehen",
+   "richtig": 5,
+   "belege": []
+  },
+  {
+   "frage": "in etwas involviert sein",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "in eine Rolle schlüpfen",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "über etwas reflektieren",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "etwas in Ordnung finden",
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

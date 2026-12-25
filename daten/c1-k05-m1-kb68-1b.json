@@ -1,0 +1,64 @@
+{
+ "quelle": "Kontext C1, Kursbuch S. 68, Aufgabe 1b",
+ "titel": "Rechte und Pflichten – Welche Aussagen sind richtig?",
+ "hinweis": "Hör den Radiobeitrag mit Rechtsanwältin Carina Corelli (Track 2.08). Welche Aussagen sind richtig? Kreuze an. (Im Kurs korrigierst du die falschen Aussagen; die richtige Aussage steht hier unter „Richtig wäre“.)",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Mitarbeitende dürfen keinen psychischen Belastungen ausgesetzt werden.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.08:",
+     "text": "„Alle Beschäftigten müssen nach den Vorschriften des Arbeitsgesetzes behandelt werden, und dazu gehört auch, ^sie vor Gesundheitsgefahren am Arbeitsplatz zu schützen. Das gilt auch für psychische Belastungen^, die zum Beispiel durch Schikanen entstehen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Dienstliche Rechner und Accounts dürfen regelmäßig kontrolliert werden.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Dienstliche Rechner und Accounts dürfen ^nur nach Ankündigung^ kontrolliert werden."
+    },
+    {
+     "stelle": "Track 2.08:",
+     "text": "„Es darf also zum Beispiel ^niemand ohne Ankündigung^ einfach die Accounts der Firma auf private Nutzung überprüfen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Kurzfristig erkrankten Mitarbeitenden kann nicht einfach gekündigt werden.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Track 2.08:",
+     "text": "„Wer gelegentlich eine Grippe oder ab und zu einen Infekt hat, ^muss keine Angst vor einer Kündigung haben^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Bei unfairer Behandlung sollten Arbeitnehmer nicht gleich das Gespräch mit Vorgesetzten oder Betriebsrat suchen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Richtig wäre:",
+     "text": "Bei unfairer Behandlung sollten Arbeitnehmer ^rechtzeitig das Gespräch suchen^."
+    },
+    {
+     "stelle": "Track 2.08:",
+     "text": "„Wenn Sie sich überlastet oder unfair behandelt fühlen, ^sollten Sie rechtzeitig das Gespräch mit den betroffenen Personen suchen^ und Ihre Position darstellen. … In größeren Firmen gibt es auch einen Betriebsrat, ^an den Sie sich wenden können^.“"
+    }
+   ]
+  }
+ ]
+}
