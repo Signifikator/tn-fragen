@@ -1,0 +1,132 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 7 · S.178 · Aufgabe A2a (Track 24)",
+ "titel": "Musik und neue Medien",
+ "hinweis": "Hör das Experteninterview (Track 24). Stimmt die Aussage, stimmt sie nicht, oder sagt der Text nichts dazu? Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "liste": [
+  "stimmt",
+  "stimmt nicht",
+  "dazu wird nichts gesagt"
+ ],
+ "fragen": [
+  {
+   "frage": "Die Dauer des aktiven Musikhörens am Tag beträgt im Schnitt zweieinhalb Stunden.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Zu den zweieinhalb Stunden zählt aber ^aktives und passives Hören^ …"
+    }
+   ]
+  },
+  {
+   "frage": "Musik mit 120 Schlägen pro Minute ist fürs Laufen besonders geeignet.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… dass Musik, die 120 beats per minute hat, ^die perfekte Begleitmusik fürs Laufen^ ist …"
+    }
+   ]
+  },
+  {
+   "frage": "Der Anteil der Streamingdienste am Musikkonsum ist in den letzten Jahren stabil geblieben.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Die Hälfte unseres Musikkonsums läuft über Streamingdienste – ^Tendenz steigend^."
+    }
+   ]
+  },
+  {
+   "frage": "Streamingdienste arbeiten mit Algorithmen, die die Vorlieben der Nutzer kennen und nutzen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… das Werbeversprechen vieler Anbieter: ^Unser Algorithmus kennt dich besser als du dich selbst.^"
+    }
+   ]
+  },
+  {
+   "frage": "Wenn man sich aus seiner Komfortzone begibt, kann man ein sehr großes Musikangebot finden.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… wer ^die eigenen Hörgewohnheiten verlässt^, kann ^neue, ganz andere Musik entdecken^."
+    }
+   ]
+  },
+  {
+   "frage": "Künstlerinnen und Künstler kämpfen seit Langem gegen die ungerechte Bezahlung.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Darüber wird im Gespräch nichts gesagt."
+    }
+   ]
+  },
+  {
+   "frage": "Die Musikindustrie bemühte sich von Anfang an, Angebote im Internet zu machen …",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Die Musikindustrie ^hinkte dieser Entwicklung hinterher^."
+    }
+   ]
+  },
+  {
+   "frage": "Wenn ein Titel unter 30 Sekunden angehört wird, bekommen die Künstler kein Geld.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Ein Titel gilt als gestreamt, ^wenn er mehr als 30 Sekunden gehört wird^."
+    }
+   ]
+  },
+  {
+   "frage": "Vor allem nicht so bekannte Bands haben früher mehr verdient als heute.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Unterschiedliche Einkommen^ der Künstlerinnen und Künstler ^gab es früher auch schon^. Wenn eine Band nicht genug CDs verkauft hat …, hat sie wenig Geld verdient."
+    }
+   ]
+  },
+  {
+   "frage": "Für Dauerhits lohnt sich das Streaminggeschäft.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Vor allem bei ^Dauerhits wie den Christmas-Songs^ … kann das eine ^langfristige Einnahmequelle^ sein."
+    }
+   ]
+  },
+  {
+   "frage": "Wenn man einen Song im Netz hochlädt, erreicht man ein großes Publikum.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Also ^nur einen Song im Netz hochladen – das reicht oft nicht^."
+    }
+   ]
+  },
+  {
+   "frage": "Mithilfe der sozialen Medien betreiben Künstler gezielt Selbstvermarktung.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Viele Musikschaffende lassen Fans ^mithilfe der sozialen Medien^ auch an ihrem Privatleben teilhaben …"
+    }
+   ]
+  }
+ ]
+}

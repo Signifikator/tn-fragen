@@ -1,0 +1,116 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 8 · S.208 · Aufgabe A5b (Track 28)",
+ "titel": "Geistig fit bis ins hohe Alter",
+ "hinweis": "Was meinst du: Ist die Aussage richtig oder falsch? Die Lösung richtet sich nach dem Interview mit Professor Oliver Peters (Track 28). Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Die Leistung des Gehirns lässt nach dem 45. Lebensjahr spürbar nach.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… zumal die Kognition oftmals ^mit 45 Jahren spürbar nachlässt^."
+    }
+   ]
+  },
+  {
+   "frage": "Mithilfe von Medikamenten lassen sich Demenzkrankheiten wirksam bekämpfen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… bis heute gibt es ^kein wirksames Medikament^ gegen Alzheimer oder andere Formen der Demenz."
+    }
+   ]
+  },
+  {
+   "frage": "Nicht bei allen älteren Menschen lässt die Geisteskraft nach.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Aber ^zwanzig Prozent^ der Frauen und Männer scheinen ^gegen diesen Niedergang gefeit^."
+    }
+   ]
+  },
+  {
+   "frage": "Der entscheidende Faktor … sind die Gene.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Die Gene machen bei der Kognition ^ungefähr zehn bis zwanzig Prozent^ aus, der Rest sind Faktoren der Umwelt."
+    }
+   ]
+  },
+  {
+   "frage": "Einen nachgewiesenen Effekt auf die Kognition hat körperliche Bewegung.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… dass ^die körperliche Bewegung eine wesentliche Rolle^ spielt."
+    }
+   ]
+  },
+  {
+   "frage": "Ebenso hilfreich sind Spiele wie Sudoku.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Nur Sudoku spielen hilft wenig.^"
+    }
+   ]
+  },
+  {
+   "frage": "Komplexe Aufgaben wie das Erlernen einer Sprache überfordern das Gehirn im Alter.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… wenn ich etwa eine Reise plane oder ^eine Sprache lerne^, dann habe ich einen Mix, ^der das Gehirn stimuliert^."
+    }
+   ]
+  },
+  {
+   "frage": "Ausbildung und Funktion im Arbeitsleben spielen keine Rolle.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Überproportional viele … ^haben einen sehr hohen Bildungsabschluss^ und hatten auch ^eine hohe Funktion im Arbeitsleben^."
+    }
+   ]
+  },
+  {
+   "frage": "Man kann im hohen Alter seinen Lebensstil ändern und so … beitragen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… dass es sich ^im hohen Alter noch lohnt, den Lebensstil zu ändern^."
+    }
+   ]
+  },
+  {
+   "frage": "Gutes Hören ist für die Erhaltung der geistigen Leistungsfähigkeit wichtig.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Schwerhörigkeit^ gehört nachweislich ^zu den stärksten Risikofaktoren^, eine Demenz zu entwickeln."
+    }
+   ]
+  }
+ ]
+}

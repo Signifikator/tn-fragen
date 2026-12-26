@@ -1,0 +1,52 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 7 · S.190 · Aufgabe A19a (Track 26)",
+ "titel": "Fotoausstellungen",
+ "hinweis": "Hör die Kulturtipps im Radio (Track 26). Wähle die richtige Lösung. Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "fragen": [
+  {
+   "frage": "Die Manipulierbarkeit von Bildern …",
+   "optionen": [
+    "wurde durch Berichte aus Kriegsgebieten wieder in den Mittelpunkt des öffentlichen Interesses gerückt.",
+    "wurde durch den Kriegsverlauf beim Publikum wieder interessant.",
+    "stand schon immer im Mittelpunkt des allgemeinen Interesses."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Die Medienberichterstattung aus Krisen- oder Kriegsgebieten hat aber auch die Diskussion über die Manipulierbarkeit von Bildern ^wieder in den Mittelpunkt des öffentlichen Interesses gerückt^."
+    }
+   ]
+  },
+  {
+   "frage": "Manipulation von Bildern …",
+   "optionen": [
+    "erfolgt immer am Bild selbst.",
+    "ist eine Erfindung der digitalen Fotografie.",
+    "gab es schon früher."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Manipulation hat Methode und Tradition.^ … So ließ beispielsweise ^Stalin^ seinen Kontrahenten Leo Trotzki … von Fotos beseitigen …"
+    }
+   ]
+  },
+  {
+   "frage": "Die Ausstellung …",
+   "optionen": [
+    "will an Beispielen entlang des Alphabets die Grundmuster der Manipulation aufzeigen.",
+    "will 300 verschiedene Arten von Manipulation aufzeigen.",
+    "zeigt nur die wichtigsten Beispiele der Manipulation."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Die Ausstellung zeigt dies ^anhand von Beispielen entlang des Alphabets von A wie Aktuelles bis Z wie Zukunft^."
+    }
+   ]
+  }
+ ]
+}

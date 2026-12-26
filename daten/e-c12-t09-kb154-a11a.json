@@ -1,0 +1,97 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 6 · S.154 · Aufgabe A11a",
+ "titel": "Kindheit und Jugend in der DDR",
+ "hinweis": "Lies den Text „Kindheit und Jugend in der DDR“ (S.154). Steht das im Text? Wähle ja oder nein. Wenn der Text dazu nichts sagt, wähle ×.",
+ "liste": [
+  "ja",
+  "nein",
+  "Der Text sagt dazu nichts."
+ ],
+ "marken": [
+  "ja",
+  "nein",
+  "×"
+ ],
+ "fragen": [
+  {
+   "frage": "Im Mittelpunkt der DDR-Erziehung stand die Erziehung zur Gemeinschaft.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Die Erziehung in der DDR war ^eine Erziehung zum Gruppenmenschen^."
+    }
+   ]
+  },
+  {
+   "frage": "In der DDR gab es ein ganztägiges Betreuungssystem.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "^Die Ganztagsbetreuung war in der DDR üblich.^"
+    }
+   ]
+  },
+  {
+   "frage": "Kinder und Jugendliche in der DDR waren durchweg glücklich.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Darüber sagt der Text nichts."
+    }
+   ]
+  },
+  {
+   "frage": "Nur die Schüler mit den besten Leistungen durften Abitur machen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Die schulischen Leistungen waren natürlich wichtig, ^es wurde aber auch nach Herkunft entschieden^."
+    }
+   ]
+  },
+  {
+   "frage": "Die politische Bildung war ein integraler Bestandteil der Erziehung.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "^Von Anfang an wurde die politische Bildung sehr ernst genommen^ …"
+    }
+   ]
+  },
+  {
+   "frage": "Alle Jungpioniere liebten die Deutsche Demokratische Republik.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Das erste Gebot lautete: „Wir Jungpioniere lieben unsere DDR.“ – Viele sahen aber ^zu Hause westdeutsche Fernsehsender^ und hatten ^zwei Meinungen^."
+    }
+   ]
+  },
+  {
+   "frage": "Kinder und Jugendliche in der DDR lernten intuitiv, nicht überall ihre Meinung zu sagen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "^Schon früh lernten die Kinder in der DDR, mit zwei Meinungen zu leben^, einer öffentlichen und einer privaten Meinung."
+    }
+   ]
+  },
+  {
+   "frage": "In der DDR brauchte man keine Angst vor Arbeitslosigkeit zu haben.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… ^Lehrstellenmangel oder Arbeitslosigkeit waren unbekannt^, Zukunftsängste selten."
+    }
+   ]
+  }
+ ]
+}

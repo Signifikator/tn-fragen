@@ -1,0 +1,67 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 6 · S.168 · Aufgabe B3",
+ "titel": "Quiz: Die Luftbrücke – Hilfe aus den Wolken",
+ "hinweis": "Nutze auch die Informationen aus dem Text „Berlin 1948: Die Luftbrücke“ (S.166). Wähle die richtige Lösung.",
+ "fragen": [
+  {
+   "frage": "Die Luftbrücke dauerte …",
+   "optionen": [
+    "322 Tage.",
+    "122 Tage.",
+    "422 Tage."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "24. Juni 1948 bis 12. Mai 1949 – ^fast ein Jahr^ (322 Tage)."
+    }
+   ]
+  },
+  {
+   "frage": "In welchen Zeitabständen landeten die Flugzeuge in Spitzenzeiten auf den Westberliner Flughäfen?",
+   "optionen": [
+    "alle fünf Minuten",
+    "jede Minute",
+    "alle drei Minuten"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "^Alle zwei bis drei Minuten^ landete eine Maschine … auf einem Westberliner Flughafen."
+    }
+   ]
+  },
+  {
+   "frage": "Wie viele Westberliner mussten aus der Luft versorgt werden?",
+   "optionen": [
+    "etwa eine Million",
+    "etwa zwei Millionen",
+    "etwa drei Millionen"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… alles, was ^über zwei Millionen Menschen^ in Westberlin zum Leben und Arbeiten benötigten."
+    }
+   ]
+  },
+  {
+   "frage": "Was transportierten die Flugzeuge der Westalliierten?",
+   "optionen": [
+    "alles, was zum Leben benötigt wurde",
+    "hauptsächlich Süßigkeiten",
+    "Rosinen und Lebensmittel"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… transportierten ^alles, was … zum Leben und Arbeiten benötigt^ wurde: Milchpulver und Kohlen, … Medikamente und Kleidung …"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 8 · S.226 · Aufgabe B2f (Track 33)",
+ "titel": "Landschaftsarchitekt/-in",
+ "hinweis": "Hör Teil 4 des Podcasts (Track 33). Stimmt die Aussage, stimmt sie nicht, oder sagt der Text nichts dazu? Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "liste": [
+  "stimmt",
+  "stimmt nicht",
+  "dazu wird nichts gesagt"
+ ],
+ "fragen": [
+  {
+   "frage": "In der Landschaftsarchitektur geht es vor allem um Kreativität.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Wem die ^Mischung aus Kreativität, Natur und Organisationsgeschick^ zusagt …"
+    }
+   ]
+  },
+  {
+   "frage": "Sie arbeiten in privaten oder öffentlichen Bereichen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… gestalten ^öffentliche Grünanlagen, private Parks und Gärten^ …"
+    }
+   ]
+  },
+  {
+   "frage": "Eine gute Landschaftsplanung setzt Kenntnisse im Naturschutz voraus.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… Kenntnisse der Pflanzenwelt und … das ^Wissen um Standortbedingungen und Naturschutzmaßnahmen^."
+    }
+   ]
+  },
+  {
+   "frage": "Für die Studienbewerbung muss man eine Gärtnerausbildung nachweisen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… müssen … ein ^mehrmonatiges Praktikum^ … absolvieren. Oft wird ^auch vorab eine Ausbildung … empfohlen^."
+    }
+   ]
+  },
+  {
+   "frage": "Nach dem Studium dürfen alle die Berufsbezeichnung führen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… darf nur von Personen geführt werden, ^die in der Architektenkammer … eingetragen sind^."
+    }
+   ]
+  },
+  {
+   "frage": "Das Studium ist sehr anspruchsvoll.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Darüber wird nichts gesagt."
+    }
+   ]
+  },
+  {
+   "frage": "Zu Beginn verdienen sie vergleichsweise wenig.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… fällt das Einstiegsgehalt ^vergleichsweise niedrig^ aus …"
+    }
+   ]
+  }
+ ]
+}

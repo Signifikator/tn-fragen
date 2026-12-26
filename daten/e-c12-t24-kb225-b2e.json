@@ -1,0 +1,86 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 8 · S.225 · Aufgabe B2e (Track 32)",
+ "titel": "Ingenieur/-in für Umwelttechnik",
+ "hinweis": "Hör Teil 3 des Podcasts (Track 32). Ist die Aussage richtig oder falsch? Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Ziel ist die Reduzierung von Umweltbelastungen und die Entwicklung ressourcenschonender Konzepte.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… stellen so sicher, ^dass Umweltbelastungen vermieden^ und die Entwicklung neuer Konzepte für ^ressourcenschonendere Prozesse^ vorangetrieben werden."
+    }
+   ]
+  },
+  {
+   "frage": "Der Schutz des Menschen vor Schadstoffen hat äußerste Priorität.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… Maßnahmen zum Schutz ^der Umwelt und des Menschen^ vor Schadstoffen, Lärm und anderen negativen Einflüssen … (keine „äußerste Priorität“)"
+    }
+   ]
+  },
+  {
+   "frage": "Erneuerbare Energien, Recycling, Gewässerschutz und Abfallwirtschaft sind Tätigkeitsfelder.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… gehören beispielsweise ^erneuerbare Energien wie Solar- oder Windkraft, das Recycling, der Gewässerschutz sowie das Ver- und Entsorgungswesen^ zu ihren Tätigkeitsbereichen."
+    }
+   ]
+  },
+  {
+   "frage": "Arbeit finden sie in der Regel in großen Chemieunternehmen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Arbeitgeber können ^Industrieunternehmen, Ingenieurbüros, Behörden, Kommunen oder Ministerien^ sein."
+    }
+   ]
+  },
+  {
+   "frage": "Voraussetzung ist ein Hochschulstudium der Mathematik, Chemie oder Physik.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Umwelttechnik bzw. Umweltingenieurwesen^ kann man … studieren. Schwerpunkte … sind Mechanik, Mathematik, Chemie und Physik."
+    }
+   ]
+  },
+  {
+   "frage": "Die Chancen auf dem Arbeitsmarkt sind gut.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Umweltingenieurinnen und -ingenieure ^sind sehr gefragt^ …"
+    }
+   ]
+  },
+  {
+   "frage": "Die Gehaltsskala beginnt bei 4 000 Euro.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… Einstiegsgehälter liegen bei ^mindestens 4 000 Euro^ brutto im Monat."
+    }
+   ]
+  }
+ ]
+}

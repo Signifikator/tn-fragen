@@ -1,0 +1,97 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 8 · S.208 · Aufgabe A5c (Track 28)",
+ "titel": "Geistig fit bis ins hohe Alter",
+ "hinweis": "Hör das Interview mit dem Neurologen Professor Oliver Peters (Track 28). Wähle die richtige Lösung. Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "fragen": [
+  {
+   "frage": "Die bisherige Forschung hat …",
+   "optionen": [
+    "sich auf das erkrankte Gehirn konzentriert.",
+    "bereits gute Resultate bei der Bekämpfung von Demenzkrankheiten erzielt.",
+    "Ursachen und Wirkungen genau beschrieben."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Bisher haben wir eher darauf geschaut, ^was das Gehirn krank macht^."
+    }
+   ]
+  },
+  {
+   "frage": "Bei Untersuchungen konnte festgestellt werden, dass …",
+   "optionen": [
+    "ältere Menschen 80 Prozent ihrer kognitiven Fähigkeiten verlieren.",
+    "bei einem Teil der älteren Menschen die geistige Leistungsfähigkeit erhalten bleibt.",
+    "bei Menschen mit dauerhafter Geisteskraft eine Gehirnhälfte besonders aktiv ist."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Aber ^zwanzig Prozent^ der Frauen und Männer … ^waren trotz ihres Alters noch so schnell im Kopf^, wie sie es vor vielen Jahrzehnten waren."
+    }
+   ]
+  },
+  {
+   "frage": "Körperliche Aktivität …",
+   "optionen": [
+    "spielt eine kleine, aber untergeordnete Rolle im Alterungsprozess des Gehirns.",
+    "trägt zur besseren Durchblutung des Gehirns bei.",
+    "kann Gefäßschäden verursachen."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… dass sportlich aktive Menschen ^gesündere Arterien^ haben. … Gefäßschäden … ^verschlechtert die Durchblutung des Gehirns^."
+    }
+   ]
+  },
+  {
+   "frage": "Der Zusammenhang von sozialen Kontakten und einem geringeren Risiko, an Demenz zu erkranken, …",
+   "optionen": [
+    "ist wissenschaftlich eindeutig belegt.",
+    "wird von der WHO als gegeben angenommen.",
+    "ist ein Irrglaube."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Die ^Weltgesundheitsorganisation (WHO)^ hat … mitgeteilt, ^auch soziale Kontakte würden helfen^, das Gehirn jung zu halten."
+    }
+   ]
+  },
+  {
+   "frage": "Menschen, bei denen die Gehirnleistung nachlässt, …",
+   "optionen": [
+    "leiden darunter selbst am meisten.",
+    "sind oft glücklicher als leistungsfähigere Senioren.",
+    "können dem noch aktiv entgegenwirken."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Nein. … ^es sich im hohen Alter noch lohnt, den Lebensstil zu ändern^."
+    }
+   ]
+  },
+  {
+   "frage": "Zur Erhaltung der geistigen Leistungsfähigkeit …",
+   "optionen": [
+    "können Spiele wie Sudoku einen guten Beitrag leisten.",
+    "eignen sich ausschließlich komplexe Aufgaben wie das Sprachenlernen.",
+    "dient auch der Ausgleich von Hördefiziten."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… sollte man ^selbst kleine Probleme mit dem Hören ausgleichen^, indem man ein Hörgerät benutzt."
+    }
+   ]
+  }
+ ]
+}

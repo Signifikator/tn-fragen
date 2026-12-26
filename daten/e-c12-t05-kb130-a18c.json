@@ -1,0 +1,96 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 5 · S.130 · Aufgabe A18c (Track 21)",
+ "titel": "Gesunde Ernährung bei Kindern – Teil 3",
+ "hinweis": "Hör Teil 3 des Gesprächs (Track 21). Ist die Aussage richtig oder falsch? Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "r",
+  "f"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "Eltern müssen mit ihren Kindern jeden Abend gemeinsam essen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Und ^eine gemeinsame Mahlzeit am Tag, zum Beispiel das gemeinsame Abendessen^, ist von ganz großer Bedeutung …"
+    }
+   ]
+  },
+  {
+   "frage": "Die Werbeindustrie versucht in ihren Werbekampagnen, Kinder als Kunden zu gewinnen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Denn ^Kinder sind die wichtigste Zielgruppe in den milliardenschweren Reklamekampagnen^ der Lebensmittelindustrie."
+    }
+   ]
+  },
+  {
+   "frage": "Von Kartoffelchips bekommt man gute Laune.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Davon wird im Gespräch nichts gesagt – Chips sind nur ^ab und zu … in kleinen Mengen^ erlaubt."
+    }
+   ]
+  },
+  {
+   "frage": "Das Verbot von Fastfood kann eine wirksame Maßnahme gegen Übergewicht sein.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Nein, auf keinen Fall. ^Verbote führen nicht zum gewünschten Erfolg.^"
+    }
+   ]
+  },
+  {
+   "frage": "Kinder sehen jeden Tag 15 Werbespots zu Fastfood, Snacks oder Süßigkeiten.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Im Schnitt sehen Kinder … 15 Werbespots täglich und ^der größte Teil davon^ ist Werbung für Produkte wie Fastfood, Snacks oder Süßigkeiten."
+    }
+   ]
+  },
+  {
+   "frage": "Auch bei Getränken sollte man vorsichtig sein.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Übrigens ^sollte man auch die Getränke nicht vergessen^. Limonade und Cola enthalten in großen Mengen Zucker."
+    }
+   ]
+  },
+  {
+   "frage": "Süßigkeiten können ohne Bedenken verzehrt werden.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Ja natürlich, ^alles in Maßen und kleinen Mengen^."
+    }
+   ]
+  },
+  {
+   "frage": "Man sollte sich mehr Gedanken darüber machen, welche Lebensmittel man einkauft.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Wir würden schon sehr viel weiterkommen, ^wenn wir uns bei der Auswahl der Nahrung mehr Zeit lassen und ab und zu unseren Kopf einsetzen würden^."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 5 · S.125 · Aufgabe A13b (Track 18)",
+ "titel": "Ernährung im Wandel",
+ "hinweis": "Hör das Experteninterview (Track 18). Stimmt die Aussage, stimmt sie nicht, oder sagt der Text nichts dazu? Nach jeder Antwort siehst du die passende Stelle im Hörtext.",
+ "liste": [
+  "stimmt",
+  "stimmt nicht",
+  "dazu wird nichts gesagt"
+ ],
+ "fragen": [
+  {
+   "frage": "In der Sendung wurde schon öfter über Ernährung gesprochen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Wir sprechen in dieser Sendung ^nicht das erste Mal über das Thema Ernährung^."
+    }
+   ]
+  },
+  {
+   "frage": "Als es noch keine Supermärkte gab, war es mit der Vielfalt der Ernährung nicht weit her.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Global betrachtet aber, und jetzt kommt die Überraschung, ^war die Ernährungsvielfalt vor 1910 dreimal so groß wie bei heutigen städtischen Personen^."
+    }
+   ]
+  },
+  {
+   "frage": "Australische Forscherinnen und Forscher haben anhand von Gewebeproben Untersuchungen zur Ernährungsvielfalt durchgeführt.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Dazu haben die australischen Kollegen ^14 000 Gewebeproben heutiger und früherer Menschen untersucht^, beispielsweise aus Haaren und Nägeln."
+    }
+   ]
+  },
+  {
+   "frage": "Im Mittelpunkt der Untersuchungen standen drei Gruppen aus der heutigen Gesellschaft.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "… und ^zur dritten Gruppe gehörten Proben von Menschen, die vor 1910 gelebt haben^."
+    }
+   ]
+  },
+  {
+   "frage": "Moderne Messmethoden erlauben selbst bei sehr alten Gewebeproben genaue Rückschlüsse auf die Ernährung.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Ja, ^mithilfe verschiedener Messverfahren kann man heute genau ermitteln^, aus welchem Teil der Nahrungskette die Ernährung des jeweiligen Menschen stammte …"
+    }
+   ]
+  },
+  {
+   "frage": "Menschen haben sich vor 1910 mehr bewegt als heutige Menschen in Städten.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Über Bewegung wird im Gespräch nicht gesprochen – es geht nur um die Ernährung."
+    }
+   ]
+  },
+  {
+   "frage": "Vor allem in Städten lebende Menschen weisen Defizite bei der Ernährungsvielfalt auf.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "Das heißt, ^die moderne städtische Bevölkerung ist der große Verlierer?^ – ^Richtig.^"
+    }
+   ]
+  },
+  {
+   "frage": "Eine Ursache der schwindenden Vielfalt liegt in den auf maximalen Ertrag gerichteten Produktionsmethoden der modernen Landwirtschaft.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Die moderne Landwirtschaft konzentriert sich auf immer weniger, aber ertragreiche Varianten von Nutzpflanzen und Nutztieren^ und produziert so, global gesehen, immer weniger Vielfalt."
+    }
+   ]
+  },
+  {
+   "frage": "Die Globalisierung selbst wirkt sich nicht negativ auf das Nahrungsangebot aus.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hörtext:",
+     "text": "^Dazu kommen die weltweiten Lieferketten, man kann überall das Gleiche kaufen.^ … und reduziert damit das frische, regionale, spezifische Angebot."
+    }
+   ]
+  }
+ ]
+}

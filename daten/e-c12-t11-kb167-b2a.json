@@ -1,0 +1,97 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 6 · S.167 · Aufgabe B2a",
+ "titel": "Berlin 1948: Die Luftbrücke",
+ "hinweis": "Lies den Text „Berlin 1948: Die Luftbrücke“ (S.166). Wähle die richtige Lösung. Nach jeder Antwort siehst du die passende Stelle im Text.",
+ "fragen": [
+  {
+   "frage": "Westberlin wird im Text beschrieben …",
+   "optionen": [
+    "als ein Gebiet, das zwischen Ost- und Westdeutschland liegt.",
+    "als ein Ort, an dem alle Berliner 1948 DM-Ost erhielten.",
+    "als eine Insel, die von sowjetischen Truppen umgeben ist."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Die Viersektorenstadt lag ^wie eine Insel in der sowjetischen Besatzungszone, umzingelt von sowjetischen Truppen^."
+    }
+   ]
+  },
+  {
+   "frage": "Die Sowjets wollten …",
+   "optionen": [
+    "eine eigenständige Währung für ganz Berlin.",
+    "die Durchsetzung der DM-Ost als Zahlungsmittel in Westberlin.",
+    "die Einführung der DM-West in Westberlin."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… eine neue Währung (DM-Ost), ^die laut sowjetischer Anordnung in ganz Berlin gelten sollte^."
+    }
+   ]
+  },
+  {
+   "frage": "Die Blockade hatte zur Folge, …",
+   "optionen": [
+    "dass die Ostberliner nicht mehr nach Westberlin durften.",
+    "dass die Westberliner aus der Luft versorgt werden mussten.",
+    "dass die Westalliierten ihre Truppen aus Westberlin abzogen."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… mit einer ^Luftbrücke^ … Piloten transportierten alles, ^was über zwei Millionen Menschen in Westberlin zum Leben und Arbeiten benötigten^."
+    }
+   ]
+  },
+  {
+   "frage": "Die Sowjets verhängten eine Blockade, …",
+   "optionen": [
+    "weil sie ganz Berlin in ihren Machtbereich einbeziehen wollten.",
+    "weil sie die Berliner Zufahrtswege besser kontrollieren wollten.",
+    "weil sie den Luftkorridor nicht akzeptierten."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Die Gelegenheit war günstig, ^ganz Berlin in den sowjetischen Machtbereich einzubeziehen^."
+    }
+   ]
+  },
+  {
+   "frage": "Die Westmächte …",
+   "optionen": [
+    "vereinnahmten ganz Berlin.",
+    "gaben kampflos auf.",
+    "hielten der Blockade stand."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… es gelang den Westalliierten, ^die „Festung“ Westberlin ohne Gewaltanwendung zu halten^."
+    }
+   ]
+  },
+  {
+   "frage": "Nach Beendigung der Blockade …",
+   "optionen": [
+    "hatten die Sowjets ihr Ziel erreicht.",
+    "war die Teilung der Stadt Berlin unausweichlich.",
+    "wird Westberlin die Hauptstadt der Bundesrepublik."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… ^eine Spaltung Berlins und Deutschlands konnte damit nicht mehr verhindert werden^."
+    }
+   ]
+  }
+ ]
+}

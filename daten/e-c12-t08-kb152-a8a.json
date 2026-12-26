@@ -1,0 +1,187 @@
+{
+ "quelle": "Erkundungen C1 · Kapitel 6 · S.152 · Aufgabe A8a",
+ "titel": "Berlin 1961: Die Mauer",
+ "hinweis": "Lies den Text „Berlin 1961: Die Mauer“ (S.151). Trifft die Aussage auf Westberlin, auf Ostberlin oder auf beide zu? Nach jeder Antwort siehst du die passende Stelle im Text.",
+ "liste": [
+  "West",
+  "Ost",
+  "West und Ost"
+ ],
+ "marken": [
+  "W",
+  "O",
+  "W+O"
+ ],
+ "fragen": [
+  {
+   "frage": "Planwirtschaft",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Im wirtschaftlich schwächeren ^Ostberlin hielt die Planwirtschaft Einzug^ …"
+    }
+   ]
+  },
+  {
+   "frage": "Hoffnung auf schnellen Abbau der Sperranlagen",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "So dachten ^auch die meisten Ost- und Westberliner^ und hatten … noch die Hoffnung, dass die Mauer eine kurzzeitige Übergangslösung sei …"
+    }
+   ]
+  },
+  {
+   "frage": "Volkspolizei",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… Autofahrer ^von der Volkspolizei^ zurückgewiesen."
+    }
+   ]
+  },
+  {
+   "frage": "Das Erscheinungsbild der Stadt war grell und bunt.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Das äußere ^Erscheinungsbild Westberlins glich^ Mitte der 1950er-Jahre ^einem grellen Farbfoto^ …"
+    }
+   ]
+  },
+  {
+   "frage": "Kurfürstendamm",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Das ^Westberliner Zentrum rund um den Kurfürstendamm^ glitzerte …"
+    }
+   ]
+  },
+  {
+   "frage": "starke Orientierung auf Schwerindustrie",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… die ^in erster Linie auf den Ausbau der Schwerindustrie^ ausgerichtet war …"
+    }
+   ]
+  },
+  {
+   "frage": "Luftbrücke",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "(aus A3: Während der Blockade wurde ^Westberlin^ über die Luftbrücke versorgt.)"
+    }
+   ]
+  },
+  {
+   "frage": "Mangel an Waren des täglichen Bedarfs",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "^Im Ostteil herrschte rationierte Mangelwirtschaft^ …"
+    }
+   ]
+  },
+  {
+   "frage": "brausendes Stadtleben",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… glitzerte mit seinen vielen ^Geschäften, Kinos, Restaurants und Bars^."
+    }
+   ]
+  },
+  {
+   "frage": "getrennte Familien",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Ein … Zaun ^durchschnitt viele Verkehrsverbindungen und Familien^."
+    }
+   ]
+  },
+  {
+   "frage": "Hauptstadt Berlin",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… wogegen ^die Hauptstadt der DDR^ wie ein verblichener Schwarz-Weiß-Film … wirkte."
+    }
+   ]
+  },
+  {
+   "frage": "eingebunden in den Warschauer Pakt",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… fasste ^die DDR-Regierung im Einvernehmen mit den Staaten des Warschauer Pakts^ … den Entschluss …"
+    }
+   ]
+  },
+  {
+   "frage": "stark eingeschränktes Verkehrsnetz seit 1961",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Ein … Zaun ^durchschnitt viele Verkehrsverbindungen^ … ; der S-Bahnverkehr Richtung Westen war eingestellt."
+    }
+   ]
+  },
+  {
+   "frage": "reichhaltiges Angebot an Konsumgütern",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Modemacher, Designer und andere Künstler ^strömten nach Westberlin^. (Im Osten wurde die Konsumgüterbranche vernachlässigt.)"
+    }
+   ]
+  },
+  {
+   "frage": "graues, eintöniges Stadtbild",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… die Hauptstadt der DDR ^wie ein verblichener Schwarz-Weiß-Film^ …"
+    }
+   ]
+  },
+  {
+   "frage": "Abwanderung gut ausgebildeter Arbeitskräfte",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "… weil ^viele gut ausgebildete Arbeitskräfte^ … ^die Flucht in den Westen ergriffen^."
+    }
+   ]
+  },
+  {
+   "frage": "freie soziale Marktwirtschaft",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Zudem ließ ^die freie Marktwirtschaft^ die Teilstadt zwischen Wedding und Wannsee ^aufblühen^."
+    }
+   ]
+  }
+ ]
+}
