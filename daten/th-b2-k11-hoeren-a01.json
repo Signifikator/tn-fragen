@@ -15,52 +15,102 @@
   {
    "frage": "1. Heutzutage werden immer mehr Menschen durch Stress ernsthaft krank.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 1, Einleitung:",
+     "text": "„So zeigen Statistiken: Stressbedingte Erkrankungen, besonders psychische Beschwerden ^haben in den letzten 20 Jahren extrem zugenommen^ – auch in Österreich.“"
+    }
+   ]
   },
   {
    "frage": "2. Stress zu haben ist generell schlecht für den Körper.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 1, Regina Hallmann:",
+     "text": "„Nicht immer bedeutet Stress ein Gefühl, das man so schnell wie möglich reduzieren oder vermeiden muss. Die Wissenschaft unterscheidet nämlich ^guten Stress, sogenannten Eustress, und negativen Stress^ …“"
+    }
+   ]
   },
   {
    "frage": "3. Laut Regina Hallmann besteht sogenannter Distress meist nur für kurze Zeit.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 2, Sprecherin:",
+     "text": "„Bei ^länger andauerndem oder gar chronischem Stress^ kommt es jedoch nach einiger Zeit zu Erschöpfung … Und ^Dauerstress macht letztlich krank^.“ *(Kurz ist nur der positive Stress, Eustress.)*"
+    }
+   ]
   },
   {
    "frage": "4. Mehr als ein Drittel der Menschen in Österreich klagen über zu viel Stress im Job.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 2, Sprecherin:",
+     "text": "„Auf etwa ^39 %^ aller Österreicherinnen und Österreicher trifft das zu. Sie geben an, durch Stress im Job erheblich belastet zu sein.“"
+    }
+   ]
   },
   {
    "frage": "5. Psychische Belastungen sind in Österreich der häufigste Grund, aus dem Arbeitnehmende arbeitsunfähig werden.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 2, Sprecherin:",
+     "text": "„Psychische Erkrankungen sind laut Hauptverband der Sozialversicherungsträger in Österreich ^die Hauptursache für Arbeitsunfähigkeit und Frühpension^.“"
+    }
+   ]
   },
   {
    "frage": "6. Das Arbeitnehmerschutzgesetz setzt seit 2013 körperliche und psychische Belastung gleich.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 3, Sprecherin:",
+     "text": "„Bereits ^seit 2013^ ist das im österreichischen Arbeitnehmer*innenschutzgesetz verankert. Hier ist geregelt, dass unter Gesundheit allgemein ^sowohl die physische als auch die psychische Gesundheit^ zu verstehen ist …“"
+    }
+   ]
   },
   {
    "frage": "7. Arbeitnehmende sind in der Verantwortung, den Stress am Arbeitsplatz möglichst gering zu halten.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 3, Sprecherin:",
+     "text": "„Die Verantwortung für die Verhütung von arbeitsbedingtem Stress liegt … ^beim Arbeitgeber^. Die Arbeitgeber*innen müssen also wirksame Maßnahmen treffen …“"
+    }
+   ]
   },
   {
    "frage": "8. Bei der Firma Allianz erleben Mitarbeitende laut Umfragen wenig Zeitdruck im Arbeitsalltag.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 3, Sprecherin:",
+     "text": "„Aber auch bei der Allianz wünschen sich etwa ^40 % der Mitarbeitenden, für ihre Arbeitsaufgaben mehr Zeit zu haben^.“"
+    }
+   ]
   },
   {
    "frage": "9. Laut Ulrich Schulze können Arbeitnehmende besser mit Stress umgehen, wenn ihre Arbeit wertgeschätzt wird und sie vom Arbeitgeber unterstützt werden.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 3, Ulrich Schulze:",
+     "text": "„Wichtig ist, dass die Mitarbeiterinnen und Mitarbeiter sagen können: … Ich bin mit der Herausforderung nicht allein, sondern ^bekomme Unterstützung^. Meine Arbeitsleistung ^wird anerkannt^ und ich werde fair behandelt.“"
+    }
+   ]
   },
   {
    "frage": "10. Männer und Frauen in Österreich erholen sich am liebsten bei sportlichen Aktivitäten vom Stress in der Arbeit.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 4, Sprecherin:",
+     "text": "„… wobei sich ^Männer bevorzugt sportlich betätigen, Frauen laut Umfragen lieber spazieren gehen oder auch lesen^.“"
+    }
+   ]
   }
  ]
 }

@@ -16,32 +16,62 @@
   {
    "frage": "1. Der Beruf Künstler*in hat keinen guten Ruf.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Steinhof:",
+     "text": "„… bei vielen Menschen heutzutage ist ^das Leben als Künstler eher nicht so gut angesehen^.“"
+    }
+   ]
   },
   {
    "frage": "2. Oft sagen die Menschen, dass man sich von der Kunst nicht finanzieren kann.",
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Herr Klingart:",
+     "text": "„Leider begegne ich häufig ^dem Vorurteil, dass man mit Kunst nicht genug zum Leben verdienen kann^ und nebenbei noch andere Jobs haben muss.“"
+    }
+   ]
   },
   {
    "frage": "3. In den ersten Jahren ist es sehr schwer, mit der eigenen Kunst genug Geld zu verdienen.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Steinhof:",
+     "text": "„Mir war es wichtig, dass ich irgendwann vom Verkauf meiner Bilder leben kann. ^Dafür musste ich hart arbeiten. Es hat gedauert^, aber ich habe es geschafft.“"
+    }
+   ]
   },
   {
    "frage": "4. Genügend gute Verbindungen sind in der Kunstwelt wichtig.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Moderator:",
+     "text": "„Um von der eigenen Kunst leben zu können, muss man ^viele Kontakte haben, gut netzwerken können^ und natürlich mit den Werken ein Publikum ansprechen …“"
+    }
+   ]
   },
   {
    "frage": "5. Für ein wichtiges Ziel ist man bereit, auf viel zu verzichten.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Steinhof:",
+     "text": "„… also habe ich meine ganze Zeit und Energie in die Kunst gesteckt, ^wenig Zeit für Freunde gehabt, keinen Urlaub gemacht, mir nie was Schönes gekauft, aber das war es mir wert^.“"
+    }
+   ]
   },
   {
    "frage": "6. Auch online kann man die eigenen Werke anbieten.",
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Herr Klingart:",
+     "text": "„Außerdem ^verkaufe ich meine Bilder und Skulpturen auf verschiedenen Kunstportalen im Internet^. Besonders seit Corona gibt es da viele Möglichkeiten …“"
+    }
+   ]
   }
  ]
 }

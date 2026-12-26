@@ -11,7 +11,12 @@
     "jeden Fall einer Trollattacke zu erkennen."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag:",
+     "text": "„Wissenschaftlerinnen und Wissenschaftler gehen davon aus, dass jeder rational argumentieren kann, dies ist bei Trollen jedoch nicht der Fall. … Der Leitsatz ‚Trolle bitte nicht füttern‘ ist für Wissenschaftler ^gar nicht so leicht umzusetzen^.“"
+    }
+   ]
   },
   {
    "frage": "2. Was ist an Trollattacken schlecht für die Gesellschaft?",
@@ -21,7 +26,12 @@
     "Eingeschüchterte Forschende vermeiden Diskussionen."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag:",
+     "text": "„Außerdem haben die Trollattacken auch schädliche Auswirkungen auf die öffentliche Meinung … dass ^die Menschen an den Informationen aus der Wissenschaft zweifeln oder sie schlicht nicht glauben^.“"
+    }
+   ]
   },
   {
    "frage": "3. Trolle stellen wissenschaftliche Erkenntnisse zum Beispiel infrage, …",
@@ -31,7 +41,12 @@
     "weil sie von anderen dafür engagiert und finanziert werden."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag:",
+     "text": "„Andere arbeiten ^im Auftrag Dritter^, wie Unternehmen oder Organisationen, die ein Interesse daran haben, bestimmte wissenschaftliche Ergebnisse zu diskreditieren. Die Trolle werden speziell dafür eingesetzt und zum Teil auch ^bezahlt^.“"
+    }
+   ]
   },
   {
    "frage": "4. Trolle attackieren Personen, die …",
@@ -41,7 +56,12 @@
     "sie für bedeutend halten."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag:",
+     "text": "„Im Gegenteil, man könnte sich darüber freuen, dass die Trolle einen selbst als ^wichtige und einflussreiche Person erachten^, andernfalls wäre man für Trolle nicht von Interesse.“"
+    }
+   ]
   },
   {
    "frage": "5. Warum sollte man Trolle blockieren?",
@@ -51,7 +71,12 @@
     "Man bewahrt seine Meinungsfreiheit."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag, Schluss:",
+     "text": "„Der Austausch wird dadurch ^respektvoller, konstruktiver und offener^.“"
+    }
+   ]
   }
  ]
 }

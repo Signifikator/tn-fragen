@@ -16,32 +16,62 @@
   {
    "frage": "1. Frauen sind seltener von Verbrechen betroffen als Männer.",
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Herr Demir:",
+     "text": "„… denn die Statistik sagt, dass ^Männer häufiger Opfer von Straftaten werden als Frauen^.“"
+    }
+   ]
   },
   {
    "frage": "2. Es ist besser, wenn man bestimmte Plätze nicht besucht.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Zügler:",
+     "text": "„Ich finde, es gibt schon Orte, ^die man meiden sollte^, der Clemensplatz ist zum Beispiel so ein Ort.“"
+    }
+   ]
   },
   {
    "frage": "3. Plätze und Orte können so gestaltet werden, dass man sich dort sicherer fühlt.",
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Herr Demir:",
+     "text": "„Ganz anders der Hubertusplatz, der offen und hell ist. … ^Die Stadtarchitektur kann das Sicherheitsgefühl stark beeinflussen.^ … Es gibt schon Pläne, den Clemensplatz komplett neu umzugestalten.“"
+    }
+   ]
   },
   {
    "frage": "4. An sauberen und ordentlichen Orten hält man sich eher an Regeln und Gesetze.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Moderatorin:",
+     "text": "„Es gibt ja auch Studien, die zeigen, dass Menschen an Orten, die schmutzig sind oder wo Fenster kaputt sind, ^eher Straftaten begehen^ als an Orten, die gut gepflegt sind, oder, Herr Demir?“"
+    }
+   ]
   },
   {
    "frage": "5. Man sollte dafür sorgen, dass junge Menschen an eine gute Zukunft für sich glauben.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Zügler:",
+     "text": "„Wichtiger wäre es, ^mehr in unsere Jugend zu investieren, damit sie eine Perspektive haben^ und gar nicht erst kriminell werden.“"
+    }
+   ]
   },
   {
    "frage": "6. Es ist unmöglich, Städte vollständig sicher zu machen.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Moderatorin:",
+     "text": "„Eine ^100%ige Sicherheit wird es aber nie geben^, egal was wir tun.“"
+    }
+   ]
   }
  ]
 }

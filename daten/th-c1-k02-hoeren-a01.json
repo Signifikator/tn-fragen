@@ -11,7 +11,12 @@
     "gelangt beim Waschen von Textilien mit Kunststofffasern in die Umwelt."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 1, Gernot Kaiser:",
+     "text": "„Das größte Problem in dieser Hinsicht ist aber ^der Abrieb von Autoreifen, durch den die meisten Mikroplastikpartikel in den Boden, in Flüsse und Seen und schließlich ins Meer gelangen^.“"
+    }
+   ]
   },
   {
    "frage": "2. Die EU hat ein Gesetz verabschiedet, …",
@@ -21,7 +26,12 @@
     "welches Einwegplastik generell verbietet."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 1, Gernot Kaiser:",
+     "text": "„Ziel der Richtlinie ist es, ^Plastikmüll zu reduzieren^ und so die Umwelt vor einer immer weiterwachsenden Plastikflut zu bewahren.“ *(Verboten ist nur die Herstellung bestimmter Einwegplastikprodukte.)*"
+    }
+   ]
   },
   {
    "frage": "3. Plastikalternativen aus Mais und Kartoffeln …",
@@ -31,7 +41,12 @@
     "enthalten Stoffe, die schlecht für die Gesundheit sind."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 2:",
+     "text": "„Produkte aus Stärke etwa sind nur unter besonderen Bedingungen vollständig kompostierbar. Außerdem ^benötigen sie viel Fläche, Wasser und andere Ressourcen bei der Produktion^.“"
+    }
+   ]
   },
   {
    "frage": "4. Verpackungsmaterialien aus Pilzen …",
@@ -41,7 +56,12 @@
     "sind vollständig kompostierbar."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 2:",
+     "text": "„Mit einem innovativen Verfahren entstehen aus biologischen Abfällen und Pilzen kompostierbare Verpackungsmaterialien … die spätere Verpackung ist ^vollständig kompostierbar^ und kann sogar als Blumenerde verwendet werden.“"
+    }
+   ]
   },
   {
    "frage": "5. Firmen wie Ohoo experimentieren mit Verpackungsmaterial aus Algen, …",
@@ -51,7 +71,12 @@
     "das durch einen speziellen Prozess von Giftstoffen befreit wird."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Abschnitt 2:",
+     "text": "„Das Material ist nach Gebrauch nicht nur biologisch abbaubar, sondern sogar ^zum Verzehr geeignet^.“ *(Ohoo, Verpackung aus Algen)*"
+    }
+   ]
   }
  ]
 }

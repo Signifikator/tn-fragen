@@ -26,32 +26,62 @@
   {
    "frage": "Sprecher / Sprecherin 1",
    "richtig": 4,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Sprecherin 1:",
+     "text": "„Also seien wir mal ehrlich, gäbe es die Frauenquote nicht, hätte sich in vielen Unternehmen … bis heute nicht viel geändert. … ^auch in anderen Bereichen ändert sich immer erst dann etwas, wenn es per Gesetz zur Pflicht wird^ …“"
+    }
+   ]
   },
   {
    "frage": "Sprecher / Sprecherin 2",
    "richtig": 3,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Sprecher 2:",
+     "text": "„Ich muss sagen, dass sich ^der hohe Frauenanteil auszahlt^. Sowohl die Mitarbeiter- als auch die Kundenzufriedenheit ist sehr hoch und die Unternehmensgewinne können sich auch sehen lassen.“"
+    }
+   ]
   },
   {
    "frage": "Sprecher / Sprecherin 3",
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Sprecherin 3:",
+     "text": "„Wenn es eine Frau in eine Spitzenposition schafft, ist sie automatisch dem Verdacht ausgesetzt, dass sie es nur aufgrund der Quote dorthin geschafft hat … Jedenfalls ^wird sie es viel schwerer damit haben^.“"
+    }
+   ]
   },
   {
    "frage": "Sprecher / Sprecherin 4",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Sprecherin 4:",
+     "text": "„Ich bin dafür, die Frauenquote so zu regeln, ^dass sie für wesentlich mehr Unternehmen gilt, als es jetzt der Fall ist^.“"
+    }
+   ]
   },
   {
    "frage": "Sprecher / Sprecherin 5",
    "richtig": 7,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Sprecher 5:",
+     "text": "„… denn Unternehmen sind so gezwungen, Frauen frühzeitig bei ihren Karriereambitionen zu unterstützen … Dazu gehört auch, dass sie ^Mitarbeiterinnen die Vereinbarkeit von Familie und Beruf vereinfachen^, zum Beispiel durch flexiblere Arbeitszeiten …“"
+    }
+   ]
   },
   {
    "frage": "Sprecher / Sprecherin 6",
    "richtig": 5,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Sprecher 6:",
+     "text": "„Meines Erachtens sollten Quoten in Unternehmen keine Rolle spielen. … All dies spricht dafür, ^es den Unternehmen zu überlassen, wie sie ihre Spitzenpositionen besetzen wollen^.“"
+    }
+   ]
   }
  ]
 }
