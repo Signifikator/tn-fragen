@@ -1,0 +1,87 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 11, Aufgabe 5 (Lesen, Goethe-Zertifikat Teil 4)",
+ "titel": "Mit Stress im Job umgehen – Welche Äußerung passt zu welcher Überschrift?",
+ "hinweis": "Du liest acht Meinungsäußerungen (a–h). Welche Äußerung passt zu welcher Überschrift? Eine Äußerung (hier f) passt nicht. Die Äußerung a ist das Beispiel (0 – „Mit viel Bewegung gegen Stress“) und kann nicht noch einmal verwendet werden.",
+ "liste": [
+  "a – Jeremy, Koblenz (Sport gegen Stress; im Heft das Beispiel)",
+  "b – Lola, Bremen (Arbeitsprozess optimieren)",
+  "c – Ada, Hildesheim („Quitting“: nur das tun, wofür man bezahlt wird)",
+  "d – Martin, Treuchtlingen (unrealistische Ziele; besser eine andere Arbeit suchen)",
+  "e – Emilia, Freiberg (Stress ist normal; Karriere erfordert Durchhalten)",
+  "f – Davide, Heidelberg (Stressphasen als Ansporn; Teamzusammenhalt)",
+  "g – Hatice, Bochum (Freunde und Familie, andere Themen)",
+  "h – Isaac, Aachen (Entspannungstechniken lernen)"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Dienst nach Vorschrift statt Karriere um jeden Preis",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Ada: „Man sollte permanenten Leistungsdruck nicht aushalten und mitmachen … ^Quitting^ bedeutet, nur das zu tun, wofür man auch per Vertrag bezahlt wird.“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Immer mehr Menschen sollten richtig entspannen lernen",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Isaac: „… wenn man Entspannungstechniken gelernt hat … Aber kaum jemand kann es sich leisten, Anti-Stress-Seminare zu belegen. Das sollte man ändern.“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Gute Organisation ist alles",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Lola: „Den eigenen Arbeitsprozess zu optimieren und zu strukturieren … mit To-do-Listen, Zeitplänen … hilft, Stress besser standzuhalten.“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Soziale Kontakte helfen beim Stressabbau",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Hatice: „Mit Freunden oder der Familie über ganz andere Themen reden … hilft, den Arbeitsalltag zu vergessen, Kraft zu tanken …“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Ein Jobwechsel ist definitiv besser als Burnout",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Martin: „… Man sollte ein solches Arbeitsumfeld meiden und sich besser eine andere Arbeit suchen.“"
+    }
+   ]
+  },
+  {
+   "frage": "6. Wer beruflichen Erfolg will, muss viel aushalten",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Emilia: „Um am Arbeitsmarkt erfolgreich zu bestehen und Karriere zu machen, muss man mit Druck und Stress umgehen können …“"
+    }
+   ]
+  }
+ ]
+}

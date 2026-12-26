@@ -1,0 +1,47 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 10, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 3)",
+ "titel": "Gespräch über das Leben als Künstlerin und Künstler – Wer sagt das?",
+ "hinweis": "Du hörst im Radio ein Gespräch mit mehreren Personen (nur einmal). Wer sagt das? Das Beispiel (0 – Frau Steinhof) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "a – Moderator",
+  "b – Frau Steinhof",
+  "c – Herr Klingart"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Der Beruf Künstler*in hat keinen guten Ruf.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Oft sagen die Menschen, dass man sich von der Kunst nicht finanzieren kann.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "3. In den ersten Jahren ist es sehr schwer, mit der eigenen Kunst genug Geld zu verdienen.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Genügend gute Verbindungen sind in der Kunstwelt wichtig.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Für ein wichtiges Ziel ist man bereit, auf viel zu verzichten.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. Auch online kann man die eigenen Werke anbieten.",
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

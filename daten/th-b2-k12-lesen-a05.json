@@ -1,0 +1,109 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 12, Aufgabe 5 (Lesen, Goethe-Zertifikat Teil 1)",
+ "titel": "Opfer von Kriminalität werden – Auf wen trifft die Aussage zu?",
+ "hinweis": "Du liest ein Forum, in dem vier Personen über die Auswirkungen von Kriminalität auf ihr Leben schreiben. Die Personen können mehrmals gewählt werden. Das Beispiel (0 – Georg) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "a – Viola",
+  "b – Michael",
+  "c – Georg",
+  "d – Gabriela"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Wer sorgt sich weniger um die eigene Sicherheit als um die der Familie?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Michael: „… dass ich bestohlen werde … Jedenfalls denke ich, dass die Wahrscheinlichkeit sehr gering ist. Viel mehr Angst habe ich, dass ^meine Eltern^ Opfer von Betrügern werden …“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Wem ist es unangenehm, auf Internetbetrug reingefallen zu sein?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Gabriela: „^Es ist mir sehr peinlich^, aber ich bin tatsächlich schon Opfer von Online-Betrügern geworden. Ich habe bei einem Fake-Shop etwas gekauft.“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Wer ist sich sicher, dass niemand ganz von Kriminalität verschont bleibt?",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Viola: „Irgendwann im Leben wird ^jeder mal Opfer von Kriminalität^, davon bin ich überzeugt.“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Wer meint, dass schärfere Gesetze auch negative Folgen haben können?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Gabriela: „… ich möchte auch nicht, dass der Datenschutz gelockert wird oder es durch neue Gesetze noch mehr Möglichkeiten zur Überwachung gibt … Denn auch das hat einen hohen Preis.“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Wen ärgert es, dass zu wenig Täter gefasst werden?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Michael: „Die meisten Fälle werden nie aufgeklärt und den Opfern wird zu wenig geholfen.“"
+    }
+   ]
+  },
+  {
+   "frage": "6. Wer fürchtet sich in bestimmten Gegenden vor Gewaltverbrechen?",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Georg: „… wenn ich in die nächste Großstadt fahre und dort am Bahnhof bin oder mit der U-Bahn fahre, habe ich oft ein ungutes Gefühl.“"
+    }
+   ]
+  },
+  {
+   "frage": "7. Wem sind die Gesetze gegen Cyberkriminalität nicht streng genug?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Michael: „Gerade was Cyberkriminalität angeht, sollte man der Polizei mehr Möglichkeiten geben … und entsprechende ^Gesetze verschärfen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "8. Wer hätte durch Furcht vor Verbrecher weniger Freude im Leben?",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Viola: „Wenn ich so viel Angst hätte, dass mir etwas passieren könnte, dann ^könnte ich das Leben nicht mehr genießen^.“"
+    }
+   ]
+  },
+  {
+   "frage": "9. Für wen kommt ein Leben in der Stadt nicht in Frage?",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Georg: „Nein, in der Stadt ^möchte ich nicht leben^, da hätte ich zu viel Angst.“"
+    }
+   ]
+  }
+ ]
+}

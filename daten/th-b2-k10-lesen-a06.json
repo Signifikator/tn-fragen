@@ -1,0 +1,137 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 10, Aufgabe 6 (Lesen, telc Teil 3)",
+ "titel": "Kunst und Impressionismus – Welcher Info-Text passt zu welcher Situation?",
+ "hinweis": "Im Heft ordnest du den zehn Situationen die passenden Info-Texte (a–l) zu. Du kannst jeden Info-Text nur einmal verwenden. Manchmal gibt es keine Lösung (x).",
+ "liste": [
+  "Kunst für Geflüchtete (Kunst im Quartier e. V. sucht Helferinnen und Helfer)",
+  "Monets Garten – ein Kunsterlebnis der besonderen Art (360°-Erlebnis, Tickets)",
+  "Der ultimative Ratgeber – Handbuch Handy-Videos",
+  "Städtetrip PARIS (Reportage, 52 Minuten)",
+  "Neues Angebot der Stadtbibliothek: „Basteln und Lesen am Dienstag“",
+  "Vorlesepate in einem Kindergarten werden (Seminar)",
+  "Von der Kunst kann man leben (Seminar „Erfolgreich als Künstler/in“)",
+  "Literaturverein „Buchwelten“: Vor-Lesung im Literaturcafé Teelicht",
+  "Reise nach Paris: Spuren der Impressionisten (FAUM)",
+  "Malen wie Pissarro, Monet, Renoir (Malkurs an der VHS)",
+  "Filmkiste: Kids drehen kleine Filme (10 bis 15 Jahre)",
+  "Impressionismus-Sammlung im Museum Barberini",
+  "kein Text passt (x)"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j",
+  "k",
+  "l",
+  "x"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Sie möchten sich über Unterkünfte, Restaurants und sehenswerte Orte in Paris informieren.",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "Städtetrip PARIS: „… Tipps für Unterkünfte, Backpacker bis 5-Sterne-Hotels … sowie kulinarische Highlights …“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Ein Freund möchte lernen, wie er sich als Künstler selbstständig machen kann.",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Seminar ‚Erfolgreich als Künstler/in‘ … Tipps … wie man es schafft, die eigene Kunst zu verkaufen und genug Geld damit zu verdienen.“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Eine Bekannte möchte Juli Zeh gern aus ihrem neusten Buch lesen hören.",
+   "richtig": 12,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "Beim Literaturverein lesen die Mitglieder aus dem Buch von Juli Zeh vor – ^Juli Zeh liest nicht selbst^. Kein Text passt."
+    }
+   ]
+  },
+  {
+   "frage": "4. Ihr Nachbar ist gern künstlerisch tätig und möchte sich ehrenamtlich engagieren.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Der Verein sucht weitere engagierte Helferinnen und Helfer … Malkurse geben … Werke der Geflüchteten organisieren.“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Sie möchten einem Freund, einem Monet-Fan, Tickets für eine Veranstaltung schenken.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Monets Garten … Tickets an allen bekannten Vorverkaufsstellen, im Internet oder direkt vor Ort.“"
+    }
+   ]
+  },
+  {
+   "frage": "6. Ihre Schwester liebt impressionistische Kunst und möchte einen Malkurs machen.",
+   "richtig": 9,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„In diesem Malkurs schauen wir uns gemeinsam die Kunstwerke der Impressionisten … an und lernen anhand ihrer Bilder, wie man Landschaften, Wasser, Himmel … malt.“"
+    }
+   ]
+  },
+  {
+   "frage": "7. Ihre 13-jährige Nichte möchte lernen, wie man mit einer Kamera filmt.",
+   "richtig": 10,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Für Kids zwischen 10 und 15 Jahren … wollen wir gemeinsam kleine Filme mit richtiger Kamera drehen.“"
+    }
+   ]
+  },
+  {
+   "frage": "8. Ein Bekannter möchte noch Paris und Werke berühmter Impressionisten im Original sehen.",
+   "richtig": 8,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Sie lieben die Gemälde der Impressionisten … Monets Frühstück im Grünen und Renoirs Tanz im Moulin de la Galette im Original sehen?“ – Reise nach Paris"
+    }
+   ]
+  },
+  {
+   "frage": "9. Sie möchten kleinen Kindern ehrenamtlich gern vorlesen und wollen sich gut vorbereiten.",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Sie wollen Vorlesepate in einem Kindergarten werden … Sie möchten Ihre Fähigkeiten im Vorlesen üben und verbessern … Vorbereitungsseminar.“"
+    }
+   ]
+  },
+  {
+   "frage": "10. Eine Freundin macht gern Handyvideos und möchte professioneller filmen.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Handbuch Handy-Videos … Smartphone filmen und mehr darüber erfahren wollen, wie man einzelne Szenen am besten filmt …“"
+    }
+   ]
+  }
+ ]
+}

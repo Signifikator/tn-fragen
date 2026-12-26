@@ -1,0 +1,47 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 12, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 3)",
+ "titel": "Gespräch über Sicherheit in der Stadt – Wer sagt das?",
+ "hinweis": "Du hörst im Radio ein Gespräch mit mehreren Personen (nur einmal). Wer sagt das? Das Beispiel (0 – Moderatorin) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "a – Moderatorin",
+  "b – Frau Zügler",
+  "c – Herr Demir"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Frauen sind seltener von Verbrechen betroffen als Männer.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "2. Es ist besser, wenn man bestimmte Plätze nicht besucht.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Plätze und Orte können so gestaltet werden, dass man sich dort sicherer fühlt.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "4. An sauberen und ordentlichen Orten hält man sich eher an Regeln und Gesetze.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Man sollte dafür sorgen, dass junge Menschen an eine gute Zukunft für sich glauben.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. Es ist unmöglich, Städte vollständig sicher zu machen.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 11, Aufgabe 1 (Hören, ÖSD Teil 1)",
+ "titel": "Radiosendung über Stress – richtig oder falsch?",
+ "hinweis": "Du hörst eine Radiosendung zum Thema Stress (zwei Mal). Ist die Aussage richtig (R) oder falsch (F)?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "R",
+  "F"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Heutzutage werden immer mehr Menschen durch Stress ernsthaft krank.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Stress zu haben ist generell schlecht für den Körper.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Laut Regina Hallmann besteht sogenannter Distress meist nur für kurze Zeit.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Mehr als ein Drittel der Menschen in Österreich klagen über zu viel Stress im Job.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Psychische Belastungen sind in Österreich der häufigste Grund, aus dem Arbeitnehmende arbeitsunfähig werden.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Das Arbeitnehmerschutzgesetz setzt seit 2013 körperliche und psychische Belastung gleich.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "7. Arbeitnehmende sind in der Verantwortung, den Stress am Arbeitsplatz möglichst gering zu halten.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "8. Bei der Firma Allianz erleben Mitarbeitende laut Umfragen wenig Zeitdruck im Arbeitsalltag.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "9. Laut Ulrich Schulze können Arbeitnehmende besser mit Stress umgehen, wenn ihre Arbeit wertgeschätzt wird und sie vom Arbeitgeber unterstützt werden.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "10. Männer und Frauen in Österreich erholen sich am liebsten bei sportlichen Aktivitäten vom Stress in der Arbeit.",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

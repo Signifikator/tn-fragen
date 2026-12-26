@@ -1,0 +1,87 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 9, Aufgabe 6 (Lesen, Goethe-Zertifikat Teil 2)",
+ "titel": "Start-ups in Deutschland – Welcher Satz passt in welche Lücke?",
+ "hinweis": "Im Heft ergänzt du die Sätze a–h in den Lücken 1–6 des Artikels. Zwei Sätze passen nicht (hier d und f). Das Beispiel (0) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "Im Osten Deutschlands ist die Gründungsquote von Start-ups vergleichsweise gering.",
+  "Typische Bereiche sind der elektronische Handel, Software oder Finanzen.",
+  "Mit 747 Firmen entstanden 2021 rund 22 Prozent aller neuen Start-ups in der Bundeshauptstadt.",
+  "Der Branchenverband zeigt sich besorgt über die aktuellen Entwicklungen.",
+  "Denn trotz einer sehr guten Forschungslandschaft gelingt der Transfer der Forschungsergebnisse in Geschäftskonzepte in Deutschland oft noch nicht so gut wie in anderen Ländern.",
+  "Darum lassen sich auch hierzulande deutliche Verbesserungen der Bedingungen für Unternehmensgründungen beobachten.",
+  "Nicht jede neue Firma ist also gleich ein Start-up.",
+  "Im Jahr 2021 wurden in Deutschland 3348 neue Start-ups gegründet, elf Prozent mehr als im Jahr davor."
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h"
+ ],
+ "fragen": [
+  {
+   "frage": "Lücke 1",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Ein Start-up, das ist ein innovatives, meist digitales Unternehmen, das ganz neue Geschäftsmodelle entwickelt. [1] Selbstständige Handwerker oder Freiberufler … gehören nicht dazu, denn ihre Firmenkonzepte sind nicht neu.“"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 2",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Start-ups können in allen Branchen vorkommen, werden aber besonders häufig im Technologie- und Internetsektor gegründet. [2] In den letzten Jahren gab es in Deutschland auch viele Neugründungen in den Bereichen Medizin oder Umwelttechnologie.“"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 3",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Die deutsche Start-up-Szene wächst seit Jahren stetig. [3] ‚Start-ups sind die Wirtschaftsmacht der Zukunft‘, so formuliert es der Geschäftsführer …“ – ^wächst stetig^ → ^11 Prozent mehr^"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 4",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… ungenutztes Potenzial, vor allem im Bereich der Gründungen aus Universitäten oder Forschungsinstituten heraus. [4] Hier sollte die Politik die Rahmenbedingungen für junge Unternehmen verbessern …“ – ^Forschung^ → ^Forschungslandschaft^"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 5",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… macht dies wahrscheinlich in Berlin. Hier wurden und werden die meisten Start-ups gegründet. [5] Die Stadt bietet eine ganz eigene Dynamik und Attraktivität.“ – ^Berlin^ = Bundeshauptstadt"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 6",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… sind bei GründerInnen ebenfalls sehr beliebt. [6] Spitzenreiter unter den Standorten in Ostdeutschland ist das Bundesland Sachsen.“ – ^Ostdeutschland^ greift ^Im Osten^ auf"
+    }
+   ]
+  }
+ ]
+}
