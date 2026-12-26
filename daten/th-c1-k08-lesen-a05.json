@@ -1,0 +1,89 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 8, Aufgabe 5 (Lesen, Goethe-Zertifikat Teil 4)",
+ "titel": "Dialekte: richtiges oder falsches Deutsch? – Wer äußert das?",
+ "hinweis": "Lies die drei Beiträge im Heft (a–c). Wer äußert das? Zwei Aussagen passen zu keiner Person (hier markiert mit 0). Das Beispiel (0 – a) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "a – Jeremias Jablonski (Linguist)",
+  "b – Malika Ferez (Sprachhistorikerin)",
+  "c – Tabea Wachtler (Journalistin)",
+  "niemand (0)"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "0"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Dialekt zu sprechen bereichert und fördert die Fähigkeit, sich neue Sprachen anzueignen.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Tabea Wachtler: „… ^Dialekte sind sogar ein Türöffner zum Sprachenlernen^, denn durch das Sprechen eines Dialekts werden Kindern die Unterschiede zur Standardsprache erst richtig bewusst.“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Dialektsprechen verbindet Menschen eng miteinander.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Malika Ferez: „… Zudem wird das ^Zusammengehörigkeitsgefühl gestärkt^. Der Dialekt hat eine stark identitätsstiftende Funktion, Zugehörigkeit zu einer bestimmten Gruppe.“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Ein Dialekt kann bestimmte Gruppen von der Kommunikation ausschließen.",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Jeremias Jablonski: „… manchmal ist Dialekt doch sehr schwer zu verstehen und ^kann ausgrenzend sein^, etwa für Menschen aus einer ganz anderen Region oder für jene, deren Muttersprache nicht Deutsch ist.“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Durch die Verwendung des Dialekts tut man seiner Heimatregion etwas Gutes.",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "In keinem der drei Beiträge wird das so gesagt."
+    }
+   ]
+  },
+  {
+   "frage": "5. Dialekte sind ständigen Wandlungsprozessen unterworfen.",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Malika Ferez: „Dialekte werden nicht aussterben … Aber ^sie verändern sich^. … sorgen auch für einen Wandel der Sprache.“"
+    }
+   ]
+  },
+  {
+   "frage": "6. Dialekte sollten auch im schulischen Umfeld einbezogen und betrachtet werden.",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "In keinem der drei Beiträge wird das gefordert."
+    }
+   ]
+  },
+  {
+   "frage": "7. Viele Familien pflegen Dialekte nicht, um Kinder vor Nachteilen zu schützen.",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Tabea Wachtler: „Es wird ja oft gesagt, dass Kinder, die zu Hause einen Dialekt sprechen, in der Schule Schwierigkeiten bekommen. Auch meine Eltern wollten meine schulische Laufbahn nicht gefährden und haben ^darauf geachtet, mit uns Kindern Hochdeutsch zu sprechen^.“"
+    }
+   ]
+  }
+ ]
+}

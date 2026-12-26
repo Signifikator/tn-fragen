@@ -1,0 +1,82 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 6, Aufgabe 6 (Lesen, ÖSD Teil 1)",
+ "titel": "Ohne Fleiß kein Preis – Welche Antwort passt?",
+ "hinweis": "Lies den Text im Heft („Ohne Fleiß kein Preis“) und wähle bei jeder Aufgabe die richtige Antwort. Das Beispiel ist im Heft schon gelöst und hier nicht dabei.",
+ "fragen": [
+  {
+   "frage": "1. Selbstdisziplinierte Menschen …",
+   "optionen": [
+    "lassen sich nicht von zielorientiertem Handeln abbringen.",
+    "sind kritischer den eigenen Fähigkeiten gegenüber.",
+    "sehen kurzfristige, positive Folgen ihres Verhaltens."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Selbstdisziplinierte und willensstarke Menschen sind in der Lage, verlockende oder negative innere oder äußere Reize zu ignorieren. ^Sie lassen sich nicht ablenken und bleiben im Handeln ganz stark auf ihre Ziele fokussiert.^“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Wenn es schwerfällt, zielorientiert zu handeln, …",
+   "optionen": [
+    "liegt das nur an der fehlenden Selbstdisziplin.",
+    "kann man seine Willenskraft trainieren.",
+    "braucht man höhere Ziele."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Auch im Erwachsenenalter kann man weiter daran arbeiten. … ^Willenskraft funktioniert ähnlich wie Muskelaufbau.^“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Die Willenskraft …",
+   "optionen": [
+    "wird durch Erziehung entwickelt.",
+    "wird durch Misserfolge verstärkt.",
+    "sollte man in allen Lebensbereichen verbessern."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„^Unsere Willenskraft wird schon in der Kindheit ausgebildet. Eltern vermitteln ihren Kindern^, dass es sich lohnt, sich anzustrengen …“"
+    }
+   ]
+  },
+  {
+   "frage": "4. In unserem Gehirn …",
+   "optionen": [
+    "steuert das limbische System unser Denkvermögen.",
+    "erfolgen kurzfristige Impulse im Frontallappen.",
+    "sind bei Willensentscheidungen mehrere Areale beteiligt."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„^Unterschiedliche Bereiche unseres Gehirns spielen bei Willensentscheidungen eine Rolle.^ Die kurzfristigen Impulse erfolgen im limbischen System.“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Der Psychologe Katschmareck rät, …",
+   "optionen": [
+    "innerlich gegen Verlockungen zu argumentieren.",
+    "nicht vom Ziel abzuweichen.",
+    "die positiven Konsequenzen für sich „abzukühlen“."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Wir müssen die Verlockungen schlecht reden (sie abkühlen), um leichter widerstehen zu können, und die späteren positiven Konsequenzen unseres Handelns lebhaft und farbig vorstellen (sie erhitzen).“"
+    }
+   ]
+  }
+ ]
+}

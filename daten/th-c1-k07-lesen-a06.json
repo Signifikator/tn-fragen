@@ -1,0 +1,87 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 7, Aufgabe 6 (Lesen, telc Teil 1)",
+ "titel": "Wie soziale Ängste das Hirn lahmlegen – Welcher Satz passt in welche Lücke?",
+ "hinweis": "Im Heft ergänzt du die Sätze a–h in den Lücken 1–6 des Artikels. Zwei Sätze können nicht zugeordnet werden (hier c und f). Das Beispiel (z) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "Womöglich verursacht ein starker Input aus angstverarbeitenden Gehirnzentren die Überstimulation.",
+  "Dieser Bereich ist für die Handlungskontrolle weniger gut geeignet.",
+  "Die Amygdala wird bei sozialer Angst oft überaktiv.",
+  "Es lernt, dass die Realität weit weniger schlimm ist, als unsere Ängste uns glauben lassen.",
+  "Die Studienteilnehmenden wurden in einem Magnetresonanztomographen untersucht.",
+  "Sie lernen, angemessen zu reagieren, wenn sie sich blamieren oder zurückgewiesen werden.",
+  "Forschende der Radboud Universität im niederländischen Nijmegen sind der Antwort aber einen Schritt nähergekommen.",
+  "Sie simulieren Situationen, in denen soziale Ängste eine Rolle spielen."
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h"
+ ],
+ "fragen": [
+  {
+   "frage": "Lücke 1",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Bislang ist nicht genau bekannt, was in solchen Situationen im Gehirn abläuft. [1] Das Team um die Neurowissenschaftler Bob Bramson und Sjoerd Meijer hat dafür 52 besonders ängstliche Probandinnen und Probanden untersucht.“ – ^Bislang nicht bekannt^ → ^einen Schritt nähergekommen^"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 2",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Die Kontrollgruppe bestand aus 41 zufällig ausgewählten Personen. [2] Dort bekamen sie zwei Bilder nebeneinander gezeigt …“ – ^Dort^ = im Magnetresonanztomographen."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 3",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Solche Tests werden in der psychologischen Forschung häufig verwendet. [3] Denn auch bei derart einfachen Aufgaben müssen Menschen ihre Tendenz überwinden, alles vermeintlich oder tatsächlich Negative zu vermeiden.“ – ^Sie simulieren Situationen^ mit sozialen Ängsten."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 4",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… griffen sie auf einen etwas seitlicher gelegenen Teil ihres Großhirns zurück. [4] ‚Das könnte erklären, warum ängstliche Menschen es so schwierig finden …‘“ – ^Dieser Bereich^ = der seitlich gelegene Teil."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 5",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Dadurch wird dieser Bereich vermutlich überstimuliert und in der Folge blockiert. [5] Sollte sich ihre Hypothese bestätigen …“ – ^Womöglich … Überstimulation^ greift die Hypothese auf."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 6",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„So kann das Hirn die fehlerhafte Verknüpfung zwischen Auslöser und gefürchteter Folge nach und nach ummodeln. [6] Eine gesunde Ernährung … tragen ganz grundsätzlich dazu bei …“ – ^Es lernt^ = das Hirn."
+    }
+   ]
+  }
+ ]
+}

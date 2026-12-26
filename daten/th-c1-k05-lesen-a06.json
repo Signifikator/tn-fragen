@@ -1,0 +1,112 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 5, Aufgabe 6 (Lesen, telc Teil 3)",
+ "titel": "Warum lesen wir Krimis? – richtig, falsch oder nicht im Text?",
+ "hinweis": "Lies den Text im Heft. Sind die Aussagen 1–6 richtig (+), falsch (–) oder nicht im Text enthalten (x)? Bei Aufgabe 7 wählst du die passende Überschrift.",
+ "fragen": [
+  {
+   "frage": "1. Beim Lesen von Krimis begibt man sich in eine simulierte extrem intensive Situation, ohne negative Konsequenzen befürchten zu müssen.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Wer sich in eine Achterbahn setzt, erzeugt eine künstliche Extremsituation ^mit der Gewissheit, dass am Ende nichts passieren wird^.“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Menschen, die selbst Erfahrung mit echter Gewalt gemacht haben, zeigen generell weniger Interesse an Kriminalromanen.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Ein schwer traumatisierter Mensch wird daher eher ungerne Krimis lesen, vor allem nicht solche, die ihn mit dem eigenen Trauma konfrontieren. Ähnlich schätzt er das Interesse an Kriminalgeschichten bei ^Menschen aus Krisengebieten^ ein …“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Die Faszination der Deutschen für Krimis wird damit erklärt, dass Menschen ihre dunklen Aspekte, deren sie sich nicht bewusst sind, auf andere projizieren.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… ‚Die Menschen projizieren ihre dunklen Anteile … nach außen.‘ ^Ob diese Annahme auf die Gier der Deutschen nach dem Bösen angewendet werden könne, sei aber unklar.^“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Auch in der Bibel gibt es Geschichten, die die Kriterien für einen Krimi erfüllen, da es oft um Mord und die Lust an der Vergeltung geht.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Davon steht im Text nichts."
+    }
+   ]
+  },
+  {
+   "frage": "5. Da man in Deutschland kaum noch Tote zu Gesicht bekommt, können wir uns durch Krimis mit dem Tod auseinandersetzen.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Davon steht im Text nichts."
+    }
+   ]
+  },
+  {
+   "frage": "6. Die Veränderlichkeit der Synapsen wird durch Reize, die beim Lesen von Krimis ausgelöst werden, gefördert.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Das Gehirn sei wie ein Muskel, der trainiert werden müsse. ^Um die Plastizität der Synapsen zu verbessern, seien immer neue Reize notwendig. In Krimis gebe es etliche davon^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "7. Welche Überschrift trifft die Aussage des Textes am besten?",
+   "optionen": [
+    "Wie Krimis helfen, mit Ängsten umzugehen",
+    "Warum wir so gerne von Verbrechen lesen",
+    "Der Krimi – eine kulturgeschichtliche Analyse"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Der ganze Text erklärt, ^warum Menschen gerne Krimis lesen^ (Spannung ohne Risiko, Ängste, Grenzen des Bösen, Psychoanalyse, Gehirntraining). Ängste sind nur ein Teilaspekt; eine kulturgeschichtliche Analyse steht nicht im Text."
+    }
+   ]
+  }
+ ]
+}

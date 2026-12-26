@@ -1,0 +1,71 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 8, Aufgabe 6 (Lesen, Goethe-Zertifikat Teil 1)",
+ "titel": "Das Wort des Jahres – Welches Wort passt in die Lücke?",
+ "hinweis": "Lies den Text im Heft („Das Wort des Jahres“). Welches Wort passt in die Lücke? Das Beispiel (0 – Hierbei) ist im Heft schon gelöst und hier nicht dabei.",
+ "fragen": [
+  {
+   "frage": "1. … immer im Dezember zehn Wörter, die die öffentliche Diskussion dominiert und das Jahr wesentlich geprägt haben. – Die Jury, die sich aus dem Vorstand der Gesellschaft sowie wissenschaftlichen Mitarbeiterinnen und Mitarbeitern …",
+   "optionen": [
+    "zusammenbaut",
+    "zusammensetzt",
+    "zusammenlegt",
+    "zusammensteht"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hinweis:",
+     "text": "„sich zusammensetzen aus“ – ^die Jury, die sich aus … zusammensetzt^"
+    }
+   ]
+  },
+  {
+   "frage": "2. Entscheidend für die Auswahl ist dabei nicht so sehr die Häufigkeit eines Wortes oder Ausdrucks, … vielmehr seine Bedeutsamkeit und Popularität.",
+   "optionen": [
+    "besonders",
+    "eher",
+    "sondern",
+    "aber"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hinweis:",
+     "text": "„nicht so sehr …, ^sondern^ vielmehr …“ – nach der Verneinung folgt der Gegensatz mit „sondern“."
+    }
+   ]
+  },
+  {
+   "frage": "3. Die ausgewählten Wörter und Wendungen sind jedoch … keinerlei Wertung oder Empfehlung durch die Institution verbunden.",
+   "optionen": [
+    "gegen",
+    "für",
+    "mit",
+    "zu"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Hinweis:",
+     "text": "„mit etwas verbunden sein“ – ^mit keinerlei Wertung … verbunden^"
+    }
+   ]
+  },
+  {
+   "frage": "4. Da aber immer häufiger Wörter gewählt wurden, die … einen Deutschlandbezug hatten, begannen Österreich, Liechtenstein und die Schweiz …",
+   "optionen": [
+    "hauptsächlich",
+    "wenig",
+    "mehr als",
+    "sogar"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hinweis:",
+     "text": "„Wörter, die ^hauptsächlich^ einen Deutschlandbezug hatten“ – deshalb wählten die anderen Länder eigene Wörter."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 8, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 3)",
+ "titel": "Gespräch über diskriminierungsfreie Sprache – Welche Antwort stimmt?",
+ "hinweis": "Du hörst den Anfang eines Gesprächs mit mehreren Personen (zwei Abschnitte, jeweils einmal). Wähle bei jeder Aufgabe die richtige Lösung.",
+ "fragen": [
+  {
+   "frage": "1. Frau Lürsen führt aus, dass man durch seine Sprache …",
+   "optionen": [
+    "die Wirklichkeit verändern kann.",
+    "Einfluss darauf nimmt, wie reale Ereignisse wahrgenommen werden.",
+    "immer auch andere diskriminiert."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Herr Segebrecht plädiert für …",
+   "optionen": [
+    "die Verwendung einer gendergerechten Sprache.",
+    "Programme, die Menschen mit Beeinträchtigungen Sprache zugänglicher machen.",
+    "die Kennzeichnung von Wörtern mit Sternchen oder Doppelpunkt."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Mit welchem Argument gegen das Gendern stimmt die Expertin überein?",
+   "optionen": [
+    "Das übermäßige Betonen des Geschlechts.",
+    "Die in manchen Fällen unnötige politische Botschaft.",
+    "Die schlechte Lesbarkeit von Texten."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "4. Wissenschaftliche Studien belegen, dass …",
+   "optionen": [
+    "sich gesellschaftlicher Wandel in der Sprache zeigt.",
+    "die Gesellschaft anfangs negativ auf sprachlichen Wandel reagiert.",
+    "offizielle Regeln Sprachwandel vereinfachen."
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

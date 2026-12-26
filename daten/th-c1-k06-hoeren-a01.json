@@ -1,0 +1,42 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 6, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 2)",
+ "titel": "Interview über Fitness-Tracker – stimmt, stimmt nicht oder nichts gesagt?",
+ "hinweis": "Du hörst den Anfang eines Interviews mit einer Wissenschaftlerin (zwei Mal). Stimmt die Aussage, stimmt sie nicht, oder wird dazu nichts gesagt?",
+ "liste": [
+  "stimmt",
+  "stimmt nicht",
+  "dazu wird nichts gesagt"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Ulrike Karimi ist mit einem Fitness-Tracker am Arm sportlich viel aktiver als ohne.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Fitness-Tracker haben in Frau Karimis Studien einen messbaren positiven Einfluss auf die Gesundheit gezeigt.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "3. Viele Leistungssportler werden durch die Tracker noch zusätzlich motiviert.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Fitness-Tracker sind für Menschen mit einer hohen Eigenmotivation klar zu empfehlen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Das Risiko der Datensicherheit ist der Hauptgrund, Fitness-Tracker nicht mehr weiter zu nutzen.",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

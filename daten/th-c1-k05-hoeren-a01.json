@@ -1,0 +1,57 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 5, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 4)",
+ "titel": "Vortrag über Internet-Trolle – Welche Antwort stimmt?",
+ "hinweis": "Du hörst einen Vortrag über Internet-Trolle (zwei Mal). Wähle bei jeder Aufgabe die richtige Lösung.",
+ "fragen": [
+  {
+   "frage": "1. Forschenden fällt es schwer, …",
+   "optionen": [
+    "die Kommentare von Trollen zu ignorieren.",
+    "die Regeln der Netzkultur zu verstehen.",
+    "jeden Fall einer Trollattacke zu erkennen."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Was ist an Trollattacken schlecht für die Gesellschaft?",
+   "optionen": [
+    "Andere Forschende erkennen Forschungsergebnisse seltener an.",
+    "Das Vertrauen in die Wissenschaft wird geschwächt.",
+    "Eingeschüchterte Forschende vermeiden Diskussionen."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Trolle stellen wissenschaftliche Erkenntnisse zum Beispiel infrage, …",
+   "optionen": [
+    "damit bestimmte Produkte von Unternehmen vom Markt genommen werden.",
+    "um bestimmte politische Maßnahmen zu erzwingen.",
+    "weil sie von anderen dafür engagiert und finanziert werden."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "4. Trolle attackieren Personen, die …",
+   "optionen": [
+    "Schwierigkeiten haben, Trolle zu identifizieren.",
+    "sich schnell die Laune vermiesen lassen.",
+    "sie für bedeutend halten."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "5. Warum sollte man Trolle blockieren?",
+   "optionen": [
+    "Das Blockieren bedeutet eine Niederlage für die Trolle.",
+    "Der Diskussionskultur bleibt Respekt und Offenheit erhalten.",
+    "Man bewahrt seine Meinungsfreiheit."
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}
