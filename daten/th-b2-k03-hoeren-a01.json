@@ -15,27 +15,52 @@
   {
    "frage": "1. In Deutschland wird immer weniger Schweinefleisch hergestellt.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nachricht 1:",
+     "text": "„Schweinefleisch verliert in Deutschland an Beliebtheit … ^Die Produktion von Schweinefleisch ist ebenfalls gesunken^, aber langsamer als der Verbrauch.“"
+    }
+   ]
   },
   {
    "frage": "2. Die SPD war bei der Wahl in Nordrhein-Westfalen Wahlgewinnerin.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nachricht 2:",
+     "text": "„… wurde ^die CDU von Ministerpräsident Hendrik Wüst stärkste Kraft^. Die SPD … ^verlor Stimmen^ und kam nur auf 26,7 %.“"
+    }
+   ]
   },
   {
    "frage": "3. Alle Bundesbürger können im Sommer drei Monate lang günstig öffentliche Verkehrsmittel benutzen.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nachricht 3:",
+     "text": "„So gibt es im Juni, Juli und August Monatskarten zum Preis von 9 Euro, mit denen man ^deutschlandweit Busse und Bahnen im Nah- und Regionalverkehr nutzen kann^.“"
+    }
+   ]
   },
   {
    "frage": "4. Die Regierung will erreichen, dass Fertigprodukte künftig deutlich teurer werden.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nachricht 5:",
+     "text": "„Özdemir will der Industrie nun neue Vorgaben machen und plant ^strengere Vorgaben für Inhaltsstoffe von Fertigprodukten^.“ *(Preissteigerungen werden nur für die Verbesserung der Produktionsbedingungen in der Landwirtschaft genannt.)*"
+    }
+   ]
   },
   {
    "frage": "5. Nach einem Unfall auf der A7 fließt der Verkehr wieder ungehindert.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nachricht 6:",
+     "text": "„^Aktuell ist die Unfallstelle geräumt.^ Autofahrer werden aber wegen des wohl noch ^andauernden Staus^ gebeten, den Bereich möglichst weiträumig zu umfahren.“"
+    }
+   ]
   }
  ]
 }

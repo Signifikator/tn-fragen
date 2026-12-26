@@ -11,7 +11,12 @@
     "haben Verwandte Probleme mit dem Übersetzen."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Dr. Beichter:",
+     "text": "„Wenn es nur um Sprachprobleme geht, wäre auch ein einfaches Übersetzungsprogramm auf dem Handy eine Möglichkeit. Aber das reicht nicht, ^weil die Kultur auch eine große Rolle spielt^.“"
+    }
+   ]
   },
   {
    "frage": "2. Ja-/Nein-Fragen zu stellen ist schlecht, weil …",
@@ -21,7 +26,12 @@
     "man aus Höflichkeit eine falsche Antwort bekommen kann."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Dr. Beichter:",
+     "text": "„Kommt die angesprochene Person aus einer Kultur, in der das Wort Nein als unhöflich gilt, wird sie eher mit Ja antworten, ^auch wenn es nicht die Wahrheit ist^. … Offene Fragen sind also besser als Ja-/Nein-Fragen.“"
+    }
+   ]
   },
   {
    "frage": "3. Am Anfang der Fortbildung …",
@@ -31,7 +41,12 @@
     "erkennen sie, was andere Kulturen über sie denken."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Dr. Beichter:",
+     "text": "„Zuerst sollen die Teilnehmenden verstehen, wie ihre eigene Kultur ihr Denken und Handeln beeinflusst. … Oft merken die Teilnehmenden erst dabei, welche Vorurteile sie gegenüber anderen Kulturen haben … Sie sind dann immer sehr ^überrascht und auch erschrocken^.“"
+    }
+   ]
   },
   {
    "frage": "4. Wenn Patienten mit vielen Verwandten zur Ärztin oder zum Arzt kommen, …",
@@ -41,7 +56,12 @@
     "sollte die Ärztin zuerst mit der kranken Person reden."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Moderator / Dr. Beichter:",
+     "text": "„Ich habe schon erlebt, dass eine kranke Person von vier oder mehr Verwandten begleitet wurde. Ich gebe zu, ^das fand ich irgendwie komisch^.“ – „Ja, ^Deutsche machen das eher nicht^.“"
+    }
+   ]
   },
   {
    "frage": "5. Welche Probleme kann es bei der Diagnose geben?",
@@ -51,7 +71,12 @@
     "Sie glauben nicht, dass die Diagnose stimmt."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Dr. Beichter:",
+     "text": "„… dass man in einigen Kulturen die Diagnose, besonders wenn es um eine schwere Krankheit geht, ^nicht vor der kranken Person ausspricht, sondern man informiert nur die Verwandten darüber^.“"
+    }
+   ]
   },
   {
    "frage": "6. Wann werden Diagnose und Maßnahmen von den Patienten akzeptiert?",
@@ -61,7 +86,12 @@
     "Wenn die Patienten gute Medikamente bekommen."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Dr. Beichter:",
+     "text": "„Das Wichtigste ist, dass man ^ein gutes Verhältnis zur Patientin oder zum Patienten aufbaut^. Dann kommen sie auch zu weiteren Untersuchungen. Sie verstehen, dass die Medikamente gut für sie sind, und nehmen diese auch ein.“"
+    }
+   ]
   }
  ]
 }

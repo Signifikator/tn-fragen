@@ -15,27 +15,52 @@
   {
    "frage": "1. Die Teens finden, dass in Mode, Medien und Musik schon viel für Diversity gemacht wird.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nachricht 1 (Umfrage Hamburger Teenager):",
+     "text": "„Gefragt wurde auch, wo das Engagement in unserer Gesellschaft schon groß ist. ^Die Jugendlichen nannten die Bereiche Musik, Medien und Mode.^“"
+    }
+   ]
   },
   {
    "frage": "2. Der Stuhl aus dem Grab in Endsee ist ungefähr 600 Jahre alt.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nachricht 2 (Grabung in Endsee):",
+     "text": "„Den Archäologen zufolge stammt der Stuhl aus der Zeit ^um 600 nach Chr.^“ *(also ca. 1400 Jahre alt, nicht 600)*"
+    }
+   ]
   },
   {
    "frage": "3. Nach einer Initiative in Niedersachsen sollen Fluggäste ihre Tickets in Zukunft frühestens am Abreisetag bezahlen müssen.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nachricht 3 (Niedersachsen):",
+     "text": "„Laut der Initiative sollen die Fluggesellschaften künftig ^erst am Flughafen beim Check-in die Preise für die Tickets verlangen dürfen^.“"
+    }
+   ]
   },
   {
    "frage": "4. In den Ferien werden nur wenige Tiere aus dem Heim geholt.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nachricht 4 (Tierheime):",
+     "text": "„Immer mehr Tierhalter wollen ihre Haustiere in den Ferien loswerden. … Weil gerade in der Urlaubszeit ^die Vermittlung schwierig ist^, wird der Platz knapp.“"
+    }
+   ]
   },
   {
    "frage": "5. In Köln wurde eine Bombe erfolgreich entschärft, wegen der zuvor tausende Menschen evakuiert wurden.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nachricht 6 (Köln):",
+     "text": "„Sie soll noch heute entschärft werden. … ^Ein genauer Zeitpunkt für die Entschärfung stand zunächst nicht fest.^“ *(Evakuiert werden rund 3.200 Menschen, nicht tausende vor einer erfolgten Entschärfung.)*"
+    }
+   ]
   }
  ]
 }

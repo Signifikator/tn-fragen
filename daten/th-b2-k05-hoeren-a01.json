@@ -15,27 +15,52 @@
   {
    "frage": "1. Auf dem Markt können technische Geräte repariert werden.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nummer 1, Radio:",
+     "text": "„Dazu bietet der Verein Technik-Freunde eine große ^Selbsthilfe-Werkstatt, in der Sie Ihre Geräte mithilfe von Experten in Ordnung bringen können^.“"
+    }
+   ]
   },
   {
    "frage": "2. Der Museumseintritt ist am Sonntag für alle Besucher frei.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nummer 2, Radio:",
+     "text": "„Das Beste: ^Kinder bis 15 Jahre dürfen kostenlos^ ins Museum. Die Veranstaltungen an diesem Tag sind für alle Besucher und Besucherinnen inklusive.“ *(Der Eintritt ist nur für Kinder frei.)*"
+    }
+   ]
   },
   {
    "frage": "3. Die Veranstaltung kann man noch dieses Wochenende online buchen.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nummer 3, Radio:",
+     "text": "„An diesem und den drei folgenden Wochenenden findet der Kurs statt … 850 Euro kostet die Teilnahme, ^die Anmeldung ist noch bis Sonntag unter www.lernwelten.org möglich^.“"
+    }
+   ]
   },
   {
    "frage": "4. Man kann anrufen und Eintrittskarten zur Automesse gewinnen.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nummer 4, Radio:",
+     "text": "„Wir verlosen heute vier Messetickets. … Wollen Sie es wissen? Das ist Ihre Chance, ^greifen Sie zum Hörer und wählen Sie 0800 688 …^“"
+    }
+   ]
   },
   {
    "frage": "5. Am Candidplatz soll man wegen eines kaputten LKW besonders vorsichtig fahren.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Nummer 5, Verkehrsmeldung:",
+     "text": "„Am Candidplatz ist in Höhe Candidstraße ^eine Ampelanlage außer Betrieb^, passen Sie hier bitte besonders gut auf.“ *(Der defekte LKW steht auf der B318.)*"
+    }
+   ]
   }
  ]
 }

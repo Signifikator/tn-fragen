@@ -11,7 +11,12 @@
     "sieht in Start-ups ein Ideal."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag, Juliane Koch:",
+     "text": "„Wenn man die Arbeitnehmerinnen und Arbeitnehmer in traditionellen Unternehmen fragt, ^wünscht sich die Mehrheit flachere Hierarchien und mehr Eigenverantwortung^.“"
+    }
+   ]
   },
   {
    "frage": "2. Mitarbeitende, die selbst entscheiden können, …",
@@ -21,7 +26,12 @@
     "sind bei Wettbewerben besser."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag, Juliane Koch:",
+     "text": "„Außerdem sind Mitarbeitende, die nicht ständig andere um Erlaubnis fragen müssen, ^viel motivierter^.“"
+    }
+   ]
   },
   {
    "frage": "3. Die Teammitglieder haben keine Angst, …",
@@ -31,7 +41,12 @@
     "mit anderen Teams zu konkurrieren."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag, Juliane Koch:",
+     "text": "„… weil sich die Mitarbeiterinnen und Mitarbeiter hier eher trauen, ^ihre Ideen und ihr Wissen mit allen zu teilen^.“"
+    }
+   ]
   },
   {
    "frage": "4. Teammitglieder sind frustriert, wenn …",
@@ -41,7 +56,12 @@
     "die Arbeit nicht fair aufgeteilt ist."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag, Juliane Koch:",
+     "text": "„Das passiert auch, ^wenn die Aufgaben nicht gerecht verteilt sind^.“ *(davor: Teammitglieder ärgern sich)*"
+    }
+   ]
   },
   {
    "frage": "5. Laut Frau Koch haben manche Mitarbeitende Probleme, …",
@@ -51,7 +71,12 @@
     "wenn sie tun sollen, was man ihnen sagt."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag, Juliane Koch:",
+     "text": "„Außerdem gibt es immer einige Mitarbeiterinnen und Mitarbeiter, ^die sich wohler fühlen, wenn man ihnen einfach sagt, was sie tun sollen^.“ Sie ^erledigen ihre Arbeit aber trotzdem zuverlässig und gut^."
+    }
+   ]
   },
   {
    "frage": "6. Wozu können flache Hierarchien auch führen?",
@@ -61,7 +86,12 @@
     "Karriere zu machen ist unmöglich."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag, Juliane Koch:",
+     "text": "„Für Mitarbeitende, die gern in eine höhere Position aufsteigen wollen, kann das dazu führen, dass sie weniger motiviert sind und ^vielleicht das Unternehmen verlassen^ …“"
+    }
+   ]
   },
   {
    "frage": "7. Für manche ist es eine Überforderung, wenn …",
@@ -71,7 +101,12 @@
     "sie ungewohnte Tätigkeiten machen müssen."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag, Juliane Koch:",
+     "text": "„Mitarbeiterinnen und Mitarbeiter müssen manchmal ^Aufgaben übernehmen, für die sie nicht genug Erfahrung haben^. Für den einen oder anderen Mitarbeitenden kann das sehr stressig und belastend sein.“"
+    }
+   ]
   },
   {
    "frage": "8. Frau Koch rät, dass die Unternehmen generell …",
@@ -81,7 +116,12 @@
     "flache Hierarchien wählen sollen."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Vortrag, Juliane Koch:",
+     "text": "„Egal für welche Struktur sich die Unternehmen entscheiden, wichtig ist, dass die Arbeitsbedingungen für alle Mitarbeitenden ^gut und fair und die Anweisungen klar sind^.“"
+    }
+   ]
   }
  ]
 }

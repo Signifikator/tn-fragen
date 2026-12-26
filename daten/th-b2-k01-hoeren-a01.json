@@ -10,7 +10,12 @@
     "Falsch"
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Text 1, Moderator:",
+     "text": "„Darum geht es in unserer Sendung heute: ^Warum und wie urteilen wir vorschnell? Wie entwickeln sich Klischees und feste Bilder in unseren Köpfen?^ Und nicht zuletzt: Wie können wir Klischees von Anfang an vermeiden?“"
+    }
+   ]
   },
   {
    "frage": "2. Es geht vor allem um …",
@@ -20,7 +25,12 @@
     "ihre schnelle Verbreitung."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Text 1, Moderator:",
+     "text": "„^Warum und wie urteilen wir vorschnell? Wie entwickeln sich Klischees und feste Bilder in unseren Köpfen?^“ *(Folgen werden nicht behandelt, die Verbreitung nur am Rande.)*"
+    }
+   ]
   },
   {
    "frage": "3. Die Studenten unterhalten sich über eine Lehrveranstaltung.",
@@ -29,7 +39,12 @@
     "Falsch"
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Text 2, Studenten:",
+     "text": "„^Interkulturelle Kommunikation ist echt ein spannendes Thema. Weißt du schon, worüber du in deinem Vortrag sprechen wirst?^“"
+    }
+   ]
   },
   {
    "frage": "4. Sie müssen …",
@@ -39,7 +54,12 @@
     "ein Missverständnis klären."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Text 2, Studenten:",
+     "text": "„Weißt du schon, worüber du in deinem ^Vortrag^ sprechen wirst?“ – „Ich habe noch keine Idee.“"
+    }
+   ]
   },
   {
    "frage": "5. Die Frauen sprechen über soziales Engagement.",
@@ -48,7 +68,12 @@
     "Falsch"
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Text 3, Gespräch:",
+     "text": "„Sag mal, warum arbeitest du eigentlich ^ehrenamtlich im Seniorenheim^? Ist das nicht total anstrengend?“"
+    }
+   ]
   },
   {
    "frage": "6. Was denkt die Frau über ihre Arbeit?",
@@ -58,7 +83,12 @@
     "Bei der Arbeit bringt sie anderen viel bei."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Text 3, Frau:",
+     "text": "„Ich habe nicht das Gefühl, dass mein Ehrenamt im Heim Arbeit ist. ^Es tut mir richtig gut^, mit den Menschen dort zu sprechen … Ich verbringe meine Freizeit einfach ^total gern^ mit dieser Tätigkeit.“"
+    }
+   ]
   },
   {
    "frage": "7. Die Frau berichtet von einem Urlaub im Ausland.",
@@ -67,7 +97,12 @@
     "Falsch"
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Text 4, Gespräch:",
+     "text": "„Wie war eigentlich dein Aufenthalt in Kanada? Du warst doch ein paar Monate verreist, oder?“ – „Ja, ^aber nicht zum Spaß^. … ^Durch das Praktikum^ habe ich einen guten Einblick in den Arbeitsbereich bekommen.“"
+    }
+   ]
   },
   {
    "frage": "8. Sie hat bemerkt, dass …",
@@ -77,7 +112,12 @@
     "sie in das Land umziehen will."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Text 4, Frau:",
+     "text": "„… das Land und die Leute waren so anders und ich habe es in den drei Monaten ^nicht geschafft, mich daran zu gewöhnen^. Ich habe meine Freunde und alles hier sehr vermisst …“"
+    }
+   ]
   },
   {
    "frage": "9. Eine Journalistin berichtet über die Personalsituation im Pflegebereich.",
@@ -86,7 +126,12 @@
     "Falsch"
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Text 5, Journalistin:",
+     "text": "„^Krankenhäuser und Pflegeeinrichtungen suchen dringend Personal.^ Aber es gibt viel zu wenig Fachkräfte im Pflegebereich.“ *(Bericht über die Personalsituation)*"
+    }
+   ]
   },
   {
    "frage": "10. Ehrenamtliche in Krankenhäusern …",
@@ -96,7 +141,12 @@
     "übernehmen eine wichtige Aufgabe."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Text 5, Journalistin:",
+     "text": "„Immer häufiger werden Freiwillige eingesetzt, um ^reguläre Arbeiten zu übernehmen und das überlastete Personal zu unterstützen^.“"
+    }
+   ]
   }
  ]
 }

@@ -15,52 +15,102 @@
   {
    "frage": "1. Die Zahl der studierenden Senioren und Seniorinnen in Deutschland steigt.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Moderator / Frau Wiedemann:",
+     "text": "„Immer mehr Rentnerinnen und Rentner starten hierzulande ein Studium, nicht wahr?“ – „^Ja, das ist richtig.^“"
+    }
+   ]
   },
   {
    "frage": "2. Heutige Seniorinnen mussten in ihrer Jugend oft sofort nach der Schule einen Beruf ergreifen und arbeiten.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Wiedemann:",
+     "text": "„Diese Frauen durften oder konnten etwa aus familiären Gründen in den 1960er-Jahren meist nicht studieren. ^Sie waren gezwungen, früh Geld zu verdienen.^“"
+    }
+   ]
   },
   {
    "frage": "3. Die überwiegende Zahl älterer Studierender ist weiblich.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Wiedemann:",
+     "text": "„Studieren generell mehr ältere Frauen als Männer?“ – „^Ja, absolut.^ … Frauen haben ja generell eine höhere Lebenserwartung, auch deshalb ist ihr Anteil unter den Studierenden etwas größer.“"
+    }
+   ]
   },
   {
    "frage": "4. Für ein Seniorenstudium muss man immer das Abitur nachweisen.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Wiedemann:",
+     "text": "„Jeder oder jede kann sich zu einem Gasthörer-Studium einschreiben, ^es gibt keine Voraussetzungen^ … Auch hier wird ^meist kein Abitur vorausgesetzt^.“"
+    }
+   ]
   },
   {
    "frage": "5. Seniorinnen und Senioren wollen nur in seltenen Fällen einen akademischen Grad erreichen.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Wiedemann:",
+     "text": "„Sie entscheiden sich überwiegend für das Gasthörerstudium. ^Es wird in der Regel kein Abschluss angestrebt.^“"
+    }
+   ]
   },
   {
    "frage": "6. Die Studiengebühren für ein Seniorenstudium sind überall gleich geregelt und hängen von der Anzahl der Kurse ab.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Wiedemann:",
+     "text": "„Pro Semester liegen die Kosten so zwischen 60 bis 300 Euro. ^Das ist von Uni zu Uni verschieden und wird individuell gehandhabt.^“"
+    }
+   ]
   },
   {
    "frage": "7. Ältere Studierende wählen Fächer, die auch von jungen häufig belegt werden.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Wiedemann:",
+     "text": "„Da gibt es eine klare Tendenz Richtung Geisteswissenschaften. … Bei den Jungen sind ^Medizin, Jura, Wirtschaft besonders begehrt^.“"
+    }
+   ]
   },
   {
    "frage": "8. Jüngere Studierende sind fachlich meist besser als die älteren Kommilitonen.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Wiedemann:",
+     "text": "„Inhaltlich eigentlich nicht, würde ich sagen.“ *(auf die Frage, ob die jungen Leute besser und schneller vorankommen)*"
+    }
+   ]
   },
   {
    "frage": "9. Älteren Studierenden fällt der Umgang mit digitalen Medien im Studium schwer.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Wiedemann:",
+     "text": "„Aber im Bereich Digitalisierung ^können die Älteren oft nicht mithalten^ … Vieles läuft nur online. ^Das macht älteren Studierenden manchmal Probleme.^“"
+    }
+   ]
   },
   {
    "frage": "10. Der Studienführer enthält die Zulassungsbedingungen für alle deutschen Unis.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Moderator / Frau Wiedemann:",
+     "text": "„Und der enthält die Studienvoraussetzungen für die gewünschte Universität, egal wo innerhalb Deutschlands?“ – „^Richtig, nach Bundesländern geordnet.^“"
+    }
+   ]
   }
  ]
 }
