@@ -1,0 +1,82 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 9, Aufgabe 6 (Lesen, Goethe-Zertifikat Teil 2)",
+ "titel": "„Superwürmer“ ernähren sich von Styropor – Welche Antwort stimmt?",
+ "hinweis": "Lies den Artikel im Heft und wähle bei jeder Aufgabe die richtige Lösung.",
+ "fragen": [
+  {
+   "frage": "1. Styropor …",
+   "optionen": [
+    "ist eine Hauptnahrungsquelle für mehrere Tierarten.",
+    "ist schmackhafter und nährstoffreicher, als man denkt.",
+    "ist die Bezeichnung für eine besondere Art von Polystyrol."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… die letzte Gruppe bekam Polystyrol, was in seiner aufgeblähten Form unter dem Markennamen ^Styropor^ bekannt ist.“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Was konnten Forscher in einer Studie nachweisen?",
+   "optionen": [
+    "Bestimmte Larven können sich ausschließlich von einer Plastikart ernähren.",
+    "Plastikfressende Larven und Larven, die kein Futter bekamen, haben sich gleich stark bewegt.",
+    "Styropor macht die Larven krank."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Das zeige … dass die Tiere Energie aus dem Styropor entnehmen konnten, was auch die physische Aktivität der Würmer zeigt. Bei der hungernden Wurmgruppe war zum Beispiel zu beobachten, dass ihre Bewegungen langsamer waren im Vergleich zu den anderen beiden Gruppen.“ (Lösung laut Heft: b)"
+    }
+   ]
+  },
+  {
+   "frage": "3. Was war das Ergebnis aus der Larvenstudie?",
+   "optionen": [
+    "Mehr als die Hälfte der plastikfressenden Larven entwickeln sich zu Käfern.",
+    "Plastikfressende Larven wiegen mehr als Larven, die mit Kleie ernährt werden.",
+    "Keine der hungernden Larven haben genug Energie, um sich zu Käfern zu entwickeln."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Die Styroporgruppe konnte sich hingegen ^zu 66,7 Prozent zum Schwarzkäfer entwickeln^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Mehlwürmer …",
+   "optionen": [
+    "haben Darmbakterien, die Plastik abbauende Enzyme bilden.",
+    "bilden natürliche Antibiotika.",
+    "und ihre Fähigkeiten sind Vorbild für die Funktionsweise zukünftiger Recyclinganlagen."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Aus solchen Beobachtungen schließen die Forscher, dass der Abbau von Styropor ^mit den Mikroorganismen im Darm zusammenhängt^ … ‚Superwürmer sind wie Mini-Recycling-Anlagen‘ …“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Was strebt die Forschungsgruppe als nächstes an?",
+   "optionen": [
+    "Eine Methode zu finden, wie man in Zukunft mehr Plastikmüll recyceln kann.",
+    "Mehr über plastikabbauende Darmbakterien zu erfahren.",
+    "Bakterien und Enzyme zu züchten, die PET-Kunststoff zersetzen können."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Das zukünftige Ziel sei es, ^die Darmbakterien im Labor zu züchten und ihre Abbaufähigkeit weiter zu testen^.“"
+    }
+   ]
+  }
+ ]
+}

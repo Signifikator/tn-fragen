@@ -1,0 +1,111 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 10, Aufgabe 6 (Lesen, Goethe-Zertifikat Teil 3)",
+ "titel": "Hürden für Selbstständige in Deutschland zu hoch – Welcher Satz passt in welche Lücke?",
+ "hinweis": "Im Heft ergänzt du die Sätze a–j in den Lücken 1–8 des Kommentars. Zwei Sätze passen nicht (hier b und f). Das Beispiel (0) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "Vielerorts werden kreative Ressourcen wertgeschätzt.",
+  "Gerade bei jüngeren Selbstständigen hat sich die Einstellung verändert.",
+  "Warum bleiben, wenn man anderswo stressfreier arbeiten kann.",
+  "In den letzten Jahren hat der Anteil der Selbstständigen immer weiter abgenommen.",
+  "Selbstständige haben in Deutschland mit unnötigen bürokratischen Hürden zu kämpfen.",
+  "So nehmen die Anforderungen an die Selbstständigen immer weiter zu.",
+  "Doch die Kosten für Kranken- und Rentenversicherung sind sehr hoch.",
+  "Was es braucht, ist ein politisches Umdenken.",
+  "Alle reden über den Fachkräftemangel, aber die Politik tut nichts für Selbstständige.",
+  "So würde freiberufliches oder unternehmerisches Arbeiten sicher deutlich attraktiver."
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j"
+ ],
+ "fragen": [
+  {
+   "frage": "Lücke 1",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Mehr als die Hälfte davon sind Soloselbstständige … Noch ist das so. [1] ^Dass die Zahlen hierzulande sinken^, liegt nicht nur an den aktuellen Krisen …“"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 2",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… die volle Verantwortung für ihre finanzielle Absicherung im Krankheitsfall oder im Alter. [2] Vor allem, wenn man am Anfang der Karriere steht, sind ^die immensen Beitragszahlungen^ oft nicht zu stemmen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 3",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… das Antragsprozedere ist schwierig und undurchsichtig. So werden guten Geschäftsideen Steine in den Weg gelegt. Deshalb ist es nicht verwunderlich, dass das Gründungsinteresse sinkt … [3] Das schadet langfristig der Wirtschaft.“ – ^Hürden^ aus dem Absatz davor."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 4",
+   "richtig": 8,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Dabei wird im Land überall und branchenübergreifend dringend nach qualifizierten Fachkräften gesucht. [4] Gerade der Einsatz Selbstständiger könnte … zu einer florierenden Wirtschaft beitragen.“ – ^Fachkräfte^ → ^Fachkräftemangel^"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 5",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… wäre, die gesetzlichen Regelungen rund um die Selbstständigkeit endlich zu reformieren. [5] Denn hier steckt ein großes wirtschaftliches Potenzial.“ – ^reformieren^ → ^politisches Umdenken^"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 6",
+   "richtig": 9,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Zum anderen sollten Finanzierungs- und Förderangebote besser und vor allem transparenter werden. [6] Ein weiteres Stichwort heißt unternehmerische Bildung.“ – ^besser … transparenter^ → ^deutlich attraktiver^"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 7",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Aber nicht nur Finnland bietet Selbstständigen weit bessere Bedingungen als Deutschland. [7] Seit der Pandemie haben daher viele Selbstständige Deutschland den Rücken gekehrt …“ – ^daher^ verweist auf die besseren Bedingungen anderswo."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 8",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… und sich im Ausland angesiedelt, um ihren Traum von der Eigenständigkeit zu verwirklichen. [8] Deutschland muss also flexibler denken und seine Selbstständigen wertschätzen …“"
+    }
+   ]
+  }
+ ]
+}

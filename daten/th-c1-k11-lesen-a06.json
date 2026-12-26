@@ -1,0 +1,112 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 11, Aufgabe 6 (Lesen, telc Teil 3)",
+ "titel": "Steinzeitmusik – richtig, falsch oder nicht im Text?",
+ "hinweis": "Lies den Text im Heft. Sind die Aussagen 1–6 richtig (+), falsch (–) oder nicht im Text enthalten (x)? Bei Aufgabe 7 wählst du die passende Überschrift.",
+ "fragen": [
+  {
+   "frage": "1. Musikarchäologen interessiert, ob Instrumente aus Röhrenknochen eher wie Flöten oder nach dem Prinzip der Klarinette funktionierten.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Spielten Steinzeitmenschen eine Art Klarinette? Oder waren die mit Löchern versehenen Röhrenknochen … eher eine Flöte?“ – „Eine heiß diskutierte Frage unter Fachleuten …“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Belege für Blasinstrumente aus der Steinzeit sind älter als die Archäologen annahmen.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Davon steht im Text nichts."
+    }
+   ]
+  },
+  {
+   "frage": "3. Musikarchäologe Both hat großes Interesse an der Herstellungsweise von Flöten aus Mammutelfenbein.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Ein anderer Fund … ist aus Mammutelfenbein geschnitten … Und auch wenn die Frage … vielleicht immer offenbleibt, ^fasziniert ihn die Machart^.“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Musik diente nachweislich sowohl rituellen Praktiken als auch zur Unterhaltung.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Wozu diese Musik gespielt wurde? ^Darüber können die Forscher nur spekulieren^ …“ – „Vielleicht sogar tatsächlich zum Vergnügen.“ Nachweislich ist das nicht."
+    }
+   ]
+  },
+  {
+   "frage": "5. Es ist nicht ungewöhnlich, dass in der Ukraine und Frankreich nur einzelne Stücke von Knocheninstrumenten gefunden wurden.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Davon steht im Text nichts. (In Frankreich lagen die Überreste von 22 Vogelknochenflöten nebeneinander.)"
+    }
+   ]
+  },
+  {
+   "frage": "6. In den Tropfsteinhöhlen konnten die Menschen Steine mit natürlichen Klangeigenschaften als Instrument nutzen.",
+   "optionen": [
+    "richtig (+)",
+    "falsch (–)",
+    "nicht im Text (x)"
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Auch sogenannte Litophone, Steine mit natürlichen Resonanzen, gibt es in den Tropfsteinhöhlen. ‚Die Lamellenartigen Steinstrukturen funktionieren wie eine Art ^Natur-Xylofon^.‘“"
+    }
+   ]
+  },
+  {
+   "frage": "7. Welche Überschrift trifft die Aussage des Textes am besten?",
+   "optionen": [
+    "Instrumente für steinzeitliche Rituale",
+    "Älteste Flöte der Welt in Höhle entdeckt",
+    "In der Steinzeit: Musik und Instrumente unserer Vorfahren"
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Der Text berichtet über ^verschiedene Instrumente^ der Steinzeit (Flöten, Schwirrhölzer, Litophone) und über Musik allgemein – nicht nur über Rituale oder einen einzelnen Fund."
+    }
+   ]
+  }
+ ]
+}

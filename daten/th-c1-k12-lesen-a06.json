@@ -1,0 +1,82 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 12, Aufgabe 6 (Lesen, ÖSD Teil 1)",
+ "titel": "Emotionen am Arbeitsplatz? – Welche Antwort passt?",
+ "hinweis": "Lies den Text im Heft („Emotionen am Arbeitsplatz?“) und wähle bei jeder Aufgabe die richtige Antwort. Das Beispiel ist im Heft schon gelöst und hier nicht dabei.",
+ "fragen": [
+  {
+   "frage": "1. Das Unterdrücken von Emotionen am Arbeitsplatz …",
+   "optionen": [
+    "kann zu gesundheitlichen Problemen führen.",
+    "ist menschlich.",
+    "sorgt für mehr Leistung."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Im schlimmsten Fall könne ein solches Verhalten ^krank machen^, indem es etwa zur Entwicklung eines Burnout-Syndroms beitrage.“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Ein offener Umgang mit Emotionen am Arbeitsplatz sorgt laut Forschenden dafür, dass …",
+   "optionen": [
+    "man Wut oder Trauer am Kollegium auslassen kann.",
+    "eine gute Arbeitsatmosphäre geschaffen wird.",
+    "die Effektivität aus dem Fokus gerät."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Gefühle im Job zu zeigen sorgt für mehr Verständnis untereinander und ^schafft eine gute Basis für die Zusammenarbeit^.“ – Wutausbrüche sind dagegen „natürlich nicht in Ordnung“."
+    }
+   ]
+  },
+  {
+   "frage": "3. Es zeugt von emotionaler Intelligenz, wenn man im Job …",
+   "optionen": [
+    "Gefühlsausbrüche anderer gut ertragen kann.",
+    "in der Lage ist, Emotionen detailliert im Team zur Sprache zu bringen.",
+    "die eigenen Emotionen unter Kontrolle hat."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… die Fähigkeit, Gefühle anderer wahrzunehmen und empathisch auf sie zu reagieren, aber auch ^die eigenen Emotionen zu bemerken, angemessen auszudrücken und zu steuern^ und zu beeinflussen.“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Laut Studienergebnissen …",
+   "optionen": [
+    "reagierten Frauen emotionaler auf Kritik als Männer.",
+    "zeigen Männer im Job ihre Gefühle anders als ihre Kolleginnen.",
+    "sind jüngere Arbeitnehmende verschlossener als die ältere Belegschaft."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Einer britischen Studie zufolge zeigen ^Männer Emotionen im Job generell viel stärker und offener als Frauen^. … Auch darin, wie sie Emotionen am Arbeitsplatz ausdrücken, unterscheiden sich die Geschlechter …“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Für Führungskräfte wird es wichtiger, …",
+   "optionen": [
+    "Emotionen im Team zuzulassen und strategisch zu nutzen.",
+    "dass ihr Team ihre Arbeit wertschätzt und unterstützt.",
+    "in einem kooperativen modernen Arbeitsumfeld tätig sein zu müssen."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… auch für Führungskräfte scheint emotionale Intelligenz heute unerlässlicher zu werden. Das Konzept der ‚Emotionalen Führung‘ gibt Gefühlen im Arbeitskontext Raum. Es konzentriert sich sogar ^auf den strategischen Umgang mit ihnen^ …“"
+    }
+   ]
+  }
+ ]
+}

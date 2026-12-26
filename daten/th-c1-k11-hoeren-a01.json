@@ -1,0 +1,47 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 11, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 2)",
+ "titel": "Radiointerview über Sprachenlernen bei Kindern – stimmt, stimmt nicht oder nichts gesagt?",
+ "hinweis": "Du hörst ein Radiointerview mit einer Wissenschaftlerin (zwei Mal). Stimmt die Aussage, stimmt sie nicht, oder wird dazu nichts gesagt?",
+ "liste": [
+  "stimmt",
+  "stimmt nicht",
+  "dazu wird nichts gesagt"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Es gibt noch kein vollumfängliches Verständnis dafür, welche kognitiven Leistungen Kinder beim Sprachenlernen erbringen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Frau Behrens beschreibt eine Studie zur Verarbeitung der Muttersprache bei ungeborenen Kindern.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Babys haben einen Vorteil, wenn sie nach der Geburt mehrere Sprachen lernen.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "4. Frau Behrens erklärt, was Babys beim Identifizieren einzelner Wörter hilft.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Frau Behrens erklärt sich die Zunahme an Sprachdefiziten mit der Mediennutzung der Eltern und Kinder.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Frau Behrens meint, dass Eltern in der Lage sein sollten, ihre Kleinkinder von digitalen Medien fernzuhalten.",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

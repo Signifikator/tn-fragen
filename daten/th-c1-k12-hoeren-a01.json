@@ -1,0 +1,57 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 12, Aufgabe 1 (Hören, telc Teil 2)",
+ "titel": "Radiosendung über Träume – Welche Aussage passt am besten?",
+ "hinweis": "Du hörst den Anfang einer Radiosendung (nur einmal). Welche Aussage (a, b oder c) passt am besten?",
+ "fragen": [
+  {
+   "frage": "1. Professor Martens sagt, dass …",
+   "optionen": [
+    "viele sich nicht an ihre nächtlichen Träume erinnern.",
+    "manche Menschen mehr und intensiver träumen als andere.",
+    "es vom Alter abhängt, wie gut man lernen kann, auf Träume zu achten."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Wir Menschen träumen …",
+   "optionen": [
+    "immer dann, wenn uns am Tag etwas sehr beschäftigt.",
+    "weil unser Gehirn auch im Schlaf aktiv ist.",
+    "um zu trainieren, wie wir mit bestimmten Situationen tagsüber besser umgehen können."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Traumarbeit heißt für Martens, die Grundfrage zu stellen, …",
+   "optionen": [
+    "was unsere Träume bedeuten.",
+    "warum bestimmte Symbole im Traum immer wieder auftauchen.",
+    "wie im Traum Erlebtes mit realen Erfahrungen zusammenhängt."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "4. Es gibt in Träumen Grundmuster, die …",
+   "optionen": [
+    "als Dinge oder Personen auftauchen.",
+    "bei allen verschieden ausgeprägt sind.",
+    "sich über Zeit und Raum nicht verändern."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Durch die Beschäftigung mit seinen Träumen …",
+   "optionen": [
+    "kann man seine psychische Gesundheit erhalten oder herstellen.",
+    "steigert man seine Motivation im Alltag.",
+    "kann man wiederkehrende Albträume loswerden."
+   ],
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

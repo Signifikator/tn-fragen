@@ -1,0 +1,77 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 9, Aufgabe 1 (Hören, telc Teil 2)",
+ "titel": "Radiosendung über Influencer – Welche Aussage passt am besten?",
+ "hinweis": "Du hörst eine Radiosendung (nur einmal). Welche Aussage (a, b oder c) passt am besten?",
+ "fragen": [
+  {
+   "frage": "1. Influencerinnen und Influencer …",
+   "optionen": [
+    "können soziale Medien nutzen, um die Reichweite ihrer Inhalte zu vergrößern.",
+    "können ihre Popularität nutzen, um andere zum Erwerb von unterschiedlichen Waren zu bewegen.",
+    "können ihre Bekanntheit nutzen, um Marketingstrategien zu testen."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Werbung von Influencerinnen und Influencern …",
+   "optionen": [
+    "funktioniert bei Getränken besonders gut.",
+    "führt bei einer großen Mehrheit der Jugendlichen zum Kauf.",
+    "ist stark am Steigen."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "3. Followerinnen und Follower …",
+   "optionen": [
+    "kann man auf Produkte aufmerksam machen, die ihren Interessen entsprechen.",
+    "wählen Kanäle von Unternehmen, deren Produkte sie gut finden.",
+    "wenden sich an Influencerinnen und Influencer, die sie als vertrauensvoll wahrnehmen."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Jugendliche …",
+   "optionen": [
+    "finden es wichtig, bestimmten Influencerinnen und Influencern zu folgen.",
+    "lernen von Influencerinnen oder Influencern, wie sie z. B. durch Mode sozialen Anschluss erhalten.",
+    "übersehen den Einfluss von Influencerinnen und Influencern auf ihre eigene Persönlichkeit."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. In der Studie zeigte sich, …",
+   "optionen": [
+    "dass die jüngeren Jugendlichen besonders materialistisch eingestellt sind.",
+    "dass es bei jüngeren Jugendlichen eher zu Impulskäufen kommt.",
+    "dass Jugendliche ihre Käufe bereuen, wenn ihre Gefühle zu den Influencerinnen und Influencern abnehmen."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. Herr Novak findet es problematisch, …",
+   "optionen": [
+    "dass Influencer auch Produkte bewerben, von denen sie nicht überzeugt sind.",
+    "dass Influencer Produkte ohne Gegenleistung bewerben dürfen.",
+    "dass Werbung nicht in jedem Fall gekennzeichnet werden muss."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "7. Um Jugendliche besser zu schützen, …",
+   "optionen": [
+    "wurde nützliches Material für den Einsatz im Unterricht entwickelt.",
+    "sollte Schülern und Schülerinnen ein Handbuch zu Influencer-Marketing empfohlen werden.",
+    "wird gerade eine Gesetzesänderung geprüft."
+   ],
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

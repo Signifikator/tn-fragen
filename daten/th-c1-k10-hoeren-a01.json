@@ -1,0 +1,57 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 10, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 4)",
+ "titel": "Vortrag über den Umgang mit Herausforderungen – Welche Antwort stimmt?",
+ "hinweis": "Du hörst den Anfang eines Vortrags (zwei Mal). Wähle bei jeder Aufgabe die richtige Lösung.",
+ "fragen": [
+  {
+   "frage": "1. In unserer heutigen Gesellschaft …",
+   "optionen": [
+    "hat das Erreichen von Zielen einen hohen Stellenwert.",
+    "setzt die Psychologie ihren Fokus auf Selbstoptimierung.",
+    "wird Ehrgeiz zunehmend kritisch gesehen."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Was macht uns Menschen ganz besonders glücklich?",
+   "optionen": [
+    "Unsere Ziele leicht zu erreichen.",
+    "Wenn wir eine Herausforderung meistern, nachdem wir uns bemüht haben.",
+    "Immer wieder nach großen Herausforderungen zu suchen."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Wenn man sich Ziele setzt, gilt es, …",
+   "optionen": [
+    "durchzuhalten.",
+    "Hindernisse allein zu überwinden.",
+    "Anzeichen von Überforderung zu erkennen."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "4. Die Psychologie …",
+   "optionen": [
+    "sieht im Aufgeben ein Scheitern an den eigenen Zielen.",
+    "bezeichnet Aufgeben als persönlichen Anpassungsprozess.",
+    "geht davon aus, dass Aufgeben mit Frustration verbunden ist."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Nach dem Aufgeben …",
+   "optionen": [
+    "muss man seine Fähigkeiten neu definieren und regulieren.",
+    "kommt es zunächst zu einer Beeinträchtigung der Lebensqualität.",
+    "kann durch passendere Prioritäten das Selbstwertgefühl gesteigert werden."
+   ],
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}
