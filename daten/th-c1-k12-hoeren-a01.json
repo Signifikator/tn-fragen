@@ -11,7 +11,12 @@
     "es vom Alter abhängt, wie gut man lernen kann, auf Träume zu achten."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Prof. Martens:",
+     "text": "„Wenn ich beim Aufstehen direkt an die Todos des Tages denke, komme ich erst gar nicht auf die Idee, mich aktiv mit meinem Traum zu beschäftigen und ^erinnere mich nicht^.“ *(Alle Menschen träumen jede Nacht – viele erinnern sich nur nicht.)*"
+    }
+   ]
   },
   {
    "frage": "2. Wir Menschen träumen …",
@@ -21,7 +26,12 @@
     "um zu trainieren, wie wir mit bestimmten Situationen tagsüber besser umgehen können."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Prof. Martens:",
+     "text": "„Ja, ^das Gehirn lässt sich nicht abschalten^ – und unsere nächtlichen Träume sind das Resultat.“ *(Eine zusätzliche Funktion ist nur Spekulation.)*"
+    }
+   ]
   },
   {
    "frage": "3. Traumarbeit heißt für Martens, die Grundfrage zu stellen, …",
@@ -31,7 +41,12 @@
     "wie im Traum Erlebtes mit realen Erfahrungen zusammenhängt."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Prof. Martens:",
+     "text": "„Wir stellen die Grundfrage, ^was mein Traum mit dem zu tun hat, was aktuell in meinem Leben passiert^, und was ich daraus schließen kann.“"
+    }
+   ]
   },
   {
    "frage": "4. Es gibt in Träumen Grundmuster, die …",
@@ -41,7 +56,12 @@
     "sich über Zeit und Raum nicht verändern."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Prof. Martens:",
+     "text": "„Grundmuster sind zwar im Kern ähnlich, ^unterscheiden sich aber von Mensch zu Mensch^.“"
+    }
+   ]
   },
   {
    "frage": "5. Durch die Beschäftigung mit seinen Träumen …",
@@ -51,7 +71,12 @@
     "kann man wiederkehrende Albträume loswerden."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Prof. Martens:",
+     "text": "„Wenn man sich mit negativen Träumen auseinandersetzt und diese bewältigt, ^verschwinden sie^. Das ist ein schöner Effekt.“"
+    }
+   ]
   }
  ]
 }

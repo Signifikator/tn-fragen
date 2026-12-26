@@ -11,7 +11,12 @@
     "immer auch andere diskriminiert."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Lürsen:",
+     "text": "„Durch unsere Wortwahl beschreiben wir die Wirklichkeit, aber wir ^beeinflussen auch, wie wir und unsere Gesprächspartner die Wirklichkeit sehen^.“ *(Beispiel: „Flüchtlingswelle“ statt „Migrationsbewegung“)*"
+    }
+   ]
   },
   {
    "frage": "2. Herr Segebrecht plädiert für …",
@@ -21,7 +26,12 @@
     "die Kennzeichnung von Wörtern mit Sternchen oder Doppelpunkt."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Herr Segebrecht:",
+     "text": "„Um nicht auszugrenzen oder zu diskriminieren, sollten Wörter und Formulierungen bewusst gewählt werden, und zwar so, dass ^sich Personen aller Geschlechter angesprochen und eingeschlossen fühlen^.“"
+    }
+   ]
   },
   {
    "frage": "3. Mit welchem Argument gegen das Gendern stimmt die Expertin überein?",
@@ -31,7 +41,12 @@
     "Die schlechte Lesbarkeit von Texten."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Lürsen:",
+     "text": "„Denn konsequente Mehrfachnennungen oder Kennzeichnungen mit Sonderzeichen ^stören das flüssige Lesen von Texten^. In diesem Punkt ^gebe ich als Journalistin den Gegner:innen sogar recht^.“"
+    }
+   ]
   },
   {
    "frage": "4. Wissenschaftliche Studien belegen, dass …",
@@ -41,7 +56,12 @@
     "offizielle Regeln Sprachwandel vereinfachen."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Herr Segebrecht:",
+     "text": "„Aus der Forschung wissen wir, dass Menschen ^Neuerungen in der Sprache immer zunächst kritisch gegenüberstehen^, erinnern wir uns nur an die Diskussionen um die Rechtschreibreform.“"
+    }
+   ]
   }
  ]
 }

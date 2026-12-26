@@ -16,32 +16,62 @@
   {
    "frage": "1. Es gibt noch kein vollumfängliches Verständnis dafür, welche kognitiven Leistungen Kinder beim Sprachenlernen erbringen.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Behrens:",
+     "text": "„Trotzdem haben wir diese geistige Höchstleistung, die die Kinder erbringen, ^immer noch nicht vollständig verstanden^.“"
+    }
+   ]
   },
   {
    "frage": "2. Frau Behrens beschreibt eine Studie zur Verarbeitung der Muttersprache bei ungeborenen Kindern.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Behrens:",
+     "text": "„Forschende haben ^1 bis 5 Tage alte Babys^ in einem Krankenhaus untersucht. … Die Muttersprache der Babys war Französisch.“ *(Die Studie untersuchte Neugeborene, nicht ungeborene Kinder.)*"
+    }
+   ]
   },
   {
    "frage": "3. Babys haben einen Vorteil, wenn sie nach der Geburt mehrere Sprachen lernen.",
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "– (nicht im Hörtext):",
+     "text": "Es heißt nur, Babys könnten im ersten Lebensjahr jede Sprache lernen, aber ^durch ihre Erfahrungen im Mutterleib^ seien sie ^besser auf das Erlernen der Muttersprache vorbereitet^. Ein Vorteil beim Lernen mehrerer Sprachen wird nicht erwähnt."
+    }
+   ]
   },
   {
    "frage": "4. Frau Behrens erklärt, was Babys beim Identifizieren einzelner Wörter hilft.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Behrens:",
+     "text": "„Der Babytalk zeichnet sich durch eine besonders melodiöse und langsamere Art des Sprechens aus. … ^Dies erleichtert es Babys, einzelne Wörter zu erfassen^ und schließlich zu verstehen.“"
+    }
+   ]
   },
   {
    "frage": "5. Frau Behrens erklärt sich die Zunahme an Sprachdefiziten mit der Mediennutzung der Eltern und Kinder.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Behrens:",
+     "text": "„In Deutschland haben Sprachentwicklungsstörungen in den letzten zehn Jahren um circa 60 % zugenommen. Die meisten Wissenschaftlerinnen und Wissenschaftler, auch ich, ^führen das auf einen übermäßigen Medienkonsum zurück^.“"
+    }
+   ]
   },
   {
    "frage": "6. Frau Behrens meint, dass Eltern in der Lage sein sollten, ihre Kleinkinder von digitalen Medien fernzuhalten.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Behrens:",
+     "text": "„Es ist ^unrealistisch, dass Eltern Medien und Smartphone ganz von ihren Kleinkindern fernhalten^ …“"
+    }
+   ]
   }
  ]
 }

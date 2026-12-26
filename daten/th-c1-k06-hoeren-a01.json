@@ -16,27 +16,52 @@
   {
    "frage": "1. Ulrike Karimi ist mit einem Fitness-Tracker am Arm sportlich viel aktiver als ohne.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Karimi:",
+     "text": "„Ich habe an mir selbst festgestellt, dass ^ich viel aktiver bin und mich deutlich mehr bewege, wenn ich meine Fitness-Uhr umhabe^.“"
+    }
+   ]
   },
   {
    "frage": "2. Fitness-Tracker haben in Frau Karimis Studien einen messbaren positiven Einfluss auf die Gesundheit gezeigt.",
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "– (nicht im Hörtext):",
+     "text": "Zu messbaren Auswirkungen auf die Gesundheit wird im Interview nichts gesagt – nur zum Einfluss ^auf das Verhalten und die Einstellung zum Thema Gesundheit^."
+    }
+   ]
   },
   {
    "frage": "3. Viele Leistungssportler werden durch die Tracker noch zusätzlich motiviert.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Karimi:",
+     "text": "„Ein zweiter Nutzertyp, das sind Menschen, die Leistungssport betreiben … Sie ^brauchen keine zusätzliche Motivation^ und nutzen die Geräte eher, um mehr über ihren Körper zu lernen und um ihr Training zu optimieren.“"
+    }
+   ]
   },
   {
    "frage": "4. Fitness-Tracker sind für Menschen mit einer hohen Eigenmotivation klar zu empfehlen.",
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Karimi:",
+     "text": "„Darum haben besonders Menschen, die von sich aus sehr gern Sport treiben und sich bewegen, ^einen hohen Nutzen von den Geräten^ … Für sie sind die Geräte auf jeden Fall super.“"
+    }
+   ]
   },
   {
    "frage": "5. Das Risiko der Datensicherheit ist der Hauptgrund, Fitness-Tracker nicht mehr weiter zu nutzen.",
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Frau Karimi:",
+     "text": "„Unsere Studie hat verschiedene Gründe ermittelt … ^Einen Hauptgrund ließ sich da nicht feststellen.^ Frustration ist einfach ein Anlass …“"
+    }
+   ]
   }
  ]
 }

@@ -11,7 +11,12 @@
     "wird Ehrgeiz zunehmend kritisch gesehen."
    ],
    "richtig": 0,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Georg Weiss:",
+     "text": "„Unsere Gesellschaft zeichnet sich durch ^Erfolgsorientierung^ aus. … Natürlich ^sind Ziele wichtig^, sowohl für die gesellschaftliche Entwicklung als auch für unsere ganz persönliche.“"
+    }
+   ]
   },
   {
    "frage": "2. Was macht uns Menschen ganz besonders glücklich?",
@@ -21,7 +26,12 @@
     "Immer wieder nach großen Herausforderungen zu suchen."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Georg Weiss:",
+     "text": "„Wenn wir etwas geschafft haben, ^für das wir uns anstrengen mussten, befriedigt uns das besonders^. Das Meistern von Herausforderungen führt also dazu, dass wir uns wohlfühlen.“"
+    }
+   ]
   },
   {
    "frage": "3. Wenn man sich Ziele setzt, gilt es, …",
@@ -31,7 +41,12 @@
     "Anzeichen von Überforderung zu erkennen."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Georg Weiss:",
+     "text": "„Die Kunst ist also, ^zu erkennen, wann sich Dranbleiben lohnt und wann Aufgeben besser ist^. … Da ist es wichtig, genau auf die Signale des Körpers zu hören …“"
+    }
+   ]
   },
   {
    "frage": "4. Die Psychologie …",
@@ -41,7 +56,12 @@
     "geht davon aus, dass Aufgeben mit Frustration verbunden ist."
    ],
    "richtig": 1,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Georg Weiss:",
+     "text": "„Doch im Grunde hat das Aufgeben nicht viel mit Scheitern zu tun. ^In der Psychologie spricht man vielmehr von Anpassung.^“"
+    }
+   ]
   },
   {
    "frage": "5. Nach dem Aufgeben …",
@@ -51,7 +71,12 @@
     "kann durch passendere Prioritäten das Selbstwertgefühl gesteigert werden."
    ],
    "richtig": 2,
-   "belege": []
+   "belege": [
+    {
+     "stelle": "Georg Weiss:",
+     "text": "„Im nächsten Schritt lassen sich dann ^neue, passende Prioritäten und erreichbare Ziele definieren^ … Wenn das angepasste Ziel schließlich erreicht wird, ^wachsen damit Selbstbewusstsein und Wohlbefinden^ und die Lebensqualität.“"
+    }
+   ]
   }
  ]
 }
