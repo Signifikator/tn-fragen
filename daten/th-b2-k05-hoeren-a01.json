@@ -1,0 +1,41 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 5, Aufgabe 1 (Hören, telc Teil 3)",
+ "titel": "Kurze Ansagen – richtig (+) oder falsch (–)?",
+ "hinweis": "Du hörst fünf kurze Ansagen (nur einmal). Sind die Aussagen richtig (+) oder falsch (–)?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Auf dem Markt können technische Geräte repariert werden.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Der Museumseintritt ist am Sonntag für alle Besucher frei.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Die Veranstaltung kann man noch dieses Wochenende online buchen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Man kann anrufen und Eintrittskarten zur Automesse gewinnen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Am Candidplatz soll man wegen eines kaputten LKW besonders vorsichtig fahren.",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

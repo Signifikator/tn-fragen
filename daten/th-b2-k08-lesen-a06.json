@@ -1,0 +1,109 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 8, Aufgabe 6 (Lesen, Goethe-Zertifikat Teil 1)",
+ "titel": "Veränderungen im Leben – Auf wen trifft die Aussage zu?",
+ "hinweis": "Du liest ein Forum, in dem vier Personen über Veränderungen in ihrem Leben schreiben. Die Personen können mehrmals gewählt werden. Das Beispiel (0 – Lars) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "a – Johanna",
+  "b – Lars",
+  "c – Arno",
+  "d – Sandra"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Wer hätte schon als Kind gern mehr von der Welt gesehen?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Sandra: „Als Kind hatte ich immer ^Fernweh^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "2. Wem sind Vertrautheit und Beständigkeit im Beruf sehr wichtig?",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Johanna: „Ich bin mit meinem beruflichen und privaten Leben zufrieden … Seit 20 Jahren arbeite ich in derselben Kita … bei meiner jetzigen Stelle weiß ich, woran ich bin …“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Wer hat Angst, dass ein Unfall das Leben verändern könnte?",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Arno: „… was passiert, wenn ich zum Beispiel krank werde oder einen ^Unfall^ habe und nicht mehr arbeiten kann.“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Für wen musste sich ständig etwas ändern, damit er/sie sich wohlfühlen konnte?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Lars: „… Wenn sich länger nichts in meinem Leben verändert hat, war mir langweilig.“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Wer hält berufliche Veränderungen wichtig für die Karriere?",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Arno: „Besonders im Beruf ist das so. … Wenn man sich ^beruflich weiterentwickeln^ will, wäre das auch keine gute Idee.“"
+    }
+   ]
+  },
+  {
+   "frage": "6. Für wen war es unverständlich, dass andere sich örtlich nie verändern wollten?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Sandra: „Ich konnte gar nicht verstehen, dass sie das Leben außerhalb dieser Kleinstadt überhaupt nicht interessierte.“"
+    }
+   ]
+  },
+  {
+   "frage": "7. Wem machen die Möglichkeiten, durch Jobwechsel neue Erfahrungen zu sammeln, Angst?",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Johanna: „Was ist, wenn mir es in der neuen Kita doch nicht gefällt? … Die Kinder sind da viel schneller!“"
+    }
+   ]
+  },
+  {
+   "frage": "8. Wer ist überrascht, dass ein Mensch das Leben so positiv verändern kann?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Lars: „… Das war die beste Veränderung meines Lebens! ^Unglaublich!^“"
+    }
+   ]
+  },
+  {
+   "frage": "9. Wer lebt nach einem einschneidenden Ereignis wieder in der Heimat?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "Sandra: „Vor drei Jahren hatte ich dann einen schweren Unfall. … ich bin zurück in die Stadt meiner Kindheit gezogen und wohne jetzt neben meinen Eltern.“"
+    }
+   ]
+  }
+ ]
+}

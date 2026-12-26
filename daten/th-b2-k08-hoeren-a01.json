@@ -1,0 +1,41 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 8, Aufgabe 1 (Hören, telc Teil 1)",
+ "titel": "Nachrichtensendung – richtig (+) oder falsch (–)?",
+ "hinweis": "Du hörst eine Nachrichtensendung (nur einmal). Sind die Aussagen richtig (+) oder falsch (–)?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Die Teens finden, dass in Mode, Medien und Musik schon viel für Diversity gemacht wird.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Der Stuhl aus dem Grab in Endsee ist ungefähr 600 Jahre alt.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Nach einer Initiative in Niedersachsen sollen Fluggäste ihre Tickets in Zukunft frühestens am Abreisetag bezahlen müssen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. In den Ferien werden nur wenige Tiere aus dem Heim geholt.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. In Köln wurde eine Bombe erfolgreich entschärft, wegen der zuvor tausende Menschen evakuiert wurden.",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

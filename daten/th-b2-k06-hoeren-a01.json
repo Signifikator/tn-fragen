@@ -1,0 +1,67 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 6, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 2)",
+ "titel": "Interview über Patienten aus anderen Kulturen – Welche Antwort stimmt?",
+ "hinweis": "Du hörst im Radio ein Interview mit einer Persönlichkeit aus der Wissenschaft (zwei Mal). Wähle bei jeder Aufgabe die richtige Lösung.",
+ "fragen": [
+  {
+   "frage": "1. Bei der Kommunikation mit Patienten, die kaum Deutsch können, …",
+   "optionen": [
+    "fehlen den Ärzten Übersetzungsprogramme.",
+    "ist die Sprache nicht das einzige Problem.",
+    "haben Verwandte Probleme mit dem Übersetzen."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Ja-/Nein-Fragen zu stellen ist schlecht, weil …",
+   "optionen": [
+    "die Fragen in einigen Kulturen unhöflich sind.",
+    "die Übersetzer die Fragen oft falsch übersetzen.",
+    "man aus Höflichkeit eine falsche Antwort bekommen kann."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "3. Am Anfang der Fortbildung …",
+   "optionen": [
+    "lernen die Teilnehmenden den Einfluss anderer Kulturen kennen.",
+    "sind sie schockiert über ihre Vorurteile.",
+    "erkennen sie, was andere Kulturen über sie denken."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Wenn Patienten mit vielen Verwandten zur Ärztin oder zum Arzt kommen, …",
+   "optionen": [
+    "kann das Deutsche irritieren, weil sie es nicht kennen.",
+    "sollten sie auch bei der Untersuchung dabei sein dürfen.",
+    "sollte die Ärztin zuerst mit der kranken Person reden."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "5. Welche Probleme kann es bei der Diagnose geben?",
+   "optionen": [
+    "Nur die Verwandten sollen von der Diagnose erfahren.",
+    "Die Patienten verstehen die Diagnose nicht.",
+    "Sie glauben nicht, dass die Diagnose stimmt."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Wann werden Diagnose und Maßnahmen von den Patienten akzeptiert?",
+   "optionen": [
+    "Wenn der Arzt den Patienten gründlich untersucht hat.",
+    "Wenn sich der Arzt um eine gute Beziehung bemüht.",
+    "Wenn die Patienten gute Medikamente bekommen."
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

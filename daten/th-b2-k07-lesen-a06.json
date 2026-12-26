@@ -1,0 +1,81 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 7, Aufgabe 6 (Lesen, telc Teil 1)",
+ "titel": "Lernen und Studieren – Welche Überschrift passt zu welchem Text?",
+ "hinweis": "Im Heft ordnest du den fünf Texten die passende Überschrift (a–j) zu. Jede Überschrift passt höchstens zu einem Text.",
+ "liste": [
+  "Apps verändern das Sprachenlernen",
+  "Diese Sprachen lernt die Welt",
+  "In Deutschland studieren?",
+  "Lehrerinnen und Lehrer für mehr Chancengleichheit in der Schule",
+  "Sinkende Kompetenzen und wachsende Bildungsungerechtigkeit",
+  "Sprachenlernen, aber wie?",
+  "Stress begünstigt Prüfungsangst",
+  "Studium früher und heute",
+  "Tipps gegen Prüfungsangst",
+  "Welche Fremdsprachen helfen im Job?"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j"
+ ],
+ "fragen": [
+  {
+   "frage": "Text 1",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Der Bericht ‚Bildung in Deutschland 2022‘ zeigt deutlich, dass die bildungspolitischen Ziele … klar verfehlt wurden. … Trend bei den ^Kompetenzen^ von Schülerinnen und Schülern geht immer weiter nach unten, die ^Bildungsungerechtigkeit^ dagegen nimmt immer mehr zu.“"
+    }
+   ]
+  },
+  {
+   "frage": "Text 2",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Seit der ersten deutschsprachigen Universitätsgründung 1348 in Prag hat sich einiges verändert. … Zugang zu universitärer Bildung erhielten ohnehin nur Söhne reicher Adeliger … Im Wintersemester 2021/2022 waren rund 2,95 Millionen Studierende …“ – ^früher und heute^"
+    }
+   ]
+  },
+  {
+   "frage": "Text 3",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Die nächste tolle Reise planen … Sprache gibt es viele. Doch wie geht man es am besten an: ein Buch kaufen, eine App nutzen, Privatunterricht nehmen oder doch einen Kurs direkt im Ausland buchen?“ – ^Lerntypen^ und Methoden"
+    }
+   ]
+  },
+  {
+   "frage": "Text 4",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Der Zuger Severin Hacker hat Duolingo mitgegründet … Der Duolingo-Sprachreport ermittelt … Die Top 10 unter den mit Duolingo gelernten Fremdsprachen waren 2021 Englisch, Spanisch, Französisch …“ – ^Diese Sprachen lernt die Welt^"
+    }
+   ]
+  },
+  {
+   "frage": "Text 5",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Prüfungen sind Ausnahmesituationen … Dass sie nervös machen, ist völlig normal. Übertriebene Furcht schränkt allerdings die geistige Leistungsfähigkeit ein. … ^Prüfungsangst^ kann auch heftige körperliche Reaktionen wie Durchfall oder Übelkeit auslösen.“"
+    }
+   ]
+  }
+ ]
+}

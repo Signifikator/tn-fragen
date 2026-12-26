@@ -1,0 +1,66 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 7, Aufgabe 1 (Hören, telc Teil 2)",
+ "titel": "Interview über das Seniorenstudium – richtig (+) oder falsch (–)?",
+ "hinweis": "Du hörst ein Rundfunk-Interview (nur einmal). Sind die Aussagen richtig (+) oder falsch (–)?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. Die Zahl der studierenden Senioren und Seniorinnen in Deutschland steigt.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Heutige Seniorinnen mussten in ihrer Jugend oft sofort nach der Schule einen Beruf ergreifen und arbeiten.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Die überwiegende Zahl älterer Studierender ist weiblich.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Für ein Seniorenstudium muss man immer das Abitur nachweisen.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Seniorinnen und Senioren wollen nur in seltenen Fällen einen akademischen Grad erreichen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Die Studiengebühren für ein Seniorenstudium sind überall gleich geregelt und hängen von der Anzahl der Kurse ab.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "7. Ältere Studierende wählen Fächer, die auch von jungen häufig belegt werden.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "8. Jüngere Studierende sind fachlich meist besser als die älteren Kommilitonen.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "9. Älteren Studierenden fällt der Umgang mit digitalen Medien im Studium schwer.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "10. Der Studienführer enthält die Zulassungsbedingungen für alle deutschen Unis.",
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}
