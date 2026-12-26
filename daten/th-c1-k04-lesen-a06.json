@@ -1,0 +1,81 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 4, Aufgabe 6 (Lesen, telc Teil 2)",
+ "titel": "Wie Kinder auf den Geschmack kommen – In welchem Abschnitt steht das?",
+ "hinweis": "Lies den Text im Heft (Abschnitte a–e). In welchem Abschnitt findest du die Antwort? Es gibt jeweils nur eine richtige Lösung. Das Beispiel (0 – a) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "Abschnitt a",
+  "Abschnitt b",
+  "Abschnitt c",
+  "Abschnitt d",
+  "Abschnitt e"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e"
+ ],
+ "fragen": [
+  {
+   "frage": "1. In welchem Abschnitt warnt der Autor?",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… Übergewicht bereits im Kindesalter ist inzwischen zu einem großen Problem geworden. ^Deshalb sollten Eltern sich hier auf jeden Fall nicht darauf verlassen^, dass extreme Essensvorlieben mit dem Alter abklingen. …“ (Abschnitt d)"
+    }
+   ]
+  },
+  {
+   "frage": "2. In welchem Abschnitt rät der Autor zu bestimmten Maßnahmen?",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Wie also kann man insbesondere jüngere skeptische Kinder dazu bringen, doch einmal etwas Gesundes zu probieren? Klar ist, dass der Nachwuchs sich von schimpfenden, sorgenvollen Eltern nicht überreden lässt. ^Geduld führt da schon viel eher zum Ziel.^“ (Abschnitt e)"
+    }
+   ]
+  },
+  {
+   "frage": "3. In welchem Abschnitt beruhigt der Autor?",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… Auch das ist kein Problem, denn ^zwischen acht und zwölf Jahren klingt die Neophobie dann meist einfach ab^.“ (Abschnitt c)"
+    }
+   ]
+  },
+  {
+   "frage": "4. In welchem Abschnitt erläutert der Autor mehrere Gründe?",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„So ist es kein Wunder, dass auch unsere Kinder … ablehnend reagieren. ^Evolutionspsychologisch betrachtet handelt es sich einfach um eine unbewusste Abwehr^ … Dieser Blick in die menschliche Evolutionsgeschichte zeigt auch, ^warum der Nachwuchs statt auf Kohl … auf Schokolade und fettige Pommes frites steht^.“ (Abschnitt b)"
+    }
+   ]
+  },
+  {
+   "frage": "5. In welchem Abschnitt gibt der Autor Tipps?",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… ^Beispielsweise sollten kleine Kinder Lebensmittel in die Hand nehmen dürfen und mit ihnen „spielen“^, damit sie Lust bekommen, sie zu essen.“ (Abschnitt e)"
+    }
+   ]
+  },
+  {
+   "frage": "6. In welchem Abschnitt rechtfertigt der Autor Vorlieben und Abneigungen?",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… ^Diese genetischen Voreinstellungen garantierten damals das Überleben und prägen unser Essverhalten bis heute.^“ (Abschnitt a)"
+    }
+   ]
+  }
+ ]
+}

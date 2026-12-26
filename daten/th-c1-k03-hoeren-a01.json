@@ -1,0 +1,57 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 3, Aufgabe 1 (Hören, telc Teil 1)",
+ "titel": "Unterschiedliche Meinungen zur Frauenquote – Welche Aussage passt zu wem?",
+ "hinweis": "Du hörst die Meinungen von sechs Personen (nur einmal). Welche Aussage (a–h) passt zu welcher Person? Zwei Aussagen passen nicht (hier b und g).",
+ "liste": [
+  "Die jetzigen Regeln für die Frauenquote gehen nicht weit genug.",
+  "Unternehmen kommen wegen der Quote in Schwierigkeiten.",
+  "Quotenfrauen müssen sich Anerkennung härter erarbeiten.",
+  "Mehr Frauen in Spitzenpositionen bringen dem Unternehmen Vorteile.",
+  "Ohne Druck von außen gibt es keine Veränderungen in Richtung Gleichberechtigung.",
+  "Unternehmen sollten in ihrer Personalpolitik nicht eingeschränkt werden.",
+  "Eine Frauenquote sollte in unserer Gesellschaft nicht nötig sein.",
+  "Unternehmen müssen wegen der Quote Maßnahmen zur Förderung von Frauen ergreifen."
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h"
+ ],
+ "fragen": [
+  {
+   "frage": "Sprecher / Sprecherin 1",
+   "richtig": 4,
+   "belege": []
+  },
+  {
+   "frage": "Sprecher / Sprecherin 2",
+   "richtig": 3,
+   "belege": []
+  },
+  {
+   "frage": "Sprecher / Sprecherin 3",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "Sprecher / Sprecherin 4",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "Sprecher / Sprecherin 5",
+   "richtig": 7,
+   "belege": []
+  },
+  {
+   "frage": "Sprecher / Sprecherin 6",
+   "richtig": 5,
+   "belege": []
+  }
+ ]
+}

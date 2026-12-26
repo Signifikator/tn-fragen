@@ -1,0 +1,81 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 1, Aufgabe 6 (Lesen, ÖSD Teil 2)",
+ "titel": "Welche Überschrift passt zu welchem Text?",
+ "hinweis": "Im Heft ordnest du den Texten 1–5 die passende Überschrift (A–K) zu. Pro Text passt nur eine Überschrift. Die Texte stehen im Testheft (Aufgabe 6).",
+ "liste": [
+  "Freiwilliges Soziales Jahr könnte bald verpflichtend werden",
+  "Regierung will Unterstützung für hilfsbedürftige Menschen ausbauen",
+  "Rückgang an Freiwilligen hätte fatale Auswirkungen auf Hilfsbedürftige",
+  "Vor- und Nachteile vom Jugend- und Bundesfreiwilligendienst",
+  "Einstieg junger Menschen in soziale Berufe könnte bald abnehmen",
+  "Negativer Trend beim freiwilligen Engagement fordert Organisationen zum Umdenken",
+  "Gleichbleibendes Interesse junger Männer an sozialen Berufen",
+  "Junge Freiwillige können Auswirkungen des Fachkräftemangels nicht abfedern",
+  "Weltweiter Gedenktag der ehrenamtlichen Tätigkeiten gewidmet",
+  "Aktionstag für Jugendliche zur Wertschätzung von sozialen Berufen erfolgreich"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "K"
+ ],
+ "fragen": [
+  {
+   "frage": "Text 1 (aus einer österreichischen Tageszeitung)",
+   "richtig": 8,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Heute, am 5. September, wird der ^internationale Tag der Wohltätigkeit^ begangen … Dieses Jahr liegt der Fokus darauf, die gesellschaftliche Bedeutung von ^freiwilliger Arbeit^ hervorzuheben.“"
+    }
+   ]
+  },
+  {
+   "frage": "Text 2 (aus einem deutschen Magazin)",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… Vor einigen Wochen hat die Bundesregierung aber beschlossen, die Mittel für die Freiwilligendienste stark zu kürzen. Dadurch wird ^jede vierte Freiwilligendienststelle wegfallen^, was ein großes Problem für die Einrichtungen und die Hilfsbedürftigen darstellen wird.“"
+    }
+   ]
+  },
+  {
+   "frage": "Text 3 (aus einem Schweizer Magazin)",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Immer weniger Schweizerinnen und Schweizer engagieren sich dauerhaft ehrenamtlich. … ^Deshalb engagieren sich viele nur für kurze Zeit^ und für bestimmte Projekte … Viele Freiwillige wünschen sich von ihren Vereinen und Organisationen ^mehr Flexibilität, Anerkennung und Kreativität^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Text 4 (aus einer österreichischen Regionalzeitung)",
+   "richtig": 9,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Der diesjährige Boys' Day … erreichte mehr Burschen als in den vorigen Jahren und rief durchweg ^positive Resonanz^ hervor. Ziel des Boys' Days ist es, Schülern ab der 7. Stufe Berufe in ^Gesundheits-, Pflege- und Sozialbereich^ näherzubringen.“"
+    }
+   ]
+  },
+  {
+   "frage": "Text 5 (aus einem deutschen Nachrichtenmagazin)",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… Durch die geplanten finanziellen Kürzungen beim Freiwilligendienst würde vielen jungen Menschen die Möglichkeit genommen, in soziale Berufe hineinzuschnuppern; für die Zukunft könnte das bedeuten, dass sich ^noch weniger Menschen für einen sozialen Beruf entscheiden^ und der Fachkräftemangel noch weiter ansteigen könnte.“"
+    }
+   ]
+  }
+ ]
+}

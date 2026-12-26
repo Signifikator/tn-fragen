@@ -1,0 +1,57 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 2, Aufgabe 1 (Hören, ÖSD Teil 1)",
+ "titel": "Radiosendung über Plastik – Welche Aussage stimmt?",
+ "hinweis": "Du hörst eine Radiosendung (zwei Mal). Wähle bei jeder Aufgabe die richtige Lösung.",
+ "fragen": [
+  {
+   "frage": "1. Das meiste Mikroplastik …",
+   "optionen": [
+    "wird bei der Zersetzung größerer Plastikteile frei.",
+    "entsteht durch den Abrieb von Autoreifen.",
+    "gelangt beim Waschen von Textilien mit Kunststofffasern in die Umwelt."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Die EU hat ein Gesetz verabschiedet, …",
+   "optionen": [
+    "das nachhaltige Alternativen zu Plastik fördert.",
+    "mit dessen Hilfe der Plastikmüll reduziert werden soll.",
+    "welches Einwegplastik generell verbietet."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Plastikalternativen aus Mais und Kartoffeln …",
+   "optionen": [
+    "sind immer biologisch abbaubar.",
+    "verbrauchen bei der Herstellung viele Ressourcen.",
+    "enthalten Stoffe, die schlecht für die Gesundheit sind."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Verpackungsmaterialien aus Pilzen …",
+   "optionen": [
+    "sind schwerer als Styropor.",
+    "werden in den USA bald hergestellt.",
+    "sind vollständig kompostierbar."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "5. Firmen wie Ohoo experimentieren mit Verpackungsmaterial aus Algen, …",
+   "optionen": [
+    "das nach Gebrauch sogar essbar ist.",
+    "das wie eine Haut um die Produkte gewickelt wird.",
+    "das durch einen speziellen Prozess von Giftstoffen befreit wird."
+   ],
+   "richtig": 0,
+   "belege": []
+  }
+ ]
+}

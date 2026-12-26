@@ -1,0 +1,111 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 3, Aufgabe 6 (Lesen, Goethe-Zertifikat Teil 3)",
+ "titel": "Ein Lob auf die deutsche Ingenieurin – Welcher Satz passt in welche Lücke?",
+ "hinweis": "Im Heft ergänzt du die Sätze a–j in den Lücken 1–8 des Kommentars. Zwei Sätze passen nicht (hier a und g). Das Beispiel (0) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "Die bisherigen Bemühungen, Mädchen für MINT-Fächer zu begeistern, reichen nicht aus.",
+  "Noch drastischer sieht es aus, wenn man Studenten mit ausländischer Staatsbürgerschaft aus der Statistik herausrechnet.",
+  "Nur etwa einer von fünf MINT-Bachelorabschlüssen wird von einer Frau gemacht.",
+  "Die Unternehmen bekommen die Folgen zu spüren, wenn trotz gutem Gehalt und attraktivem Arbeitsumfeld die Bewerbungen auf IT-Stellen ausbleiben.",
+  "Einen entscheidenden Vorteil haben wir schon: unsere Reputation.",
+  "Während die Zahl der Studenten in einem MINT-Fach über viele Jahre zugenommen hat, ist der Trend seit vier Jahren deutlich rückläufig.",
+  "Dies spiegelt sich in Geschlechtergleichheiten in Bezug auf Gehalt, Beförderungen und Karrierechancen wider.",
+  "Die Verdienstaussichten sind überdurchschnittlich gut, auch auf lange Sicht ist es ein Job so gut wie sicher.",
+  "Schon in der Grundschule ist gut jedes fünfte Kind im Mathematikunterricht abgehängt.",
+  "Mädchen müssten schon in der Schule viel mehr mit erfolgreichen Frauen in MINT-Karrieren vernetzt werden, die ihnen das Gegenteil beweisen."
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j"
+ ],
+ "fragen": [
+  {
+   "frage": "Lücke 1",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… jene Bereiche, in denen Deutschland jahrzehntelang für seine Expertise geschätzt wurde, haben es heute schwer. [1] ^Wenn sie Kundenaufträge nicht mehr annehmen können^, weil es niemanden gibt, der plant und rechnet …“"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 2",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… in den kommenden Wochen werden voraussichtlich so wenige junge Menschen wie lange nicht mehr ein technisches Studium beginnen. [2] Mehr noch: Auch der ^Anteil der Studienanfänger sinkt^ …“"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 3",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… waren im vergangenen Wintersemester … 20 Prozent weniger eingeschrieben als fünf Jahre zuvor. [3] ^Zumindest zu einem Teil sollte man dies^ für etwaige Arbeitsmarktprognosen auch tun, denn nur jeder Dritte internationale Student geht nach zehn Jahren einem Job in Deutschland nach …“"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 4",
+   "richtig": 8,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… Hier offenbart sich auch schon die Wurzel des Problems: [4] Mit den Jahren wird es nicht besser, ^in der neunten Klasse^ fehlen sogar fast jedem vierten Schüler grundlegende mathematische Fähigkeiten.“"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 5",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… MINT-Berufe sind und bleiben männlich konnotiert, was sich dann auch in den Hörsälen zeigt: [5] ^Damit belegt Deutschland den letzten Platz^ im europäischen Vergleich.“"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 6",
+   "richtig": 9,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… Physik für Nerds am obersten Ende der IQ-Skala, so das Klischee. [6] In der ^Ausweitung des Frauenanteils^ in technischen Berufen läge erhebliches Potenzial für den Arbeitsmarkt.“"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 7",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Gründe für ein Studium eines MINT-Fachs gibt es viele: [7] Auch für ^Sinnsucher^ ist ein MINT-Beruf geeignet …“ – „auch“ setzt einen weiteren Grund voraus."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 8",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… sind Ingenieure und Informatiker die wichtigste Ressource. [8] Setzen wir sie nicht weiter aufs Spiel, indem wir anderen das Feld überlassen.“"
+    }
+   ]
+  }
+ ]
+}

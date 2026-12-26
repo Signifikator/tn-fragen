@@ -1,0 +1,75 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 2, Aufgabe 6 (Lesen, ÖSD Teil 3)",
+ "titel": "Umfrage zur Klimakrise – Welcher Abschnitt passt in welche Lücke?",
+ "hinweis": "Im Heft fügst du die Abschnitte A–G an der richtigen Stelle (1–5) im Text ein. Achtung: Zwei Abschnitte passen nicht in den Text (hier C und F).",
+ "liste": [
+  "Rund 40 Prozent gaben an, Angst vor einem sozialen Abstieg aufgrund des Umbaus der Wirtschaft zu haben. …",
+  "Gut zwei Drittel sehen es etwa als sehr wichtig an, Wälder zu Mischwäldern umzubauen, … 85 Prozent der Befragten nahmen demnach bereits sehr starke oder starke Auswirkungen des Klimawandels wahr.",
+  "Nachhaltiges und ökologisches Wirtschaften ist auch eines der Themen, zu dem das Umweltbundesamt in regelmäßigen Abständen Befragungen in der Bevölkerung in Auftrag gibt.",
+  "57 Prozent halten beides für sehr wichtig, wie die am Donnerstag veröffentlichte Bevölkerungsumfrage zum Umweltbewusstsein 2022 ergab.",
+  "Die Befragung und Auswertung nahmen das ConPolicy-Institut sowie das Institut für ökologische Wirtschaftsforschung vor.",
+  "Auch die Bedenken gegen den Klimaschutz sind in den letzten Jahren gewachsen. …",
+  "72 Prozent der Befragten finden es zudem sehr wichtig, Rohstoffe und Güter stärker wiederzuverwerten und eine lange Produktnutzung zu fördern."
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G"
+ ],
+ "fragen": [
+  {
+   "frage": "Lücke 1 (nach: „Trotz vielfältiger Krisen ist der Umwelt- und Klimaschutz für die meisten Deutschen ein wichtiges Thema.“)",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Hinweis:",
+     "text": "„… Umwelt- und Klimaschutz … ein wichtiges Thema.“ → „57 Prozent halten ^beides^ für sehr wichtig“: „beides“ = Umweltschutz und Klimaschutz."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 2 (nach: „… als Reaktion auf die Folgen der Klimakrise entsprechend hoch ein.“)",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Hinweis:",
+     "text": "Vorher geht es um die ^Folgen der Klimakrise^; der Abschnitt nennt: „85 Prozent … nahmen … ^Auswirkungen des Klimawandels^ wahr“."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 3 (nach: „… Verringerung von Plastik in der Natur … zentrale Aufgabe der Politik.“)",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Hinweis:",
+     "text": "Vorher: Plastikmüll verringern; der Abschnitt ergänzt: „… ^Rohstoffe und Güter stärker wiederzuverwerten^ …“ – ein weiteres Umweltziel."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 4 (nach: „… dass die ökologische Transformation die Schere zwischen Arm und Reich … vergrößern könnte.“)",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Hinweis:",
+     "text": "Vorher: ^Schere zwischen Arm und Reich^; der Abschnitt nennt: „^Angst vor einem sozialen Abstieg^ aufgrund des Umbaus der Wirtschaft“."
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 5 (nach: „Für die repräsentative Studie wurden … 2072 Menschen ab 14 Jahren befragt.“)",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Hinweis:",
+     "text": "Vorher: ^Studie … befragt^; der Abschnitt erklärt, wer ^die Befragung und Auswertung^ vornahm."
+    }
+   ]
+  }
+ ]
+}

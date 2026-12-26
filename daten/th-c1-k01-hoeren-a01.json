@@ -1,0 +1,47 @@
+{
+ "quelle": "Kontext C1, Testheft Kapitel 1, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 1)",
+ "titel": "Podcast über Radiosendungen – Zu welcher Sendung passt die Aussage?",
+ "hinweis": "Du hörst einen Podcast über drei Radiosendungen. Zu welcher Sendung passt die Aussage? Das Beispiel (0 – Sendung 1) ist im Heft schon gelöst und hier nicht dabei. Die Aussagen kommen nicht in der gleichen Reihenfolge wie im Hörtext vor.",
+ "liste": [
+  "Sendung 1 – Trend Skepsis",
+  "Sendung 2 – Das starke Ich in der Gesellschaft",
+  "Sendung 3 – Chef auf Augenhöhe"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c"
+ ],
+ "fragen": [
+  {
+   "frage": "1. Die Wechselwirkungen von Vertrauen und guter Personalführung werden angesprochen.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "2. Man erfährt etwas über die Folgen von Falschnachrichten und Misswirtschaft.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Es wird gezeigt, welchen Nutzen souveräne Menschen für die Allgemeinheit haben können.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Es werden Untersuchungsergebnisse zum Thema Vertrauen präsentiert.",
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "5. Es geht um eine Entwicklung, die mehrere Länder umfasst.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Man bekommt Tipps zur Stärkung der eigenen Persönlichkeit.",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}
