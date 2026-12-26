@@ -1,0 +1,57 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 2, Aufgabe 6 (Lesen, Goethe-Zertifikat Teil 5)",
+ "titel": "Arbeitsvertrag – Welche Überschrift passt zu welchem Paragrafen?",
+ "hinweis": "Du liest einen Arbeitsvertrag. Welche Überschrift aus dem Inhaltsverzeichnis passt zu welchem Paragrafen (§ 1–§ 3)? Vier Überschriften werden nicht gebraucht. Das Beispiel (§ 0 = c, Tätigkeit) ist im Heft schon gelöst.",
+ "liste": [
+  "Krankheit",
+  "Kündigung",
+  "Tätigkeit (im Heft das Beispiel)",
+  "Nebentätigkeit",
+  "Verfall- und Ausschlussfristen",
+  "Vertragsstrafe",
+  "Arbeitsvergütung",
+  "Verschwiegenheitspflicht"
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h"
+ ],
+ "fragen": [
+  {
+   "frage": "§ 1",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Ist der/die Arbeitnehmer/in unverschuldet ^arbeitsunfähig^, so besteht Anspruch auf Fortzahlung der Arbeitsvergütung …“ – ^Dauert die Arbeitsunfähigkeit länger als drei Kalendertage^, ist eine ärztliche Bescheinigung vorzulegen."
+    }
+   ]
+  },
+  {
+   "frage": "§ 2",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… alle Geschäftsgeheimnisse … vertraulicher Natur ^für sich zu behalten^ und ohne ausdrückliche Genehmigung … niemandem weiterzugeben.“"
+    }
+   ]
+  },
+  {
+   "frage": "§ 3",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Der/Die Arbeitnehmer/in erhält ein monatliches ^Bruttogehalt^ von 3500,– Euro. Überstunden … sind mit dem Gehalt abgegolten.“"
+    }
+   ]
+  }
+ ]
+}

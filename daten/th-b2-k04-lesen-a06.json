@@ -1,0 +1,81 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 4, Aufgabe 6 (Lesen, ÖSD Teil 2)",
+ "titel": "Online-Meetings und Leichte Sprache – Welche Überschrift passt zu welchem Text?",
+ "hinweis": "Im Heft ordnest du den Texten 1–5 die passende Überschrift (A–K) zu. Pro Text passt nur eine Überschrift.",
+ "liste": [
+  "Alle Artikel jetzt auch in Leichter Sprache",
+  "Ämter verdoppeln Anzahl der Broschüren in Leichter Sprache",
+  "Technik oft größtes Problem bei Online-Meetings",
+  "Trotz positiver Entwicklung Verbesserungen bei Online-Meetings nötig",
+  "Leichte Sprache auch für Menschen ohne Lernschwierigkeiten hilfreich",
+  "Mehrheit der Beschäftigten spüren negative Folgen von Online-Meetings",
+  "Knappe Mehrheit will auch weiterhin im Homeoffice arbeiten",
+  "Virtuelle Kommunikation positiv bewertet",
+  "Mitarbeitende in Online-Meetings weniger produktiv",
+  "Negative Reaktionen auf Artikel in Leichter Sprache – wir antworten"
+ ],
+ "marken": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "K"
+ ],
+ "fragen": [
+  {
+   "frage": "Text 1 (aus einer österreichischen Zeitschrift)",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… mehr als 60 % der Befragten … müde und erschöpft … ^Zoom-Fatigue^ … Unternehmen sollten unbedingt etwas gegen Zoom-Fatigue tun, damit die Gesundheit und Produktivität ihrer Mitarbeitenden nicht leiden.“"
+    }
+   ]
+  },
+  {
+   "frage": "Text 2 (aus einer deutschen Broschüre)",
+   "richtig": 9,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Es erreicht uns immer wieder ^Kritik^, dass wir in unserem Online-Angebot bestimmte Artikel auch zusätzlich in Leichter Sprache anbieten. … Auf Seite 3 gehen wir ausführlich auf die einzelnen Kritikpunkte ein.“"
+    }
+   ]
+  },
+  {
+   "frage": "Text 3 (aus einer deutschen Zeitung)",
+   "richtig": 3,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„In den letzten Jahren hat sich von der technischen Seite her schon einiges verbessert … Trotzdem gibt es … noch eine Menge Möglichkeiten, die Online-Kommunikation zu ^optimieren^.“"
+    }
+   ]
+  },
+  {
+   "frage": "Text 4 (aus einer Schweizer Zeitung)",
+   "richtig": 7,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Viele sind froh, dass sie mittlerweile wieder ins Büro gehen und mit Kolleginnen … sprechen können. Einige … sehen für sich auch ^Vorteile^ in Online-Meetings.“ – Auch die Arbeitgeber finden ^positive Aspekte^."
+    }
+   ]
+  },
+  {
+   "frage": "Text 5 (aus einer deutschen Zeitung)",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… dass nicht nur Menschen mit Lernschwierigkeiten oder geistigen Einschränkungen dieses Angebot nutzen. … ^die große Mehrheit … nicht gut auskennt^ und es wichtig ist, alles gut zu verstehen …“"
+    }
+   ]
+  }
+ ]
+}

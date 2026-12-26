@@ -1,0 +1,41 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 3, Aufgabe 1 (Hören, telc Teil 1)",
+ "titel": "Nachrichtensendung – richtig (+) oder falsch (–)?",
+ "hinweis": "Du hörst eine Nachrichtensendung (nur einmal). Sind die Aussagen richtig (+) oder falsch (–)?",
+ "liste": [
+  "richtig",
+  "falsch"
+ ],
+ "marken": [
+  "+",
+  "–"
+ ],
+ "kompakt": true,
+ "fragen": [
+  {
+   "frage": "1. In Deutschland wird immer weniger Schweinefleisch hergestellt.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Die SPD war bei der Wahl in Nordrhein-Westfalen Wahlgewinnerin.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "3. Alle Bundesbürger können im Sommer drei Monate lang günstig öffentliche Verkehrsmittel benutzen.",
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Die Regierung will erreichen, dass Fertigprodukte künftig deutlich teurer werden.",
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Nach einem Unfall auf der A7 fließt der Verkehr wieder ungehindert.",
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

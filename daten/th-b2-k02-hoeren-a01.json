@@ -1,0 +1,87 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 2, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 4)",
+ "titel": "Vortrag über flache Hierarchien – Welche Antwort stimmt?",
+ "hinweis": "Du hörst einen kurzen Vortrag zum Thema „Flache Hierarchien“ (zwei Mal). Wähle bei jeder Aufgabe die richtige Lösung.",
+ "fragen": [
+  {
+   "frage": "1. Die Mehrheit der Angestellten …",
+   "optionen": [
+    "arbeitet in traditionellen Unternehmen.",
+    "hätte lieber weniger Vorgaben von den Vorgesetzten.",
+    "sieht in Start-ups ein Ideal."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "2. Mitarbeitende, die selbst entscheiden können, …",
+   "optionen": [
+    "arbeiten engagierter.",
+    "erlauben auch anderen im Team mehr.",
+    "sind bei Wettbewerben besser."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Die Teammitglieder haben keine Angst, …",
+   "optionen": [
+    "dass andere im Team sich langweilen.",
+    "ihre Kenntnisse im Team einzubringen.",
+    "mit anderen Teams zu konkurrieren."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "4. Teammitglieder sind frustriert, wenn …",
+   "optionen": [
+    "nur eine Person die Verantwortung hat.",
+    "jemand mehr Verantwortung übernimmt als sie selbst.",
+    "die Arbeit nicht fair aufgeteilt ist."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "5. Laut Frau Koch haben manche Mitarbeitende Probleme, …",
+   "optionen": [
+    "ihre Arbeit zuverlässig zu erledigen.",
+    "eigene Entscheidungen zu treffen.",
+    "wenn sie tun sollen, was man ihnen sagt."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "6. Wozu können flache Hierarchien auch führen?",
+   "optionen": [
+    "Ehrgeizige Mitarbeiter kündigen.",
+    "Höhere Positionen können gut besetzt werden.",
+    "Karriere zu machen ist unmöglich."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "7. Für manche ist es eine Überforderung, wenn …",
+   "optionen": [
+    "alle im Team viel Stress haben.",
+    "sie von anderen getrennt arbeiten müssen.",
+    "sie ungewohnte Tätigkeiten machen müssen."
+   ],
+   "richtig": 2,
+   "belege": []
+  },
+  {
+   "frage": "8. Frau Koch rät, dass die Unternehmen generell …",
+   "optionen": [
+    "effizienter werden sollen.",
+    "ehrliche und verständliche Regeln haben sollen.",
+    "flache Hierarchien wählen sollen."
+   ],
+   "richtig": 1,
+   "belege": []
+  }
+ ]
+}

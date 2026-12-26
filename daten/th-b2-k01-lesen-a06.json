@@ -1,0 +1,87 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 1, Aufgabe 6 (Lesen, Goethe-Zertifikat Teil 2)",
+ "titel": "Freiwillig für die Gesellschaft – Welcher Satz passt in welche Lücke?",
+ "hinweis": "Im Heft ergänzt du die Sätze a–h in den Lücken 1–6 des Artikels. Zwei Sätze passen nicht (hier d und h). Das Beispiel (0) ist im Heft schon gelöst und hier nicht dabei.",
+ "liste": [
+  "Die meisten von ihnen sind gut ausgebildet und berufstätig oder Rentnerinnen oder Rentner, die berufstätig waren.",
+  "Denn immer weniger junge Menschen müssen immer mehr alte versorgen.",
+  "Die Zahl der ehrenamtlich Tätigen ist über viele Jahre konstant geblieben bzw. steigt sogar leicht.",
+  "Die Vielzahl von Informationsportalen ist dafür verantwortlich.",
+  "Außerdem motiviert auch die Gelegenheit, Neues kennenzulernen und seine Fähigkeiten zu erweitern.",
+  "Das sind über 30 Millionen Menschen.",
+  "Wer also in Deutschland ein Ehrenamt übernehmen möchte, hat ganz verschiedene Möglichkeiten.",
+  "Wichtig sind die Ehrenämter aber nicht nur für die Personen, die täglich unsere Hilfe brauchen."
+ ],
+ "marken": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h"
+ ],
+ "fragen": [
+  {
+   "frage": "Lücke 1",
+   "richtig": 5,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… Heute engagieren sich etwa 44 Prozent aller Deutschen über 14 Jahren freiwillig für die Gemeinschaft. [1] Frauen und Männer engagieren sich gleichermaßen.“ – ^44 Prozent^ → ^über 30 Millionen Menschen^"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 2",
+   "richtig": 6,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… Viele Vereine, Projekte, Hilfsorganisationen oder Stiftungen suchen Freiwillige … [2] Vielerorts gibt es sogenannte Freiwilligenagenturen …“ – ^Freiwillige gesucht^ → ^verschiedene Möglichkeiten^"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 3",
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Unter ihnen sind besonders viele ältere Menschen ab 50 Jahren. [3] Begründen lässt sich dies damit, dass Personen dieser Altersgruppe …“ – ^ihnen^ = ältere Menschen"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 4",
+   "richtig": 4,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… die Chance, etwas für die Gesellschaft zu tun … mitzugestalten. [4] Junge Menschen haben oft den Wunsch, etwas gemeinsam mit anderen zu erleben …“ – ^Außerdem^ ergänzt die Motive"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 5",
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„Die Gesellschaft wird egoistischer … Statistiken zum Ehrenamt bestätigen dies nicht. [5] Das Ehrenamt ist und bleibt sehr wichtig …“ – ^bestätigen dies nicht^ → ^konstant geblieben^"
+    }
+   ]
+  },
+  {
+   "frage": "Lücke 6",
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Textstelle:",
+     "text": "„… gerade mit Blick auf zukünftige Aufgaben in unserer Gesellschaft. [6] Nur wenn möglichst viele Menschen mitmachen …“ – ^Denn^ begründet die Wichtigkeit"
+    }
+   ]
+  }
+ ]
+}

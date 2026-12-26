@@ -1,0 +1,102 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 1, Aufgabe 1 (Hören, Goethe-Zertifikat Teil 1)",
+ "titel": "Fünf Gespräche und Äußerungen – richtig/falsch oder Welche Lösung stimmt?",
+ "hinweis": "Du hörst fünf kurze Texte (jeden einmal) und löst zu jedem Text zwei Aufgaben: eine Richtig/Falsch-Aufgabe und eine Aufgabe mit a, b, c. Das Beispiel (01, 02) ist im Heft schon gelöst und hier nicht dabei.",
+ "fragen": [
+  {
+   "frage": "1. Ein Moderator spricht über Vorurteile.",
+   "optionen": [
+    "Richtig",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "2. Es geht vor allem um …",
+   "optionen": [
+    "ihre Entstehung.",
+    "ihre Folgen.",
+    "ihre schnelle Verbreitung."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "3. Die Studenten unterhalten sich über eine Lehrveranstaltung.",
+   "optionen": [
+    "Richtig",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "4. Sie müssen …",
+   "optionen": [
+    "eine Seminararbeit schreiben.",
+    "ein Referat vorbereiten.",
+    "ein Missverständnis klären."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "5. Die Frauen sprechen über soziales Engagement.",
+   "optionen": [
+    "Richtig",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "6. Was denkt die Frau über ihre Arbeit?",
+   "optionen": [
+    "Die Aufgabe macht sie glücklich.",
+    "Die Tätigkeit ist manchmal sehr anstrengend.",
+    "Bei der Arbeit bringt sie anderen viel bei."
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "7. Die Frau berichtet von einem Urlaub im Ausland.",
+   "optionen": [
+    "Richtig",
+    "Falsch"
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "8. Sie hat bemerkt, dass …",
+   "optionen": [
+    "sie auf Bekannte und Verwandte verzichten kann.",
+    "ihr Menschen und Kultur fremd geblieben sind.",
+    "sie in das Land umziehen will."
+   ],
+   "richtig": 1,
+   "belege": []
+  },
+  {
+   "frage": "9. Eine Journalistin berichtet über die Personalsituation im Pflegebereich.",
+   "optionen": [
+    "Richtig",
+    "Falsch"
+   ],
+   "richtig": 0,
+   "belege": []
+  },
+  {
+   "frage": "10. Ehrenamtliche in Krankenhäusern …",
+   "optionen": [
+    "sind häufig überlastet.",
+    "müssen laut Experten bezahlt werden.",
+    "übernehmen eine wichtige Aufgabe."
+   ],
+   "richtig": 2,
+   "belege": []
+  }
+ ]
+}

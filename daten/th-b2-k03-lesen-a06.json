@@ -1,0 +1,82 @@
+{
+ "quelle": "Kontext B2, Testheft Kapitel 3, Aufgabe 6 (Lesen, ÖSD Teil 1, ähnlich)",
+ "titel": "Mobil in Wien – Welche Antwort passt?",
+ "hinweis": "Lies den Text im Heft („Mobil in Wien“) und wähle bei jeder Aufgabe die richtige Antwort. Das Beispiel ist im Heft schon gelöst und hier nicht dabei.",
+ "fragen": [
+  {
+   "frage": "1. In Wien …",
+   "optionen": [
+    "werden die meisten Wege mit Bus und Bahn zurückgelegt.",
+    "ist noch immer das Auto das beliebteste Verkehrsmittel.",
+    "fahren besonders viele Menschen mit dem Fahrrad."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Das Auto als häufigstes Verkehrsmittel wurde längst von ^Bus und Bahn abgelöst^.“ Radfahren ist beliebt, „allerdings noch deutlich weniger als in anderen vergleichbaren Metropolen“."
+    }
+   ]
+  },
+  {
+   "frage": "2. Der öffentliche Nahverkehr in Wien …",
+   "optionen": [
+    "ist im Vergleich zu anderen Städten besonders gut ausgebaut.",
+    "finanziert sich eigenständig.",
+    "fährt rund um die Uhr im gleichen Rhythmus."
+   ],
+   "richtig": 0,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Das öffentliche Verkehrsnetz ist ^eines der dichtesten weltweit^.“"
+    }
+   ]
+  },
+  {
+   "frage": "3. Die Wiener Regierung …",
+   "optionen": [
+    "möchte in den Randbezirken Probleme im PKW-Verkehr vermeiden.",
+    "plant für die Zukunft ein zunehmend autofreies Zentrum.",
+    "erhebt im gesamten Stadtgebiet Parkgebühren."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„Bereits seit den Siebzigerjahren wurde die Innenstadt zunehmend für den Autoverkehr gesperrt … in allen Bezirken mittlerweile eine Parkraumbewirtschaftung … ^im gesamten Stadtgebiet teuer^.“"
+    }
+   ]
+  },
+  {
+   "frage": "4. Die Wiener Linien bemühen sich um Klimaschutz durch …",
+   "optionen": [
+    "die Beteiligung an der Begrünung öffentlicher Plätze und Parks.",
+    "Angebote, die öffentlichen Verkehr und Mietfahrzeuge miteinander verbinden.",
+    "den Ausbau von Radwegen und Werkstätten."
+   ],
+   "richtig": 1,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… das Netz von Bus und Bahn mit unterschiedlichen ^Sharing-Angeboten^ (von Leihautos über Scooter, Mopeds, Räder …) zu verknüpfen.“"
+    }
+   ]
+  },
+  {
+   "frage": "5. Die hohe Lebensqualität in der Stadt …",
+   "optionen": [
+    "kommt vor allem durch den geringen Autoverkehr zustande.",
+    "soll durch mehr sportliche Angebote verbessert werden.",
+    "wird in internationalen Rankings regelmäßig bestätigt."
+   ],
+   "richtig": 2,
+   "belege": [
+    {
+     "stelle": "Text:",
+     "text": "„… liegt die Stadt in weltweiten Vergleichen seit vielen Jahren immer wieder ^vorn^.“"
+    }
+   ]
+  }
+ ]
+}
