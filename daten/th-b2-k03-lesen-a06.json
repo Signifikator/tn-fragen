@@ -72,10 +72,22 @@
    ],
    "richtig": 2,
    "belege": [
-    {
-     "stelle": "Text:",
-     "text": "„… liegt die Stadt in weltweiten Vergleichen seit vielen Jahren immer wieder ^vorn^.“"
-    }
+   {
+    "stelle": "Text:",
+    "text": "„Saubere Luft, mehr Platz und viel Grün durch einen vorbildlichen öffentlichen Verkehr, das macht Wien besonders ^lebenswert^“"
+   },
+   {
+    "stelle": "Text:",
+    "text": "„… nur deswegen liegt die Stadt in weltweiten Vergleichen seit vielen Jahren immer wieder ^vorn^.“"
+   },
+   {
+    "stelle": "Text:",
+    "text": "„… ^leistbaren Wohnraum^ …“"
+   },
+   {
+    "stelle": "Text:",
+    "text": "„… ein ^reiches Angebot^ an Kunst und Kultur und Bildungsstätten sowie zahlreiche Restaurants, Cafés und Museen“"
+   }
    ]
   }
  ]
